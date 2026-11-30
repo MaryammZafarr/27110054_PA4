@@ -1,7 +1,18 @@
 \section{Task 3: Draft distillation and exact speculative decoding}
 \label{sec:t3}
 \paragraph{Setup.}
-The Qwen2.5-0.5B-Instruct draft is distilled towards the Qwen2.5-1.5B-Instruct target with a LoRA adapter \citep{hu2022lora} ($r{=}8$, \TcAdapterParams parameters) and a forward-KL loss \citep{agarwal2024gkd,zhou2024distillspec}. Off-policy and on-policy distillation differ only in their training text: off-policy uses a fixed pool of teacher answers, while on-policy samples fresh answers from the current draft. Every run sees exactly \TcScoredMath maths and \TcScoredShort short-form teacher-scored tokens, each method uses seeds 6304 and 6305, and the final checkpoint is used. Speculative decoding is tested on 120 prompts (60 GSM8K problems, 30 familiar and 30 new extraction templates) at temperature 1, with $\gamma{=}2$ or 4 proposed tokens, a 64-token cap and two repetitions (Appendix~\ref{app:t3}).
+The Qwen2.5-0.5B-Instruct draft is distilled towards the Qwen2.5-1.5B-Instruct target with a LoRA adapter \citep{hu2022lora} ($r{=}8$, \TcAdapterParams parameters) and a forward-KL loss \citep{agarwal2024gkd,zhou2024distillspec}. Off-policy and on-policy distillation differ only in their training text: off-policy uses a fixed pool of teacher answers, while on-policy samples fresh answers from the current draft. Every run sees exactly \TcScoredMath maths and \TcScoredShort short-form teacher-scored tokens, each method uses seeds 6304 and 6305, and the final checkpoint is used. Speculative decoding is tested on 120 prompts (60 GSM8K problems, 30 familiar and 30 new extraction templates) at temperature 1, with $\gamma{=}2$ or 4 proposed tokens, a 64-token cap and two repetitions (Appendix~\ref{app:t3}). Training is stable in all four runs (Fig.~\ref{fig:a_distill}). The on-policy loss falls during training while the off-policy loss stays lower and roughly flat, but the two are measured on different text (the draft's own answers vs.\ the teacher's), so their levels are not directly comparable.
+
+\begin{figure}[h]
+\centering
+\begin{minipage}[c]{0.6\textwidth}
+\includegraphics[width=\linewidth]{figures/a_distill.pdf}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.37\textwidth}
+\caption{Distillation loss (forward KL per supervised token, 8-update moving mean) against teacher-scored tokens for all four runs. The token axes are matched by construction.}
+\label{fig:a_distill}
+\end{minipage}
+\end{figure}
 
 \begin{table}[h]
 \centering\scriptsize

@@ -207,7 +207,7 @@ def fig_t2_attn():
     Ls = [256, 512, 1024, 2048, 4096, 8192]
     impls = [("dense", "explicit dense", C2, "o"), ("tiled", "tiled online softmax (Python)", C7, "s"),
              ("sdpa_math", "SDPA math", C4, "v"), ("sdpa_default", "SDPA default (memory-efficient)", C1, "^")]
-    fig, axs = plt.subplots(1, 3, figsize=(W, 1.8))
+    fig, axs = plt.subplots(1, 3, figsize=(W, 1.7))
     for impl, lab, c, mk in impls:
         e = [float(r["out_rel_fro_err"]) for L in Ls for r in err if r["L"] == str(L) and r["dtype"] == "float16" and r["impl"] == impl]
         if e:
@@ -228,7 +228,9 @@ def fig_t2_attn():
     axs[1].set_title("(b) Latency")
     axs[2].set_ylabel("peak allocated (MiB)")
     axs[2].set_title("(c) Peak memory")
-    h, l = axs[0].get_legend_handles_labels()
+    h, l = axs[2].get_legend_handles_labels()
+    hf, lf = axs[0].get_legend_handles_labels()
+    h, l = h + [hf[-1]], l + [lf[-1]]
     fig.tight_layout(w_pad=1.0)
     fig_legend(fig, h, l, ncol=3, y=0.02)
     save(fig, "t2_attn")

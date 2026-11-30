@@ -82,12 +82,7 @@ Values are per-character log-likelihoods of the four endings; the prediction is 
 \end{itemize}
 
 
-\begin{figure}[h]
-\centering
-\includegraphics[width=\textwidth]{figures/t2_attn.pdf}
-\caption{Part~A in FP16 ($B{=}2$, $H{=}4$, $d{=}64$; \TbAReps timed repetitions, $\pm$1 sd in (b)). (a)~Output error vs.\ the row-blocked FP32 reference (dotted: FP32-vs-FP64 floor). (b)~Forward+backward latency. (c)~Peak allocated memory. The explicit and math paths materialise $L^2$ scores, and the Python tiled kernel stores every tile through autograd. Memory-efficient SDPA, the default on sm75, is fastest and smallest at every length.}
-\label{fig:a_t2attn}
-\end{figure}
+
 \begin{table}[h]
 \centering\small
 \caption{SDPA backend probe on the T4 (sm75): each backend was forced on the Part~A tensors. Flash and cuDNN report no available kernel; the default dispatch is the memory-efficient kernel.}
@@ -155,12 +150,7 @@ Values are per-character log-likelihoods of the four endings; the prediction is 
 \label{fig:a_markov}
 \end{figure}
 
-\begin{figure}[h]
-\centering
-\includegraphics[width=0.62\textwidth]{figures/a_distill.pdf}
-\caption{Distillation loss (forward KL per supervised token, 8-update moving mean) against teacher-scored tokens, all four runs. The token axes are matched by construction.}
-\label{fig:a_distill}
-\end{figure}
+
 
 
 \begin{figure}[h]

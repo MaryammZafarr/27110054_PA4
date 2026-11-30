@@ -6,6 +6,13 @@ Part~A compares explicit dense attention, our tiled online-softmax version and P
 \paragraph{Exact attention kernels agree but only memory-efficient SDPA is cheap on the T4}
 All three attention methods use causal attention and produce nearly identical outputs and gradients at $L{=}8192$. Errors remain at rounding level: at most \TbErrDenseH and \TbErrDqDenseH in FP16, and \TbErrDqSdpaF in FP32 (Fig.~\ref{fig:a_t2attn}). On the T4, SDPA \citep{pytorch_sdpa} cannot use FlashAttention or cuDNN and falls back to its memory-efficient kernel (Table~\ref{tab:a_backends}) which needs \TbFbSdpaHEight\,ms and \TbFbMemSdpaHEight\,MiB for a forward and backward pass at $L{=}8192$ against \TbFbDenseHEight\,ms and \TbFbMemDenseHEight\,MiB for explicit dense attention. Our tiled version needs only \TbFwdMemTiledHEight\,MiB in the forward pass, but it is \TbTiledOverSdpaFb times slower than SDPA because it loops in Python and its autograd backward stores every tile (\TbFbMemTiledHEight\,MiB). Saving memory in training needs a fused backward that recomputes tiles, as in FlashAttention \citep{dao2022flashattention}.
 
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{figures/t2_attn.pdf}
+\caption{Part~A in FP16 ($B{=}2$, $H{=}4$, $d{=}64$; \TbAReps timed repetitions, $\pm$1 sd in (b)). (a)~Output error against the FP32 reference (dotted: FP32-vs-FP64 floor). (b)~Forward+backward latency. (c)~Peak allocated memory. Explicit dense attention and SDPA math store all $L^2$ scores, and the Python tiled kernel stores every tile through autograd.}
+\label{fig:a_t2attn}
+\end{figure}
+
 \begin{table}[h]
 \centering\scriptsize
 \caption{MQAR test accuracy at the trained $K$ (1,024 sequences per setting, mean\,$\pm$\,sd over 3 seeds and each seed's value). Chance is $1/64$ over labels and $1/K$ over the values in the sequence. The last columns compare theoretical cost at $T{=}256$ with measured training cost (window and dilated run as masked dense SDPA).}
