@@ -1,0 +1,228 @@
+{
+  "condition": "q1_rtn_int3",
+  "wikitext2": {
+    "N_scored_tokens": 50000,
+    "mean_nll": 3.702129024391174,
+    "ppl": 40.533509391352226,
+    "all_finite": true
+  },
+  "c4_validation": {
+    "N_scored_tokens": 50000,
+    "mean_nll": 3.4200530393981934,
+    "ppl": 30.57103644742541,
+    "all_finite": true
+  },
+  "hellaswag": {
+    "n_examples": 2000,
+    "acc": 0.407,
+    "acc_norm": 0.5615,
+    "task_version": "lm-eval-harness `hellaswag` v1.0 formatting (activity_label: ctx_a ctx_b.capitalize()), zero-shot",
+    "diag512_acc": 0.375,
+    "diag512_acc_norm": 0.5078125
+  },
+  "calibration_c4_nll": 3.2803309892255035,
+  "development_c4_nll": 3.185691385586434,
+  "storage": {
+    "kind": "groupwise_int_packed",
+    "group_size": 128,
+    "eligible_bytes": 515633664,
+    "eligible_bytes_measured_by_packing": 515633664,
+    "non_eligible_fp16_bytes": 467037184,
+    "total_bytes": 982670848,
+    "nominal_bits_per_eligible_weight": 3.0,
+    "effective_bits_per_eligible_weight": 3.1484375,
+    "bits_histogram": {
+      "2": 0,
+      "3": 196,
+      "4": 0,
+      "8": 0
+    },
+    "note": "packed integer codes + FP16 scales + b-bit zero-points; executed as de-quantized FP16"
+  },
+  "compression": {
+    "total_time_s": 98.00718565999978,
+    "stats_time_s": 20.044378573999893,
+    "compress_time_s": 67.90495977300088,
+    "peak_allocated_MiB": 4465.9189453125,
+    "method": "q1_rtn",
+    "bits": 3,
+    "alpha_grid": [
+      0.0
+    ]
+  },
+  "eval_peak_allocated_MiB": 4190.12060546875,
+  "weight_memory_MiB": 2944.4013671875,
+  "eligible_nonzeros": 902641880,
+  "eligible_nonzero_fraction": 0.6889366769657082,
+  "eval_time_s": 191.1264662250005,
+  "latency": {
+    "unit": "milliseconds",
+    "batch_size": 1,
+    "warmup": 2,
+    "reps": 5,
+    "prefill_512": {
+      "mean_ms": 114.31784900032653,
+      "std_ms": 0.8464380860885865,
+      "median_ms": 113.91328500030795,
+      "min_ms": 113.5108130001754,
+      "reps": 5,
+      "all_ms": [
+        114.66945800020767,
+        113.91328500030795,
+        115.81412000032287,
+        113.5108130001754,
+        113.68156900061877
+      ],
+      "peak_allocated_MiB": 3118.53076171875,
+      "peak_reserved_MiB": 9866.0
+    },
+    "prefill_2048": {
+      "mean_ms": 737.2200836001866,
+      "std_ms": 0.8695469856646253,
+      "median_ms": 737.2031519998927,
+      "min_ms": 736.1501450004653,
+      "reps": 5,
+      "all_ms": [
+        737.7304010005901,
+        736.1501450004653,
+        737.2031519998927,
+        736.4574379998885,
+        738.5592820000966
+      ],
+      "peak_allocated_MiB": 3610.41748046875,
+      "peak_reserved_MiB": 9866.0
+    },
+    "decode_64": {
+      "mean_ms": 2385.261127800186,
+      "std_ms": 26.267953993694846,
+      "median_ms": 2373.0887070005338,
+      "min_ms": 2364.2122479996033,
+      "reps": 5,
+      "all_ms": [
+        2364.2122479996033,
+        2390.4255860006742,
+        2434.207588999925,
+        2364.3715090001933,
+        2373.0887070005338
+      ],
+      "ms_per_token": 37.269705121877905,
+      "peak_allocated_MiB": 3134.5712890625
+    }
+  },
+  "continuations": [
+    {
+      "prompt": "The capital of France is",
+      "continuation": " 148.5. The average of the 30000000000000000000",
+      "token_ids": [
+        220,
+        16,
+        19,
+        23,
+        13,
+        20,
+        13,
+        576,
+        5461,
+        315,
+        279,
+        220,
+        18,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ]
+    },
+    {
+      "prompt": "In machine learning, overfitting happens when",
+      "continuation": " the model is too similar to the training set. It is also known as the curse of the training set. Overfit is a common pitfall in machine learning",
+      "token_ids": [
+        279,
+        1614,
+        374,
+        2238,
+        4428,
+        311,
+        279,
+        4862,
+        738,
+        13,
+        1084,
+        374,
+        1083,
+        3881,
+        438,
+        279,
+        40000,
+        315,
+        279,
+        4862,
+        738,
+        13,
+        6065,
+        6276,
+        374,
+        264,
+        4185,
+        19838,
+        13464,
+        304,
+        5662,
+        6832
+      ]
+    },
+    {
+      "prompt": "def fibonacci(n):",
+      "continuation": "  # 642, 2022, 1023, 3028, 5030, ",
+      "token_ids": [
+        220,
+        671,
+        220,
+        21,
+        19,
+        17,
+        11,
+        220,
+        17,
+        15,
+        17,
+        17,
+        11,
+        220,
+        16,
+        15,
+        17,
+        18,
+        11,
+        220,
+        18,
+        15,
+        17,
+        23,
+        11,
+        220,
+        20,
+        15,
+        18,
+        15,
+        11,
+        220
+      ]
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+[
+ {
+  "row": 0,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/sampler_chi2.csv",
+     "m": {
+      "sampler": "correct",
+      "gamma": "2"
+     },
+     "c": "chi2"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "27.4"
+ },
+ {
+  "row": 0,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/sampler_chi2.csv",
+     "m": {
+      "sampler": "correct",
+      "gamma": "2"
+     },
+     "c": "p_value"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.3867"
+ },
+ {
+  "row": 1,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/sampler_chi2.csv",
+     "m": {
+      "sampler": "correct",
+      "gamma": "4"
+     },
+     "c": "chi2"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "48.6"
+ },
+ {
+  "row": 1,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/sampler_chi2.csv",
+     "m": {
+      "sampler": "correct",
+      "gamma": "4"
+     },
+     "c": "p_value"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.0046"
+ },
+ {
+  "row": 2,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/sampler_chi2.csv",
+     "m": {
+      "sampler": "negative_residual_is_p",
+      "gamma": "2"
+     },
+     "c": "chi2"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "12,238"
+ },
+ {
+  "row": 3,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/sampler_chi2.csv",
+     "m": {
+      "sampler": "negative_no_target_rollback",
+      "gamma": "2"
+     },
+     "c": "chi2"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "4,213"
+ },
+ {
+  "row": 4,
+  "col": 2,
+  "tmpl": "{0} branches",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/sampler_exact_enumeration.csv",
+     "m": {
+      "sampler": "correct",
+      "gamma": "4",
+      "length": "3"
+     },
+     "c": "n_branches"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "135 branches"
+ },
+ {
+  "row": 4,
+  "col": 3,
+  "tmpl": "$\\max|\\Delta|$={0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/sampler_exact_enumeration.csv",
+     "m": {
+      "sampler": "correct",
+      "gamma": "4",
+      "length": "3"
+     },
+     "c": "max_abs_diff"
+    },
+    "fmt": "sci1"
+   }
+  ],
+  "text": "$\\max|\\Delta|$=\\ensuremath{2.8\\times10^{-17}}"
+ },
+ {
+  "row": 4,
+  "col": 4,
+  "tmpl": "neg.\\ {0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/sampler_exact_enumeration.csv",
+     "m": {
+      "sampler": "negative_residual_is_p",
+      "gamma": "4",
+      "length": "3"
+     },
+     "c": "max_abs_diff"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "neg.\\ 0.052"
+ },
+ {
+  "row": 5,
+  "col": 2,
+  "tmpl": "{0} branches",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/sampler_exact_enumeration.csv",
+     "m": {
+      "sampler": "correct",
+      "gamma": "4",
+      "length": "5"
+     },
+     "c": "n_branches"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "161,595 branches"
+ },
+ {
+  "row": 5,
+  "col": 3,
+  "tmpl": "$\\max|\\Delta|$={0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/sampler_exact_enumeration.csv",
+     "m": {
+      "sampler": "correct",
+      "gamma": "4",
+      "length": "5"
+     },
+     "c": "max_abs_diff"
+    },
+    "fmt": "sci1"
+   }
+  ],
+  "text": "$\\max|\\Delta|$=\\ensuremath{1.3\\times10^{-16}}"
+ },
+ {
+  "row": 5,
+  "col": 4,
+  "tmpl": "neg.\\ {0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/sampler_exact_enumeration.csv",
+     "m": {
+      "sampler": "negative_residual_is_p",
+      "gamma": "4",
+      "length": "5"
+     },
+     "c": "max_abs_diff"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "neg.\\ 0.026"
+ },
+ {
+  "row": 6,
+  "col": 3,
+  "tmpl": "min {0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "expr",
+     "e": "min(qa,qb,qc,qd,qe,qf,qg)",
+     "a": {
+      "qa": {
+       "t": "csv",
+       "f": "results/task3/tables/sampler_edge_cases.csv",
+       "m": {
+        "check": "gamma=1"
+       },
+       "c": "p_value"
+      },
+      "qb": {
+       "t": "csv",
+       "f": "results/task3/tables/sampler_edge_cases.csv",
+       "m": {
+        "check": "gamma=3"
+       },
+       "c": "p_value"
+      },
+      "qc": {
+       "t": "csv",
+       "f": "results/task3/tables/sampler_edge_cases.csv",
+       "m": {
+        "check": "gamma=5"
+       },
+       "c": "p_value"
+      },
+      "qd": {
+       "t": "csv",
+       "f": "results/task3/tables/sampler_edge_cases.csv",
+       "m": {
+        "check": "cap=2,gamma=4 (final-token truncation)"
+       },
+       "c": "p_value"
+      },
+      "qe": {
+       "t": "csv",
+       "f": "results/task3/tables/sampler_edge_cases.csv",
+       "m": {
+        "check": "cap=4,gamma=2 (one-token rounds)"
+       },
+       "c": "p_value"
+      },
+      "qf": {
+       "t": "csv",
+       "f": "results/task3/tables/sampler_edge_cases.csv",
+       "m": {
+        "check": "draft == target (fully accepted rounds, bonus path)"
+       },
+       "c": "p_value"
+      },
+      "qg": {
+       "t": "csv",
+       "f": "results/task3/tables/sampler_edge_cases.csv",
+       "m": {
+        "check": "EOS symbol (sequences stop at EOS, cap 4)"
+       },
+       "c": "p_value"
+      }
+     }
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "min 0.15"
+ }
+]

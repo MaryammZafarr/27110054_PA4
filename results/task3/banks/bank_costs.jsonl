@@ -1,0 +1,7 @@
+{"bank": "teacher", "records": 3518, "wall_s_this_session": 475.79160675599996}
+{"bank": "original_draft", "records": 3654, "wall_s_this_session": 411.28872338199994}
+{"bank": "exact_spec_original_gamma4", "records": 3509, "wall_s_this_session": 516.8351565009998}
+{"bank": "student_offpolicy_s6304", "records": 3600, "wall_s_this_session": 417.45028665200005}
+{"bank": "student_offpolicy_s6305", "records": 3396, "wall_s_this_session": 406.84850274500013}
+{"bank": "student_onpolicy_s6304", "records": 3420, "wall_s_this_session": 404.11895499599996}
+{"bank": "student_onpolicy_s6305", "records": 3431, "wall_s_this_session": 397.274829599}

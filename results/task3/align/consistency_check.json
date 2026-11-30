@@ -1,0 +1,56 @@
+[
+ {
+  "comparison": "teacher vs exact_spec_original_gamma4",
+  "statistic": "mean target entropy (pos 1-64)",
+  "prompts": 120,
+  "teacher_mean": 0.3955824538969637,
+  "other_mean": 0.3804982680776808,
+  "mean_diff": 0.015084185819283035,
+  "sign_flip_p": 0.5134486551344866
+ },
+ {
+  "comparison": "teacher vs exact_spec_original_gamma4",
+  "statistic": "mean TV original draft (pos 1-64)",
+  "prompts": 120,
+  "teacher_mean": 0.12390811658753663,
+  "other_mean": 0.1199692575227383,
+  "mean_diff": 0.003938859064798304,
+  "sign_flip_p": 0.52004799520048
+ },
+ {
+  "comparison": "teacher vs exact_spec_original_gamma4",
+  "statistic": "response length (cap 192)",
+  "prompts": 120,
+  "teacher_mean": 101.65833333333333,
+  "other_mean": 101.73333333333333,
+  "mean_diff": -0.075,
+  "sign_flip_p": 0.9871012898710129
+ },
+ {
+  "comparison": "teacher vs original_draft",
+  "statistic": "mean target entropy (pos 1-64)",
+  "prompts": 120,
+  "teacher_mean": 0.3955824538969637,
+  "other_mean": 0.49448241696646916,
+  "mean_diff": -0.09889996306950548,
+  "sign_flip_p": 0.006399360063993601
+ },
+ {
+  "comparison": "teacher vs original_draft",
+  "statistic": "mean TV original draft (pos 1-64)",
+  "prompts": 120,
+  "teacher_mean": 0.12390811658753663,
+  "other_mean": 0.13845493877199028,
+  "mean_diff": -0.014546822184453644,
+  "sign_flip_p": 0.043195680431956804
+ },
+ {
+  "comparison": "teacher vs original_draft",
+  "statistic": "response length (cap 192)",
+  "prompts": 120,
+  "teacher_mean": 101.65833333333333,
+  "other_mean": 105.71666666666667,
+  "mean_diff": -4.058333333333334,
+  "sign_flip_p": 0.32356764323567644
+ }
+]

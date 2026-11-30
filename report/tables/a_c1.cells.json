@@ -1,0 +1,812 @@
+[
+ {
+  "row": 0,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-2048-start-0-00"
+     },
+     "c": "n_context"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "2,633"
+ },
+ {
+  "row": 0,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-2048-start-0-00"
+     },
+     "c": "full_vs_split_max_abs"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.055"
+ },
+ {
+  "row": 0,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-2048-start-0-00"
+     },
+     "c": "full_vs_split_max_kl"
+    },
+    "fmt": "sci1"
+   }
+  ],
+  "text": "\\ensuremath{2.4\\times10^{-6}}"
+ },
+ {
+  "row": 0,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-2048-start-0-00"
+     },
+     "c": "full_retention_reproduces_generate",
+     "str": true
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "True"
+ },
+ {
+  "row": 0,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-2048-start-0-00"
+     },
+     "c": "evicted_vs_masked_max_abs"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.117"
+ },
+ {
+  "row": 0,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-2048-start-0-00"
+     },
+     "c": "scoring_vs_sdpa_rel_err"
+    },
+    "fmt": "sci1"
+   }
+  ],
+  "text": "\\ensuremath{2.4\\times10^{-4}}"
+ },
+ {
+  "row": 0,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-2048-start-0-00"
+     },
+     "c": "int4_roundtrip_exact",
+     "str": true
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "True"
+ },
+ {
+  "row": 1,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-2048-middle-0-00"
+     },
+     "c": "n_context"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "2,642"
+ },
+ {
+  "row": 1,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-2048-middle-0-00"
+     },
+     "c": "full_vs_split_max_abs"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.094"
+ },
+ {
+  "row": 1,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-2048-middle-0-00"
+     },
+     "c": "full_vs_split_max_kl"
+    },
+    "fmt": "sci1"
+   }
+  ],
+  "text": "\\ensuremath{1.2\\times10^{-6}}"
+ },
+ {
+  "row": 1,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-2048-middle-0-00"
+     },
+     "c": "full_retention_reproduces_generate",
+     "str": true
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "True"
+ },
+ {
+  "row": 1,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-2048-middle-0-00"
+     },
+     "c": "evicted_vs_masked_max_abs"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.104"
+ },
+ {
+  "row": 1,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-2048-middle-0-00"
+     },
+     "c": "scoring_vs_sdpa_rel_err"
+    },
+    "fmt": "sci1"
+   }
+  ],
+  "text": "\\ensuremath{2.4\\times10^{-4}}"
+ },
+ {
+  "row": 1,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-2048-middle-0-00"
+     },
+     "c": "int4_roundtrip_exact",
+     "str": true
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "True"
+ },
+ {
+  "row": 2,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-2048-end-0-00"
+     },
+     "c": "n_context"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "2,638"
+ },
+ {
+  "row": 2,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-2048-end-0-00"
+     },
+     "c": "full_vs_split_max_abs"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.070"
+ },
+ {
+  "row": 2,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-2048-end-0-00"
+     },
+     "c": "full_vs_split_max_kl"
+    },
+    "fmt": "sci1"
+   }
+  ],
+  "text": "\\ensuremath{4.0\\times10^{-7}}"
+ },
+ {
+  "row": 2,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-2048-end-0-00"
+     },
+     "c": "full_retention_reproduces_generate",
+     "str": true
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "True"
+ },
+ {
+  "row": 2,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-2048-end-0-00"
+     },
+     "c": "evicted_vs_masked_max_abs"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.096"
+ },
+ {
+  "row": 2,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-2048-end-0-00"
+     },
+     "c": "scoring_vs_sdpa_rel_err"
+    },
+    "fmt": "sci1"
+   }
+  ],
+  "text": "\\ensuremath{2.4\\times10^{-4}}"
+ },
+ {
+  "row": 2,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-2048-end-0-00"
+     },
+     "c": "int4_roundtrip_exact",
+     "str": true
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "True"
+ },
+ {
+  "row": 3,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-4096-start-0-00"
+     },
+     "c": "n_context"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "5,217"
+ },
+ {
+  "row": 3,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-4096-start-0-00"
+     },
+     "c": "full_vs_split_max_abs"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.051"
+ },
+ {
+  "row": 3,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-4096-start-0-00"
+     },
+     "c": "full_vs_split_max_kl"
+    },
+    "fmt": "sci1"
+   }
+  ],
+  "text": "\\ensuremath{9.1\\times10^{-7}}"
+ },
+ {
+  "row": 3,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-4096-start-0-00"
+     },
+     "c": "full_retention_reproduces_generate",
+     "str": true
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "True"
+ },
+ {
+  "row": 3,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-4096-start-0-00"
+     },
+     "c": "evicted_vs_masked_max_abs"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.113"
+ },
+ {
+  "row": 3,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-4096-start-0-00"
+     },
+     "c": "scoring_vs_sdpa_rel_err"
+    },
+    "fmt": "sci1"
+   }
+  ],
+  "text": "\\ensuremath{2.4\\times10^{-4}}"
+ },
+ {
+  "row": 3,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-4096-start-0-00"
+     },
+     "c": "int4_roundtrip_exact",
+     "str": true
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "True"
+ },
+ {
+  "row": 4,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-4096-middle-0-00"
+     },
+     "c": "n_context"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "5,212"
+ },
+ {
+  "row": 4,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-4096-middle-0-00"
+     },
+     "c": "full_vs_split_max_abs"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.094"
+ },
+ {
+  "row": 4,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-4096-middle-0-00"
+     },
+     "c": "full_vs_split_max_kl"
+    },
+    "fmt": "sci1"
+   }
+  ],
+  "text": "\\ensuremath{3.8\\times10^{-8}}"
+ },
+ {
+  "row": 4,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-4096-middle-0-00"
+     },
+     "c": "full_retention_reproduces_generate",
+     "str": true
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "True"
+ },
+ {
+  "row": 4,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-4096-middle-0-00"
+     },
+     "c": "evicted_vs_masked_max_abs"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.100"
+ },
+ {
+  "row": 4,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-4096-middle-0-00"
+     },
+     "c": "scoring_vs_sdpa_rel_err"
+    },
+    "fmt": "sci1"
+   }
+  ],
+  "text": "\\ensuremath{2.4\\times10^{-4}}"
+ },
+ {
+  "row": 4,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-4096-middle-0-00"
+     },
+     "c": "int4_roundtrip_exact",
+     "str": true
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "True"
+ },
+ {
+  "row": 5,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-4096-end-0-00"
+     },
+     "c": "n_context"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "5,233"
+ },
+ {
+  "row": 5,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-4096-end-0-00"
+     },
+     "c": "full_vs_split_max_abs"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.059"
+ },
+ {
+  "row": 5,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-4096-end-0-00"
+     },
+     "c": "full_vs_split_max_kl"
+    },
+    "fmt": "sci1"
+   }
+  ],
+  "text": "\\ensuremath{8.1\\times10^{-7}}"
+ },
+ {
+  "row": 5,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-4096-end-0-00"
+     },
+     "c": "full_retention_reproduces_generate",
+     "str": true
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "True"
+ },
+ {
+  "row": 5,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-4096-end-0-00"
+     },
+     "c": "evicted_vs_masked_max_abs"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.113"
+ },
+ {
+  "row": 5,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-4096-end-0-00"
+     },
+     "c": "scoring_vs_sdpa_rel_err"
+    },
+    "fmt": "sci1"
+   }
+  ],
+  "text": "\\ensuremath{2.4\\times10^{-4}}"
+ },
+ {
+  "row": 5,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_c1_validation.csv",
+     "m": {
+      "id": "KV-4096-end-0-00"
+     },
+     "c": "int4_roundtrip_exact",
+     "str": true
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "True"
+ }
+]

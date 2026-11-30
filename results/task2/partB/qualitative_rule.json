@@ -1,0 +1,3 @@
+{
+ "rule": "first 2 sequences of test cell K=16/mixed, every model trained at K=16"
+}

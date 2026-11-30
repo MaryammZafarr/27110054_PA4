@@ -1,0 +1,20 @@
+{
+ "B": 2,
+ "H": 4,
+ "d": 64,
+ "lengths": [
+  256,
+  512,
+  1024,
+  2048,
+  4096,
+  8192
+ ],
+ "dtypes": [
+  "float32",
+  "float16"
+ ],
+ "generation": "torch.randn on CPU, Generator seed = 6304 + L, order q, k, v, dO; cast to dtype",
+ "reference": "dense causal attention in FP32, evaluated in blocks of 1024 query rows",
+ "fp64_reference_up_to_L": 2048
+}

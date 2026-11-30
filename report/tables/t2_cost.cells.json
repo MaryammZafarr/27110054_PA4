@@ -1,0 +1,382 @@
+[
+ {
+  "row": 0,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_resources.csv",
+     "m": {
+      "arch": "dense"
+     },
+     "c": "softmax_pairs_per_layer_T256"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "131,584"
+ },
+ {
+  "row": 0,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_resources.csv",
+     "m": {
+      "arch": "dense"
+     },
+     "c": "state_bytes_per_layer_fp32"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "262,144"
+ },
+ {
+  "row": 0,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_resources.csv",
+     "m": {
+      "arch": "dense"
+     },
+     "c": "measured_ms_per_update"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "14.0"
+ },
+ {
+  "row": 0,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_resources.csv",
+     "m": {
+      "arch": "dense"
+     },
+     "c": "measured_train_peak_MiB"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "696"
+ },
+ {
+  "row": 1,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_resources.csv",
+     "m": {
+      "arch": "window"
+     },
+     "c": "softmax_pairs_per_layer_T256"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "57,472"
+ },
+ {
+  "row": 1,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_resources.csv",
+     "m": {
+      "arch": "window"
+     },
+     "c": "state_bytes_per_layer_fp32"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "65,536"
+ },
+ {
+  "row": 1,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_resources.csv",
+     "m": {
+      "arch": "window"
+     },
+     "c": "measured_ms_per_update"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "16.1"
+ },
+ {
+  "row": 1,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_resources.csv",
+     "m": {
+      "arch": "window"
+     },
+     "c": "measured_train_peak_MiB"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "696"
+ },
+ {
+  "row": 2,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_resources.csv",
+     "m": {
+      "arch": "dilated"
+     },
+     "c": "softmax_pairs_per_layer_T256"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "45,376"
+ },
+ {
+  "row": 2,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_resources.csv",
+     "m": {
+      "arch": "dilated"
+     },
+     "c": "state_bytes_per_layer_fp32"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "162,304"
+ },
+ {
+  "row": 2,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_resources.csv",
+     "m": {
+      "arch": "dilated"
+     },
+     "c": "measured_ms_per_update"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "16.2"
+ },
+ {
+  "row": 2,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_resources.csv",
+     "m": {
+      "arch": "dilated"
+     },
+     "c": "measured_train_peak_MiB"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "694"
+ },
+ {
+  "row": 3,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_resources.csv",
+     "m": {
+      "arch": "linear"
+     },
+     "c": "softmax_pairs_per_layer_T256"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "0"
+ },
+ {
+  "row": 3,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_resources.csv",
+     "m": {
+      "arch": "linear"
+     },
+     "c": "state_bytes_per_layer_fp32"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "16,896"
+ },
+ {
+  "row": 3,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_resources.csv",
+     "m": {
+      "arch": "linear"
+     },
+     "c": "measured_ms_per_update"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "38.9"
+ },
+ {
+  "row": 3,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_resources.csv",
+     "m": {
+      "arch": "linear"
+     },
+     "c": "measured_train_peak_MiB"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "3,637"
+ },
+ {
+  "row": 4,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_resources.csv",
+     "m": {
+      "arch": "hybrid_l1w16"
+     },
+     "c": "softmax_pairs_per_layer_T256"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "3,976"
+ },
+ {
+  "row": 4,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_resources.csv",
+     "m": {
+      "arch": "hybrid_l1w16"
+     },
+     "c": "state_bytes_per_layer_fp32"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "16,768"
+ },
+ {
+  "row": 4,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_resources.csv",
+     "m": {
+      "arch": "hybrid_l1w16"
+     },
+     "c": "measured_ms_per_update"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "36.0"
+ },
+ {
+  "row": 4,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_resources.csv",
+     "m": {
+      "arch": "hybrid_l1w16"
+     },
+     "c": "measured_train_peak_MiB"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "5,821"
+ }
+]

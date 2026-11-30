@@ -1,0 +1,2594 @@
+[
+ {
+  "row": 0,
+  "col": 0,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      33,
+      "order"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "16"
+ },
+ {
+  "row": 0,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      33,
+      "gold"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "0"
+ },
+ {
+  "row": 0,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      33,
+      "pred_norm"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "0"
+ },
+ {
+  "row": 0,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      33,
+      "ll_per_char",
+      0
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.319"
+ },
+ {
+  "row": 0,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      33,
+      "ll_per_char",
+      1
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.353"
+ },
+ {
+  "row": 0,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      33,
+      "ll_per_char",
+      2
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.451"
+ },
+ {
+  "row": 0,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      33,
+      "ll_per_char",
+      3
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.610"
+ },
+ {
+  "row": 1,
+  "col": 0,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      35,
+      "order"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "16"
+ },
+ {
+  "row": 1,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      35,
+      "gold"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "0"
+ },
+ {
+  "row": 1,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      35,
+      "pred_norm"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "1"
+ },
+ {
+  "row": 1,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      35,
+      "ll_per_char",
+      0
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.394"
+ },
+ {
+  "row": 1,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      35,
+      "ll_per_char",
+      1
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.277"
+ },
+ {
+  "row": 1,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      35,
+      "ll_per_char",
+      2
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.494"
+ },
+ {
+  "row": 1,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      35,
+      "ll_per_char",
+      3
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.690"
+ },
+ {
+  "row": 2,
+  "col": 0,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      36,
+      "order"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "16"
+ },
+ {
+  "row": 2,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      36,
+      "gold"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "0"
+ },
+ {
+  "row": 2,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      36,
+      "pred_norm"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "1"
+ },
+ {
+  "row": 2,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      36,
+      "ll_per_char",
+      0
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.403"
+ },
+ {
+  "row": 2,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      36,
+      "ll_per_char",
+      1
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.292"
+ },
+ {
+  "row": 2,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      36,
+      "ll_per_char",
+      2
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.519"
+ },
+ {
+  "row": 2,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      36,
+      "ll_per_char",
+      3
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.677"
+ },
+ {
+  "row": 3,
+  "col": 0,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      39,
+      "order"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "16"
+ },
+ {
+  "row": 3,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      39,
+      "gold"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "0"
+ },
+ {
+  "row": 3,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      39,
+      "pred_norm"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "1"
+ },
+ {
+  "row": 3,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      39,
+      "ll_per_char",
+      0
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}1.046"
+ },
+ {
+  "row": 3,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      39,
+      "ll_per_char",
+      1
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.422"
+ },
+ {
+  "row": 3,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      39,
+      "ll_per_char",
+      2
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}1.075"
+ },
+ {
+  "row": 3,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      39,
+      "ll_per_char",
+      3
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}1.183"
+ },
+ {
+  "row": 4,
+  "col": 0,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      41,
+      "order"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "16"
+ },
+ {
+  "row": 4,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      41,
+      "gold"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "0"
+ },
+ {
+  "row": 4,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      41,
+      "pred_norm"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "1"
+ },
+ {
+  "row": 4,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      41,
+      "ll_per_char",
+      0
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.362"
+ },
+ {
+  "row": 4,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      41,
+      "ll_per_char",
+      1
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.350"
+ },
+ {
+  "row": 4,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      41,
+      "ll_per_char",
+      2
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.518"
+ },
+ {
+  "row": 4,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      41,
+      "ll_per_char",
+      3
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.735"
+ },
+ {
+  "row": 5,
+  "col": 0,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      42,
+      "order"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "16"
+ },
+ {
+  "row": 5,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      42,
+      "gold"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "0"
+ },
+ {
+  "row": 5,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      42,
+      "pred_norm"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "1"
+ },
+ {
+  "row": 5,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      42,
+      "ll_per_char",
+      0
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.390"
+ },
+ {
+  "row": 5,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      42,
+      "ll_per_char",
+      1
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.366"
+ },
+ {
+  "row": 5,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      42,
+      "ll_per_char",
+      2
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.491"
+ },
+ {
+  "row": 5,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      42,
+      "ll_per_char",
+      3
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.691"
+ },
+ {
+  "row": 6,
+  "col": 0,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      44,
+      "order"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "20"
+ },
+ {
+  "row": 6,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      44,
+      "gold"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "2"
+ },
+ {
+  "row": 6,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      44,
+      "pred_norm"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "2"
+ },
+ {
+  "row": 6,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      44,
+      "ll_per_char",
+      0
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.497"
+ },
+ {
+  "row": 6,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      44,
+      "ll_per_char",
+      1
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.560"
+ },
+ {
+  "row": 6,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      44,
+      "ll_per_char",
+      2
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.334"
+ },
+ {
+  "row": 6,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      44,
+      "ll_per_char",
+      3
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.345"
+ },
+ {
+  "row": 7,
+  "col": 0,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      46,
+      "order"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "20"
+ },
+ {
+  "row": 7,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      46,
+      "gold"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "2"
+ },
+ {
+  "row": 7,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      46,
+      "pred_norm"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "3"
+ },
+ {
+  "row": 7,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      46,
+      "ll_per_char",
+      0
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.548"
+ },
+ {
+  "row": 7,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      46,
+      "ll_per_char",
+      1
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.543"
+ },
+ {
+  "row": 7,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      46,
+      "ll_per_char",
+      2
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.341"
+ },
+ {
+  "row": 7,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      46,
+      "ll_per_char",
+      3
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.333"
+ },
+ {
+  "row": 8,
+  "col": 0,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      47,
+      "order"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "20"
+ },
+ {
+  "row": 8,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      47,
+      "gold"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "2"
+ },
+ {
+  "row": 8,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      47,
+      "pred_norm"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "3"
+ },
+ {
+  "row": 8,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      47,
+      "ll_per_char",
+      0
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.542"
+ },
+ {
+  "row": 8,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      47,
+      "ll_per_char",
+      1
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.554"
+ },
+ {
+  "row": 8,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      47,
+      "ll_per_char",
+      2
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.357"
+ },
+ {
+  "row": 8,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      47,
+      "ll_per_char",
+      3
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.331"
+ },
+ {
+  "row": 9,
+  "col": 0,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      50,
+      "order"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "20"
+ },
+ {
+  "row": 9,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      50,
+      "gold"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "2"
+ },
+ {
+  "row": 9,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      50,
+      "pred_norm"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "3"
+ },
+ {
+  "row": 9,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      50,
+      "ll_per_char",
+      0
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.752"
+ },
+ {
+  "row": 9,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      50,
+      "ll_per_char",
+      1
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.850"
+ },
+ {
+  "row": 9,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      50,
+      "ll_per_char",
+      2
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.904"
+ },
+ {
+  "row": 9,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      50,
+      "ll_per_char",
+      3
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.526"
+ },
+ {
+  "row": 10,
+  "col": 0,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      52,
+      "order"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "20"
+ },
+ {
+  "row": 10,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      52,
+      "gold"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "2"
+ },
+ {
+  "row": 10,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      52,
+      "pred_norm"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "3"
+ },
+ {
+  "row": 10,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      52,
+      "ll_per_char",
+      0
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.483"
+ },
+ {
+  "row": 10,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      52,
+      "ll_per_char",
+      1
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.515"
+ },
+ {
+  "row": 10,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      52,
+      "ll_per_char",
+      2
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.384"
+ },
+ {
+  "row": 10,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      52,
+      "ll_per_char",
+      3
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.379"
+ },
+ {
+  "row": 11,
+  "col": 0,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      53,
+      "order"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "20"
+ },
+ {
+  "row": 11,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      53,
+      "gold"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "2"
+ },
+ {
+  "row": 11,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      53,
+      "pred_norm"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "2"
+ },
+ {
+  "row": 11,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      53,
+      "ll_per_char",
+      0
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.548"
+ },
+ {
+  "row": 11,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      53,
+      "ll_per_char",
+      1
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.536"
+ },
+ {
+  "row": 11,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      53,
+      "ll_per_char",
+      2
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.326"
+ },
+ {
+  "row": 11,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      53,
+      "ll_per_char",
+      3
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.344"
+ },
+ {
+  "row": 12,
+  "col": 0,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      55,
+      "order"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "6"
+ },
+ {
+  "row": 12,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      55,
+      "gold"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "3"
+ },
+ {
+  "row": 12,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      55,
+      "pred_norm"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "3"
+ },
+ {
+  "row": 12,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      55,
+      "ll_per_char",
+      0
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.601"
+ },
+ {
+  "row": 12,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      55,
+      "ll_per_char",
+      1
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.804"
+ },
+ {
+  "row": 12,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      55,
+      "ll_per_char",
+      2
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.718"
+ },
+ {
+  "row": 12,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      55,
+      "ll_per_char",
+      3
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.527"
+ },
+ {
+  "row": 13,
+  "col": 0,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      57,
+      "order"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "6"
+ },
+ {
+  "row": 13,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      57,
+      "gold"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "3"
+ },
+ {
+  "row": 13,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      57,
+      "pred_norm"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "3"
+ },
+ {
+  "row": 13,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      57,
+      "ll_per_char",
+      0
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.645"
+ },
+ {
+  "row": 13,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      57,
+      "ll_per_char",
+      1
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.790"
+ },
+ {
+  "row": 13,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      57,
+      "ll_per_char",
+      2
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.765"
+ },
+ {
+  "row": 13,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      57,
+      "ll_per_char",
+      3
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.617"
+ },
+ {
+  "row": 14,
+  "col": 0,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      58,
+      "order"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "6"
+ },
+ {
+  "row": 14,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      58,
+      "gold"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "3"
+ },
+ {
+  "row": 14,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      58,
+      "pred_norm"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "3"
+ },
+ {
+  "row": 14,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      58,
+      "ll_per_char",
+      0
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.659"
+ },
+ {
+  "row": 14,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      58,
+      "ll_per_char",
+      1
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.774"
+ },
+ {
+  "row": 14,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      58,
+      "ll_per_char",
+      2
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.783"
+ },
+ {
+  "row": 14,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      58,
+      "ll_per_char",
+      3
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.613"
+ },
+ {
+  "row": 15,
+  "col": 0,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      61,
+      "order"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "6"
+ },
+ {
+  "row": 15,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      61,
+      "gold"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "3"
+ },
+ {
+  "row": 15,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      61,
+      "pred_norm"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "2"
+ },
+ {
+  "row": 15,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      61,
+      "ll_per_char",
+      0
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}1.085"
+ },
+ {
+  "row": 15,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      61,
+      "ll_per_char",
+      1
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}1.149"
+ },
+ {
+  "row": 15,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      61,
+      "ll_per_char",
+      2
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}1.050"
+ },
+ {
+  "row": 15,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      61,
+      "ll_per_char",
+      3
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}1.083"
+ },
+ {
+  "row": 16,
+  "col": 0,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      63,
+      "order"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "6"
+ },
+ {
+  "row": 16,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      63,
+      "gold"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "3"
+ },
+ {
+  "row": 16,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      63,
+      "pred_norm"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "3"
+ },
+ {
+  "row": 16,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      63,
+      "ll_per_char",
+      0
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.712"
+ },
+ {
+  "row": 16,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      63,
+      "ll_per_char",
+      1
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.922"
+ },
+ {
+  "row": 16,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      63,
+      "ll_per_char",
+      2
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.751"
+ },
+ {
+  "row": 16,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      63,
+      "ll_per_char",
+      3
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.538"
+ },
+ {
+  "row": 17,
+  "col": 0,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      64,
+      "order"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "6"
+ },
+ {
+  "row": 17,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      64,
+      "gold"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "3"
+ },
+ {
+  "row": 17,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      64,
+      "pred_norm"
+     ]
+    },
+    "fmt": "raw"
+   }
+  ],
+  "text": "0"
+ },
+ {
+  "row": 17,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      64,
+      "ll_per_char",
+      0
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.627"
+ },
+ {
+  "row": 17,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      64,
+      "ll_per_char",
+      1
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.885"
+ },
+ {
+  "row": 17,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      64,
+      "ll_per_char",
+      2
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.703"
+ },
+ {
+  "row": 17,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/qualitative_hellaswag.json",
+     "p": [
+      "rows",
+      64,
+      "ll_per_char",
+      3
+     ]
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.659"
+ }
+]

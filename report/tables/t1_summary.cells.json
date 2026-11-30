@@ -1,0 +1,1959 @@
+[
+ {
+  "row": 0,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "fp16"
+     },
+     "c": "wiki_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "16.11"
+ },
+ {
+  "row": 0,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "fp16"
+     },
+     "c": "c4_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "14.96"
+ },
+ {
+  "row": 0,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "fp16"
+     },
+     "c": "hs_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "69.4"
+ },
+ {
+  "row": 0,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "fp16"
+     },
+     "c": "hs512_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "58.4"
+ },
+ {
+  "row": 0,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q1_rtn_int8"
+     },
+     "c": "effective_bits_incl_meta"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "8.19"
+ },
+ {
+  "row": 0,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q1_rtn_int8"
+     },
+     "c": "wiki_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "16.08"
+ },
+ {
+  "row": 0,
+  "col": 10,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q1_rtn_int8"
+     },
+     "c": "c4_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "14.97"
+ },
+ {
+  "row": 0,
+  "col": 12,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q1_rtn_int8"
+     },
+     "c": "hs512_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "58.2"
+ },
+ {
+  "row": 0,
+  "col": 13,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q1_rtn_int8"
+     },
+     "c": "d_hs_acc_norm_pp_paired"
+    },
+    "fmt": "s1"
+   }
+  ],
+  "text": "\\ensuremath{-}0.2"
+ },
+ {
+  "row": 1,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p1_mag_s25"
+     },
+     "c": "effective_bits_incl_meta"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "13.00"
+ },
+ {
+  "row": 1,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p1_mag_s25"
+     },
+     "c": "wiki_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "21.33"
+ },
+ {
+  "row": 1,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p1_mag_s25"
+     },
+     "c": "c4_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "17.99"
+ },
+ {
+  "row": 1,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p1_mag_s25"
+     },
+     "c": "hs512_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "58.8"
+ },
+ {
+  "row": 1,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p1_mag_s25"
+     },
+     "c": "d_hs_acc_norm_pp_paired"
+    },
+    "fmt": "s1"
+   }
+  ],
+  "text": "+0.4"
+ },
+ {
+  "row": 1,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q1_rtn_int4"
+     },
+     "c": "effective_bits_incl_meta"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "4.16"
+ },
+ {
+  "row": 1,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q1_rtn_int4"
+     },
+     "c": "wiki_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "18.90"
+ },
+ {
+  "row": 1,
+  "col": 10,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q1_rtn_int4"
+     },
+     "c": "c4_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "16.73"
+ },
+ {
+  "row": 1,
+  "col": 11,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q1_rtn_int4"
+     },
+     "c": "hs_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "66.9"
+ },
+ {
+  "row": 1,
+  "col": 12,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q1_rtn_int4"
+     },
+     "c": "hs512_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "57.6"
+ },
+ {
+  "row": 1,
+  "col": 13,
+  "tmpl": "{0}$^\\dagger$",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q1_rtn_int4"
+     },
+     "c": "d_hs_acc_norm_pp_paired"
+    },
+    "fmt": "s1"
+   }
+  ],
+  "text": "\\ensuremath{-}2.5$^\\dagger$"
+ },
+ {
+  "row": 2,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p1_mag_s50"
+     },
+     "c": "effective_bits_incl_meta"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "9.00"
+ },
+ {
+  "row": 2,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p1_mag_s50"
+     },
+     "c": "wiki_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "127.80"
+ },
+ {
+  "row": 2,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p1_mag_s50"
+     },
+     "c": "c4_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "102.46"
+ },
+ {
+  "row": 2,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p1_mag_s50"
+     },
+     "c": "hs_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "39.9"
+ },
+ {
+  "row": 2,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p1_mag_s50"
+     },
+     "c": "hs512_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "41.4"
+ },
+ {
+  "row": 2,
+  "col": 6,
+  "tmpl": "{0}$^\\dagger$",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p1_mag_s50"
+     },
+     "c": "d_hs_acc_norm_pp_paired"
+    },
+    "fmt": "s1"
+   }
+  ],
+  "text": "\\ensuremath{-}29.5$^\\dagger$"
+ },
+ {
+  "row": 2,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q1_rtn_int3"
+     },
+     "c": "effective_bits_incl_meta"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "3.15"
+ },
+ {
+  "row": 2,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q1_rtn_int3"
+     },
+     "c": "wiki_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "40.53"
+ },
+ {
+  "row": 2,
+  "col": 10,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q1_rtn_int3"
+     },
+     "c": "c4_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "30.57"
+ },
+ {
+  "row": 2,
+  "col": 11,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q1_rtn_int3"
+     },
+     "c": "hs_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "56.1"
+ },
+ {
+  "row": 2,
+  "col": 12,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q1_rtn_int3"
+     },
+     "c": "hs512_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "50.8"
+ },
+ {
+  "row": 2,
+  "col": 13,
+  "tmpl": "{0}$^\\dagger$",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q1_rtn_int3"
+     },
+     "c": "d_hs_acc_norm_pp_paired"
+    },
+    "fmt": "s1"
+   }
+  ],
+  "text": "\\ensuremath{-}13.2$^\\dagger$"
+ },
+ {
+  "row": 3,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p1_mag_s75"
+     },
+     "c": "effective_bits_incl_meta"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "5.00"
+ },
+ {
+  "row": 3,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p1_mag_s75"
+     },
+     "c": "wiki_ppl"
+    },
+    "fmt": "sci1"
+   }
+  ],
+  "text": "\\ensuremath{1.6\\times10^{6}}"
+ },
+ {
+  "row": 3,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p1_mag_s75"
+     },
+     "c": "c4_ppl"
+    },
+    "fmt": "sci1"
+   }
+  ],
+  "text": "\\ensuremath{1.2\\times10^{6}}"
+ },
+ {
+  "row": 3,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p1_mag_s75"
+     },
+     "c": "hs512_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "27.9"
+ },
+ {
+  "row": 3,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p1_mag_s75"
+     },
+     "c": "d_hs_acc_norm_pp_paired"
+    },
+    "fmt": "s1"
+   }
+  ],
+  "text": "\\ensuremath{-}30.5"
+ },
+ {
+  "row": 3,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q2_awq_int8"
+     },
+     "c": "effective_bits_incl_meta"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "8.19"
+ },
+ {
+  "row": 3,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q2_awq_int8"
+     },
+     "c": "wiki_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "16.11"
+ },
+ {
+  "row": 3,
+  "col": 10,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q2_awq_int8"
+     },
+     "c": "c4_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "14.97"
+ },
+ {
+  "row": 3,
+  "col": 12,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q2_awq_int8"
+     },
+     "c": "hs512_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "58.2"
+ },
+ {
+  "row": 3,
+  "col": 13,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q2_awq_int8"
+     },
+     "c": "d_hs_acc_norm_pp_paired"
+    },
+    "fmt": "s1"
+   }
+  ],
+  "text": "\\ensuremath{-}0.2"
+ },
+ {
+  "row": 4,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p2_wanda_s25"
+     },
+     "c": "effective_bits_incl_meta"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "13.00"
+ },
+ {
+  "row": 4,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p2_wanda_s25"
+     },
+     "c": "wiki_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "16.54"
+ },
+ {
+  "row": 4,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p2_wanda_s25"
+     },
+     "c": "c4_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "15.38"
+ },
+ {
+  "row": 4,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p2_wanda_s25"
+     },
+     "c": "hs512_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "59.6"
+ },
+ {
+  "row": 4,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p2_wanda_s25"
+     },
+     "c": "d_hs_acc_norm_pp_paired"
+    },
+    "fmt": "s1"
+   }
+  ],
+  "text": "+1.2"
+ },
+ {
+  "row": 4,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q2_awq_int4"
+     },
+     "c": "effective_bits_incl_meta"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "4.16"
+ },
+ {
+  "row": 4,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q2_awq_int4"
+     },
+     "c": "wiki_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "17.74"
+ },
+ {
+  "row": 4,
+  "col": 10,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q2_awq_int4"
+     },
+     "c": "c4_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "15.95"
+ },
+ {
+  "row": 4,
+  "col": 11,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q2_awq_int4"
+     },
+     "c": "hs_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "67.6"
+ },
+ {
+  "row": 4,
+  "col": 12,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q2_awq_int4"
+     },
+     "c": "hs512_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "58.0"
+ },
+ {
+  "row": 4,
+  "col": 13,
+  "tmpl": "{0}$^\\dagger$",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q2_awq_int4"
+     },
+     "c": "d_hs_acc_norm_pp_paired"
+    },
+    "fmt": "s1"
+   }
+  ],
+  "text": "\\ensuremath{-}1.8$^\\dagger$"
+ },
+ {
+  "row": 5,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p2_wanda_s50"
+     },
+     "c": "effective_bits_incl_meta"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "9.00"
+ },
+ {
+  "row": 5,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p2_wanda_s50"
+     },
+     "c": "wiki_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "25.41"
+ },
+ {
+  "row": 5,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p2_wanda_s50"
+     },
+     "c": "c4_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "21.11"
+ },
+ {
+  "row": 5,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p2_wanda_s50"
+     },
+     "c": "hs_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "57.8"
+ },
+ {
+  "row": 5,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p2_wanda_s50"
+     },
+     "c": "hs512_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "53.3"
+ },
+ {
+  "row": 5,
+  "col": 6,
+  "tmpl": "{0}$^\\dagger$",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p2_wanda_s50"
+     },
+     "c": "d_hs_acc_norm_pp_paired"
+    },
+    "fmt": "s1"
+   }
+  ],
+  "text": "\\ensuremath{-}11.6$^\\dagger$"
+ },
+ {
+  "row": 5,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q2_awq_int3"
+     },
+     "c": "effective_bits_incl_meta"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "3.15"
+ },
+ {
+  "row": 5,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q2_awq_int3"
+     },
+     "c": "wiki_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "25.72"
+ },
+ {
+  "row": 5,
+  "col": 10,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q2_awq_int3"
+     },
+     "c": "c4_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "21.13"
+ },
+ {
+  "row": 5,
+  "col": 11,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q2_awq_int3"
+     },
+     "c": "hs_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "60.4"
+ },
+ {
+  "row": 5,
+  "col": 12,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q2_awq_int3"
+     },
+     "c": "hs512_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "52.7"
+ },
+ {
+  "row": 5,
+  "col": 13,
+  "tmpl": "{0}$^\\dagger$",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q2_awq_int3"
+     },
+     "c": "d_hs_acc_norm_pp_paired"
+    },
+    "fmt": "s1"
+   }
+  ],
+  "text": "\\ensuremath{-}9.0$^\\dagger$"
+ },
+ {
+  "row": 6,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p2_wanda_s75"
+     },
+     "c": "effective_bits_incl_meta"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "5.00"
+ },
+ {
+  "row": 6,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p2_wanda_s75"
+     },
+     "c": "wiki_ppl"
+    },
+    "fmt": "sci1"
+   }
+  ],
+  "text": "\\ensuremath{2.8\\times10^{3}}"
+ },
+ {
+  "row": 6,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p2_wanda_s75"
+     },
+     "c": "c4_ppl"
+    },
+    "fmt": "sci1"
+   }
+  ],
+  "text": "\\ensuremath{1.8\\times10^{3}}"
+ },
+ {
+  "row": 6,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p2_wanda_s75"
+     },
+     "c": "hs512_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "29.1"
+ },
+ {
+  "row": 6,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p2_wanda_s75"
+     },
+     "c": "d_hs_acc_norm_pp_paired"
+    },
+    "fmt": "s1"
+   }
+  ],
+  "text": "\\ensuremath{-}29.3"
+ },
+ {
+  "row": 6,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q3_int4budget"
+     },
+     "c": "effective_bits_incl_meta"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "4.16"
+ },
+ {
+  "row": 6,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q3_int4budget"
+     },
+     "c": "wiki_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "17.46"
+ },
+ {
+  "row": 6,
+  "col": 10,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q3_int4budget"
+     },
+     "c": "c4_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "15.88"
+ },
+ {
+  "row": 6,
+  "col": 11,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q3_int4budget"
+     },
+     "c": "hs_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "67.6"
+ },
+ {
+  "row": 6,
+  "col": 12,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q3_int4budget"
+     },
+     "c": "hs512_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "59.0"
+ },
+ {
+  "row": 6,
+  "col": 13,
+  "tmpl": "{0}$^\\dagger$",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q3_int4budget"
+     },
+     "c": "d_hs_acc_norm_pp_paired"
+    },
+    "fmt": "s1"
+   }
+  ],
+  "text": "\\ensuremath{-}1.8$^\\dagger$"
+ },
+ {
+  "row": 7,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p3_s50"
+     },
+     "c": "effective_bits_incl_meta"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "9.00"
+ },
+ {
+  "row": 7,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p3_s50"
+     },
+     "c": "wiki_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "24.21"
+ },
+ {
+  "row": 7,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p3_s50"
+     },
+     "c": "c4_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "20.69"
+ },
+ {
+  "row": 7,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p3_s50"
+     },
+     "c": "hs_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "57.6"
+ },
+ {
+  "row": 7,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p3_s50"
+     },
+     "c": "hs512_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "52.5"
+ },
+ {
+  "row": 7,
+  "col": 6,
+  "tmpl": "{0}$^\\dagger$",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p3_s50"
+     },
+     "c": "d_hs_acc_norm_pp_paired"
+    },
+    "fmt": "s1"
+   }
+  ],
+  "text": "\\ensuremath{-}11.7$^\\dagger$"
+ },
+ {
+  "row": 7,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q3_int3budget"
+     },
+     "c": "effective_bits_incl_meta"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "3.15"
+ },
+ {
+  "row": 7,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q3_int3budget"
+     },
+     "c": "wiki_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "24.31"
+ },
+ {
+  "row": 7,
+  "col": 10,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q3_int3budget"
+     },
+     "c": "c4_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "20.08"
+ },
+ {
+  "row": 7,
+  "col": 11,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q3_int3budget"
+     },
+     "c": "hs_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "61.4"
+ },
+ {
+  "row": 7,
+  "col": 12,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q3_int3budget"
+     },
+     "c": "hs512_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "54.3"
+ },
+ {
+  "row": 7,
+  "col": 13,
+  "tmpl": "{0}$^\\dagger$",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q3_int3budget"
+     },
+     "c": "d_hs_acc_norm_pp_paired"
+    },
+    "fmt": "s1"
+   }
+  ],
+  "text": "\\ensuremath{-}8.0$^\\dagger$"
+ },
+ {
+  "row": 8,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p3_s75"
+     },
+     "c": "effective_bits_incl_meta"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "5.00"
+ },
+ {
+  "row": 8,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p3_s75"
+     },
+     "c": "wiki_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "268.75"
+ },
+ {
+  "row": 8,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p3_s75"
+     },
+     "c": "c4_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "185.74"
+ },
+ {
+  "row": 8,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p3_s75"
+     },
+     "c": "hs512_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "35.7"
+ },
+ {
+  "row": 8,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p3_s75"
+     },
+     "c": "d_hs_acc_norm_pp_paired"
+    },
+    "fmt": "s1"
+   }
+  ],
+  "text": "\\ensuremath{-}22.7"
+ },
+ {
+  "row": 8,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q2_awq_int2_probe"
+     },
+     "c": "effective_bits_incl_meta"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "2.14"
+ },
+ {
+  "row": 8,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q2_awq_int2_probe"
+     },
+     "c": "wiki_ppl"
+    },
+    "fmt": "sci1"
+   }
+  ],
+  "text": "\\ensuremath{1.3\\times10^{5}}"
+ },
+ {
+  "row": 8,
+  "col": 10,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q2_awq_int2_probe"
+     },
+     "c": "c4_ppl"
+    },
+    "fmt": "sci1"
+   }
+  ],
+  "text": "\\ensuremath{1.4\\times10^{5}}"
+ },
+ {
+  "row": 8,
+  "col": 12,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q2_awq_int2_probe"
+     },
+     "c": "hs512_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "29.5"
+ },
+ {
+  "row": 8,
+  "col": 13,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "q2_awq_int2_probe"
+     },
+     "c": "d_hs_acc_norm_pp_paired"
+    },
+    "fmt": "s1"
+   }
+  ],
+  "text": "\\ensuremath{-}28.9"
+ },
+ {
+  "row": 9,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p2_wanda_2of4"
+     },
+     "c": "effective_bits_incl_meta"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "9.00"
+ },
+ {
+  "row": 9,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p2_wanda_2of4"
+     },
+     "c": "wiki_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "66.98"
+ },
+ {
+  "row": 9,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p2_wanda_2of4"
+     },
+     "c": "c4_ppl"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "51.25"
+ },
+ {
+  "row": 9,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p2_wanda_2of4"
+     },
+     "c": "hs512_acc_norm"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "43.9"
+ },
+ {
+  "row": 9,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/summary_all_conditions.csv",
+     "m": {
+      "condition": "p2_wanda_2of4"
+     },
+     "c": "d_hs_acc_norm_pp_paired"
+    },
+    "fmt": "s1"
+   }
+  ],
+  "text": "\\ensuremath{-}14.5"
+ }
+]

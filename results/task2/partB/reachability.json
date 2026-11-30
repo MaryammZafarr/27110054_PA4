@@ -1,0 +1,254 @@
+[
+ {
+  "kind": "dense",
+  "max_two_layer_span": 255,
+  "per_cell": {
+   "K4/far": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K4/mixed": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K4/near": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K8/far": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K8/mixed": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K8/near": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K16/far": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K16/mixed": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K16/near": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   }
+  }
+ },
+ {
+  "kind": "window",
+  "max_two_layer_span": 126,
+  "per_cell": {
+   "K4/far": {
+    "frac_value_reachable_2layers": 0.0,
+    "frac_value_in_direct_1layer_access": 0.0
+   },
+   "K4/mixed": {
+    "frac_value_reachable_2layers": 0.49755859375,
+    "frac_value_in_direct_1layer_access": 0.24658203125
+   },
+   "K4/near": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K8/far": {
+    "frac_value_reachable_2layers": 0.0,
+    "frac_value_in_direct_1layer_access": 0.0
+   },
+   "K8/mixed": {
+    "frac_value_reachable_2layers": 0.499267578125,
+    "frac_value_in_direct_1layer_access": 0.2305908203125
+   },
+   "K8/near": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K16/far": {
+    "frac_value_reachable_2layers": 0.0,
+    "frac_value_in_direct_1layer_access": 0.0
+   },
+   "K16/mixed": {
+    "frac_value_reachable_2layers": 0.4974365234375,
+    "frac_value_in_direct_1layer_access": 0.212646484375
+   },
+   "K16/near": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   }
+  }
+ },
+ {
+  "kind": "dilated",
+  "max_two_layer_span": 255,
+  "per_cell": {
+   "K4/far": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 0.2509765625
+   },
+   "K4/mixed": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 0.437255859375
+   },
+   "K4/near": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K8/far": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 0.254150390625
+   },
+   "K8/mixed": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 0.4266357421875
+   },
+   "K8/near": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K16/far": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 0.246826171875
+   },
+   "K16/mixed": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 0.4139404296875
+   },
+   "K16/near": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   }
+  }
+ },
+ {
+  "kind": "linear",
+  "max_two_layer_span": 255,
+  "per_cell": {
+   "K4/far": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K4/mixed": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K4/near": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K8/far": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K8/mixed": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K8/near": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K16/far": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K16/mixed": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K16/near": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   }
+  }
+ },
+ {
+  "kind": "hybrid_l1w16",
+  "max_two_layer_span": 255,
+  "per_cell": {
+   "K4/far": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K4/mixed": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K4/near": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K8/far": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K8/mixed": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K8/near": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K16/far": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K16/mixed": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K16/near": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   }
+  }
+ },
+ {
+  "kind": "hybrid_l2w16",
+  "max_two_layer_span": 255,
+  "per_cell": {
+   "K4/far": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K4/mixed": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K4/near": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K8/far": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K8/mixed": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K8/near": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K16/far": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K16/mixed": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   },
+   "K16/near": {
+    "frac_value_reachable_2layers": 1.0,
+    "frac_value_in_direct_1layer_access": 1.0
+   }
+  }
+ }
+]

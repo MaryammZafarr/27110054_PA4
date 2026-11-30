@@ -1,0 +1,110 @@
+[
+ {
+  "L": 256,
+  "dtype": "float32",
+  "tile": 128,
+  "dense_scores_bytes": 2097152,
+  "dense_scores_plus_probs_bytes": 4194304,
+  "tiled_tile_scores_bytes": 524288,
+  "tiled_running_stats_bytes": 270336
+ },
+ {
+  "L": 256,
+  "dtype": "float16",
+  "tile": 128,
+  "dense_scores_bytes": 1048576,
+  "dense_scores_plus_probs_bytes": 2097152,
+  "tiled_tile_scores_bytes": 524288,
+  "tiled_running_stats_bytes": 270336
+ },
+ {
+  "L": 512,
+  "dtype": "float32",
+  "tile": 128,
+  "dense_scores_bytes": 8388608,
+  "dense_scores_plus_probs_bytes": 16777216,
+  "tiled_tile_scores_bytes": 524288,
+  "tiled_running_stats_bytes": 270336
+ },
+ {
+  "L": 512,
+  "dtype": "float16",
+  "tile": 128,
+  "dense_scores_bytes": 4194304,
+  "dense_scores_plus_probs_bytes": 8388608,
+  "tiled_tile_scores_bytes": 524288,
+  "tiled_running_stats_bytes": 270336
+ },
+ {
+  "L": 1024,
+  "dtype": "float32",
+  "tile": 128,
+  "dense_scores_bytes": 33554432,
+  "dense_scores_plus_probs_bytes": 67108864,
+  "tiled_tile_scores_bytes": 524288,
+  "tiled_running_stats_bytes": 270336
+ },
+ {
+  "L": 1024,
+  "dtype": "float16",
+  "tile": 128,
+  "dense_scores_bytes": 16777216,
+  "dense_scores_plus_probs_bytes": 33554432,
+  "tiled_tile_scores_bytes": 524288,
+  "tiled_running_stats_bytes": 270336
+ },
+ {
+  "L": 2048,
+  "dtype": "float32",
+  "tile": 128,
+  "dense_scores_bytes": 134217728,
+  "dense_scores_plus_probs_bytes": 268435456,
+  "tiled_tile_scores_bytes": 524288,
+  "tiled_running_stats_bytes": 270336
+ },
+ {
+  "L": 2048,
+  "dtype": "float16",
+  "tile": 128,
+  "dense_scores_bytes": 67108864,
+  "dense_scores_plus_probs_bytes": 134217728,
+  "tiled_tile_scores_bytes": 524288,
+  "tiled_running_stats_bytes": 270336
+ },
+ {
+  "L": 4096,
+  "dtype": "float32",
+  "tile": 128,
+  "dense_scores_bytes": 536870912,
+  "dense_scores_plus_probs_bytes": 1073741824,
+  "tiled_tile_scores_bytes": 524288,
+  "tiled_running_stats_bytes": 270336
+ },
+ {
+  "L": 4096,
+  "dtype": "float16",
+  "tile": 128,
+  "dense_scores_bytes": 268435456,
+  "dense_scores_plus_probs_bytes": 536870912,
+  "tiled_tile_scores_bytes": 524288,
+  "tiled_running_stats_bytes": 270336
+ },
+ {
+  "L": 8192,
+  "dtype": "float32",
+  "tile": 128,
+  "dense_scores_bytes": 2147483648,
+  "dense_scores_plus_probs_bytes": 4294967296,
+  "tiled_tile_scores_bytes": 524288,
+  "tiled_running_stats_bytes": 270336
+ },
+ {
+  "L": 8192,
+  "dtype": "float16",
+  "tile": 128,
+  "dense_scores_bytes": 1073741824,
+  "dense_scores_plus_probs_bytes": 2147483648,
+  "tiled_tile_scores_bytes": 524288,
+  "tiled_running_stats_bytes": 270336
+ }
+]

@@ -1,0 +1,14 @@
+{
+ "chat_template_rendering_of_placeholder": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\n<USER_TEXT><|im_end|>\n<|im_start|>assistant\n",
+ "messages": [
+  {
+   "role": "user",
+   "content": "<user_text>"
+  }
+ ],
+ "add_generation_prompt": true,
+ "system_prompt": "tokenizer default (Qwen2.5 chat template)",
+ "context_suffix_split": "context = tokens starting before 'QUESTION_BEGIN'; suffix = the rest",
+ "answer_extractor": "first match of (?<!\\d)\\d{5}(?!\\d) in the greedy output (<= 16 new tokens)",
+ "reference_answer": "the 5 gold code digit tokens (teacher-forced NLL and KL)"
+}

@@ -1,0 +1,91 @@
+{
+ "rows": [
+  {
+   "text": "Example 123",
+   "ids_equal": true,
+   "chat_ids_equal": true,
+   "n_chat_ids": 34
+  },
+  {
+   "text": "Hello there",
+   "ids_equal": true,
+   "chat_ids_equal": true,
+   "n_chat_ids": 31
+  },
+  {
+   "text": "A complicated example with \ud835\udf0b",
+   "ids_equal": true,
+   "chat_ids_equal": true,
+   "n_chat_ids": 36
+  },
+  {
+   "text": "Natalia sold clips to 48 of her friends in April.",
+   "ids_equal": true,
+   "chat_ids_equal": true,
+   "n_chat_ids": 44
+  },
+  {
+   "text": "Return only the month.",
+   "ids_equal": true,
+   "chat_ids_equal": true,
+   "n_chat_ids": 34
+  },
+  {
+   "text": "Janet\u2019s ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder at the farmers' market daily for $2 per fresh duck egg. How much in dollars does she make every day at the farmers' market?",
+   "ids_equal": true,
+   "chat_ids_equal": true,
+   "n_chat_ids": 94
+  },
+  {
+   "text": "Marissa is hiking a 12-mile trail. She took 1 hour to walk the first 4 miles, then another hour to walk the next two miles. If she wants her average speed to be 4 miles per hour, what speed (in miles per hour) does she need to walk the remaining distance?",
+   "ids_equal": true,
+   "chat_ids_equal": true,
+   "n_chat_ids": 94
+  },
+  {
+   "text": "I have 10 liters of orange drink that are two-thirds water and I wish to add it to 15 liters of pineapple drink that is three-fifths water. But as I pour it, I spill one liter of the orange drink. How much water is in the remaining 24 liters?",
+   "ids_equal": true,
+   "chat_ids_equal": true,
+   "n_chat_ids": 92
+  },
+  {
+   "text": "A basket contains 25 oranges among which 1 is bad, 20% are unripe, 2 are sour and the rest are good. How many oranges are good?",
+   "ids_equal": true,
+   "chat_ids_equal": true,
+   "n_chat_ids": 67
+  },
+  {
+   "text": "Entry country_code=FR; timestamp=2020. Extract the two-letter code only.",
+   "ids_equal": true,
+   "chat_ids_equal": true,
+   "n_chat_ids": 49
+  },
+  {
+   "text": "Which month is encoded in the date-field: 2024-03-10? Answer with the full month name.",
+   "ids_equal": true,
+   "chat_ids_equal": true,
+   "n_chat_ids": 57
+  },
+  {
+   "text": "JSON line {\"count\": 3394, \"batch\": 900}. Give count as digits, nothing else.",
+   "ids_equal": true,
+   "chat_ids_equal": true,
+   "n_chat_ids": 56
+  },
+  {
+   "text": "Entry country_code=FR; timestamp=2022. Extract the two-letter code only.",
+   "ids_equal": true,
+   "chat_ids_equal": true,
+   "n_chat_ids": 49
+  }
+ ],
+ "all_equal": true,
+ "eos_ids_config": [
+  151645,
+  151643
+ ],
+ "eos_ids_from_tokenizer": [
+  151643,
+  151645
+ ]
+}

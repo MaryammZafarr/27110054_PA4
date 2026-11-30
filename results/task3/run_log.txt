@@ -1,0 +1,146 @@
+===== stage setup  (t=0s)
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795775648.152812     102 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+===== stage sampler_check  (t=12s)
+  Markov chi2 pass=False correct/g2: p=0.387, correct/g4: p=0.00459, negative_residual_is_p/g2: p=0, negative_no_target_rollback/g2: p=0
+===== stage banks  (t=1090s)
+  bank teacher: 20/120
+  bank teacher: 40/120
+  bank teacher: 60/120
+  bank teacher: 80/120
+  bank teacher: 100/120
+  bank teacher: 120/120
+  bank original_draft: 20/120
+  bank original_draft: 40/120
+  bank original_draft: 60/120
+  bank original_draft: 80/120
+  bank original_draft: 100/120
+  bank original_draft: 120/120
+===== stage costs  (t=1977s)
+all requested stages finished in 1995s
+===== stage spec_original  (t=0s)
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795777643.619502     201 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+  spec main original gamma=2 rep=0 (402s)
+  spec main original gamma=2 rep=1 (388s)
+  spec main original gamma=4 rep=0 (415s)
+  spec main original gamma=4 rep=1 (407s)
+  spec fixed64 original gamma=2 rep=0 (121s)
+  spec fixed64 original gamma=2 rep=1 (125s)
+  spec fixed64 original gamma=4 rep=0 (131s)
+  spec fixed64 original gamma=4 rep=1 (130s)
+===== stage spec_bank  (t=2130s)
+  bank exact_spec_original_gamma4: 20/120
+  bank exact_spec_original_gamma4: 40/120
+  bank exact_spec_original_gamma4: 60/120
+  bank exact_spec_original_gamma4: 80/120
+  bank exact_spec_original_gamma4: 100/120
+  bank exact_spec_original_gamma4: 120/120
+all requested stages finished in 2647s
+===== stage teacher_pool  (t=0s)
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795780296.409140     230 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+===== stage dev_bank  (t=471s)
+===== stage distill  (t=484s)
+  distilled offpolicy_s6304: 157 updates, scored 30000+10000, skipped 0 (174s)
+  distilled offpolicy_s6305: 157 updates, scored 30000+10000, skipped 0 (173s)
+  distilled onpolicy_s6304: 157 updates, scored 30000+10000, skipped 1 (2190s)
+  distilled onpolicy_s6305: 157 updates, scored 30000+10000, skipped 1 (2225s)
+===== stage select  (t=5248s)
+===== stage merge  (t=5300s)
+all requested stages finished in 5316s
+===== stage analysis  (t=0s)
+analysis written to /kaggle/working/results/task3/tables and /kaggle/working/results/task3/figures
+all requested stages finished in 6s
+re-compressed restored files: ['/kaggle/working/results/task3/banks/teacher.jsonl', '/kaggle/working/results/task3/banks/original_draft.jsonl', '/kaggle/working/results/task3/banks/exact_spec_original_gamma4.jsonl', '/kaggle/working/results/task3/distill/teacher_pool.jsonl', '/kaggle/working/results/task3/data/dev_bank.jsonl']
+===== stage student_banks  (t=0s)
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795788347.438955     104 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+  bank student_offpolicy_s6304: 20/120
+  bank student_offpolicy_s6304: 40/120
+  bank student_offpolicy_s6304: 60/120
+  bank student_offpolicy_s6304: 80/120
+  bank student_offpolicy_s6304: 100/120
+  bank student_offpolicy_s6304: 120/120
+  bank student_offpolicy_s6305: 20/120
+  bank student_offpolicy_s6305: 40/120
+  bank student_offpolicy_s6305: 60/120
+  bank student_offpolicy_s6305: 80/120
+  bank student_offpolicy_s6305: 100/120
+  bank student_offpolicy_s6305: 120/120
+  bank student_onpolicy_s6304: 20/120
+  bank student_onpolicy_s6304: 40/120
+  bank student_onpolicy_s6304: 60/120
+  bank student_onpolicy_s6304: 80/120
+  bank student_onpolicy_s6304: 100/120
+  bank student_onpolicy_s6304: 120/120
+  bank student_onpolicy_s6305: 20/120
+  bank student_onpolicy_s6305: 40/120
+  bank student_onpolicy_s6305: 60/120
+  bank student_onpolicy_s6305: 80/120
+  bank student_onpolicy_s6305: 100/120
+  bank student_onpolicy_s6305: 120/120
+===== stage align  (t=1652s)
+  align teacher: 17590 rows (55s)
+  align original_draft: 18270 rows (31s)
+  align exact_spec_original_gamma4: 17545 rows (31s)
+  align student_offpolicy_s6304: 18000 rows (31s)
+  align student_offpolicy_s6305: 16980 rows (31s)
+  align student_onpolicy_s6304: 17100 rows (31s)
+  align student_onpolicy_s6305: 17155 rows (31s)
+all requested stages finished in 1899s
+===== stage spec_distilled  (t=0s)
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795790259.137988     205 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+  spec main offpolicy_s6304 gamma=2 rep=0 (390s)
+  spec main offpolicy_s6304 gamma=2 rep=1 (390s)
+  spec main offpolicy_s6304 gamma=4 rep=0 (408s)
+  spec main offpolicy_s6304 gamma=4 rep=1 (411s)
+  spec fixed64 offpolicy_s6304 gamma=2 rep=0 (122s)
+  spec fixed64 offpolicy_s6304 gamma=2 rep=1 (123s)
+  spec fixed64 offpolicy_s6304 gamma=4 rep=0 (131s)
+  spec fixed64 offpolicy_s6304 gamma=4 rep=1 (132s)
+  spec main offpolicy_s6305 gamma=2 rep=0 (402s)
+  spec main offpolicy_s6305 gamma=2 rep=1 (389s)
+  spec main offpolicy_s6305 gamma=4 rep=0 (411s)
+  spec main offpolicy_s6305 gamma=4 rep=1 (406s)
+  spec fixed64 offpolicy_s6305 gamma=2 rep=0 (121s)
+  spec fixed64 offpolicy_s6305 gamma=2 rep=1 (123s)
+  spec fixed64 offpolicy_s6305 gamma=4 rep=0 (129s)
+  spec fixed64 offpolicy_s6305 gamma=4 rep=1 (130s)
+  spec main onpolicy_s6304 gamma=2 rep=0 (387s)
+  spec main onpolicy_s6304 gamma=2 rep=1 (381s)
+  spec main onpolicy_s6304 gamma=4 rep=0 (416s)
+  spec main onpolicy_s6304 gamma=4 rep=1 (407s)
+  spec fixed64 onpolicy_s6304 gamma=2 rep=0 (122s)
+  spec fixed64 onpolicy_s6304 gamma=2 rep=1 (122s)
+  spec fixed64 onpolicy_s6304 gamma=4 rep=0 (128s)
+  spec fixed64 onpolicy_s6304 gamma=4 rep=1 (129s)
+  spec main onpolicy_s6305 gamma=2 rep=0 (391s)
+  spec main onpolicy_s6305 gamma=2 rep=1 (388s)
+  spec main onpolicy_s6305 gamma=4 rep=0 (412s)
+  spec main onpolicy_s6305 gamma=4 rep=1 (409s)
+  spec fixed64 onpolicy_s6305 gamma=2 rep=0 (124s)
+  spec fixed64 onpolicy_s6305 gamma=2 rep=1 (123s)
+  spec fixed64 onpolicy_s6305 gamma=4 rep=0 (129s)
+  spec fixed64 onpolicy_s6305 gamma=4 rep=1 (130s)
+===== stage unmerged  (t=8429s)
+  spec fixed64 offpolicy_s6304_unmerged gamma=2 rep=0 (140s)
+  spec fixed64 offpolicy_s6304_unmerged gamma=4 rep=0 (156s)
+===== stage quality  (t=8766s)
+  quality target rep 0 (62s)
+  quality target rep 1 (65s)
+  quality original rep 0 (42s)
+  quality original rep 1 (41s)
+  quality offpolicy_s6304 rep 0 (42s)
+  quality offpolicy_s6304 rep 1 (41s)
+  quality offpolicy_s6305 rep 0 (42s)
+  quality offpolicy_s6305 rep 1 (41s)
+  quality onpolicy_s6304 rep 0 (42s)
+  quality onpolicy_s6304 rep 1 (41s)
+  quality onpolicy_s6305 rep 0 (42s)
+  quality onpolicy_s6305 rep 1 (41s)
+all requested stages finished in 9308s
+===== stage analysis  (t=0s)
+analysis written to /kaggle/working/results/task3/tables and /kaggle/working/results/task3/figures
+all requested stages finished in 29s

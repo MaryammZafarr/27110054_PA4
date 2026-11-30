@@ -1,0 +1,50 @@
+[
+ {
+  "dtype": "float32",
+  "impl": "dense",
+  "L": 512,
+  "perturbed_from": 201,
+  "max_abs_change_at_or_before_i0": 0.0,
+  "max_abs_change_after_i0": 19.562089920043945
+ },
+ {
+  "dtype": "float32",
+  "impl": "tiled",
+  "L": 512,
+  "perturbed_from": 201,
+  "max_abs_change_at_or_before_i0": 0.0,
+  "max_abs_change_after_i0": 19.56208610534668
+ },
+ {
+  "dtype": "float32",
+  "impl": "sdpa_default",
+  "L": 512,
+  "perturbed_from": 201,
+  "max_abs_change_at_or_before_i0": 0.0,
+  "max_abs_change_after_i0": 19.562088012695312
+ },
+ {
+  "dtype": "float16",
+  "impl": "dense",
+  "L": 512,
+  "perturbed_from": 201,
+  "max_abs_change_at_or_before_i0": 0.0,
+  "max_abs_change_after_i0": 19.578125
+ },
+ {
+  "dtype": "float16",
+  "impl": "tiled",
+  "L": 512,
+  "perturbed_from": 201,
+  "max_abs_change_at_or_before_i0": 0.0,
+  "max_abs_change_after_i0": 19.5625
+ },
+ {
+  "dtype": "float16",
+  "impl": "sdpa_default",
+  "L": 512,
+  "perturbed_from": 201,
+  "max_abs_change_at_or_before_i0": 0.0,
+  "max_abs_change_after_i0": 19.5625
+ }
+]

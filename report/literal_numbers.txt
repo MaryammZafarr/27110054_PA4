@@ -1,0 +1,139 @@
+abstract.tex	5	periments were run with Qwen2.5 models on a si
+abstract.tex	50	ly beats magnitude pruning at 50\% sparsity bec
+abstract.tex	6,	 model still runs as dense FP16, so none is fas
+conclusion.tex	1,	bit kernels and at batch size 1, a 0.5B draft i
+conclusion.tex	0.5	ernels and at batch size 1, a 0.5B draft is almo
+conclusion.tex	1.5	raft is almost as slow as the 1.5B target. 
+intro.tex	1.5	e GPU: {enumerate}[leftmargin=1.5em,itemsep=0pt,
+intro.tex	0	ate}[leftmargin=1.5em,itemsep=0pt,topsep=2pt] 
+intro.tex	2	rgin=1.5em,itemsep=0pt,topsep=2pt]  {Compressi
+intro.tex	5	ep=2pt]  {Compression:} Qwen2.5-1.5B is pruned
+intro.tex	1.5	=2pt]  {Compression:} Qwen2.5-1.5B is pruned and
+intro.tex	0.5	n.  {Speculative decoding:} a 0.5B draft is dist
+intro.tex	5	 a single Kaggle Tesla T4 (sm75) in FP16 with 
+intro.tex	6	 Kaggle Tesla T4 (sm75) in FP16 with PyTorch~2
+intro.tex	2.11	4 (sm75) in FP16 with PyTorch~2.11 and Transforme
+intro.tex	4.57.1.	PyTorch~2.11 and Transformers~4.57.1. Seed 6304 and 
+intro.tex	6304	and Transformers~4.57.1. Seed 6304 and fixed mode
+intro.tex	95	ntervals are paired bootstrap 95\% intervals ba
+intro.tex	10,000	strap 95\% intervals based on 10,000 resamples. 
+task1.tex	1	{Task 1: Pruning and q
+task1.tex	5	 Pruning and quantizing Qwen2.5-1.5B}  {Setup.
+task1.tex	1.5	runing and quantizing Qwen2.5-1.5B}  {Setup.} Ev
+task1.tex	6	dition starts from a fresh FP16 copy of Qwen2.
+task1.tex	5	om a fresh FP16 copy of Qwen2.5-1.5B and compr
+task1.tex	1.5	 a fresh FP16 copy of Qwen2.5-1.5B and compresse
+task1.tex	128	projections ( weights), using 128 C4 calibration
+task1.tex	32	d Q3 settings are selected on 32 separate devel
+task1.tex	2	 on $N{=}$ tokens of WikiText-2 and C4 in sepa
+task1.tex	512	WikiText-2 and C4 in separate 512 token windows.
+task1.tex	128.	-nearest (RTN) with groups of 128. Q2 adds an AWQ
+task1.tex	2,	le scale search, and Q3 picks 2, 3, 4 or 8 bits
+task1.tex	3,	scale search, and Q3 picks 2, 3, 4 or 8 bits pe
+task1.tex	4	le search, and Q3 picks 2, 3, 4 or 8 bits per 
+task1.tex	8	arch, and Q3 picks 2, 3, 4 or 8 bits per proje
+task1.tex	50	removes different weights} At 50\% sparsity, Wa
+task1.tex	2	ity, Wanda reaches a WikiText-2 perplexity of 
+task1.tex	75	t as well as its own size. At 75\% both methods
+task1.tex	75	 {Layer-wise sparsity rescues 75\% pruning but 
+task1.tex	50	y rescues 75\% pruning but at 50\% it only impr
+task1.tex	0.10	lock its own sparsity between 0.10 and 0.85, with
+task1.tex	0.85,	own sparsity between 0.10 and 0.85, with the same 
+task1.tex	75	uniform pruning struggles. At 75\% sparsity, P3
+task1.tex	50	rplexity remains high at . At 50\%, P3 lowers p
+task1.tex	75	on held-out data (Table~). At 75\%, however, th
+task1.tex	50	. Block~ is most sensitive at 50\% sparsity, wh
+task1.tex	75	e block~ is most sensitive at 75\% (Fig.~a). P3
+task1.tex	75	ch \% in the middle blocks at 75\% (Fig.~b). In
+task1.tex	50	 not capture interactions. At 50\%, the sum of 
+task1.tex	75	e joint increase ( vs.\ ). At 75\%, the joint i
+task1.tex	50	the Fisher-weighted error  at 50\% and the bloc
+task1.tex	75	0\% and the block NLL test at 75\%, with the OW
+task1.tex	2	 higher sparsity levels.     {2:4 structure co
+task1.tex	4	igher sparsity levels.     {2:4 structure cost
+task1.tex	50	parsity suggests} At the same 50\% sparsity, th
+task1.tex	2	t the same 50\% sparsity, the 2:4 pattern rais
+task1.tex	4	the same 50\% sparsity, the 2:4 pattern raises
+task1.tex	2	eights sit together. Even so, 2:4 Wanda is sti
+task1.tex	4	ghts sit together. Even so, 2:4 Wanda is still
+task1.tex	3	tested.    {AWQ helps most at 3 bits, and mixe
+task1.tex	50	``The capital of France is'', 50\% Wanda and IN
+task1.tex	50	till produce ``Paris'', while 50\% magnitude pr
+task1.tex	5	he most error per byte. Qwen2.5 shares its key
+task1.tex	8	all, so assigning them nearly 8 bits ( and  on
+task1.tex	50	ing has to store its mask, so 50\% sparsity sti
+task1.tex	9	 so 50\% sparsity still costs 9 bits per weigh
+task1.tex	50	till costs 9 bits per weight: 50\% Wanda needs 
+task1.tex	75	an INT4 AWQ at \,MB, and even 75\% sparsity (\,
+task1.tex	6.	dition still runs as dense FP16. Weight memory 
+task1.tex	6,	ys within a few percent of FP16, and quantized 
+task2.tex	2	{Task 2: Exact attenti
+task2.tex	256	 random tensors with $L$ from 256 to 8,192 ( tim
+task2.tex	8,192	 tensors with $L$ from 256 to 8,192 ( timed repeti
+task2.tex	4,500	ssociative recall (MQAR)  for 4,500 updates with t
+task2.tex	6	els. Part~C compresses the FP16 KV cache of Qw
+task2.tex	5	es the FP16 KV cache of Qwen2.5-1.5B-Instruct 
+task2.tex	1.5	 the FP16 KV cache of Qwen2.5-1.5B-Instruct on 1
+task2.tex	180	e of Qwen2.5-1.5B-Instruct on 180 retrieval prom
+task2.tex	2,048	on 180 retrieval prompts with 2,048 and 4,096 toke
+task2.tex	4,096	rieval prompts with 2,048 and 4,096 token contexts
+task2.tex	6	ache (\,MB against \,MB in FP16), and the ques
+task2.tex	8192	outputs and gradients at $L{=}8192$. Errors remai
+task2.tex	6,	ng level: at most  and  in FP16, and  in FP32 (
+task2.tex	2	ost  and  in FP16, and  in FP32 (Fig.~). On th
+task2.tex	8192	ard and backward pass at $L{=}8192$ against \,ms 
+task2.tex	64	ng (Table~). A window of $W{=}64$ trained on ne
+task2.tex	1	ueries it can reach (, about $1/K$), and its l
+task2.tex	16	oss never even falls to the $ 16$ plateau (Fig.
+task2.tex	16	ils in the same way ( at $K{=}16$) although it 
+task2.tex	4	 Linear attention solves $K{=}4$ and 8, but at
+task2.tex	8,	 attention solves $K{=}4$ and 8, but at $K{=}16
+task2.tex	16	es $K{=}4$ and 8, but at $K{=}16$ its three see
+task2.tex	16	irst get stuck at a loss of $ 16{=}$, where the
+task2.tex	16	re the model picks one of the 16 values in the 
+task2.tex	16	ads use softmax over the last 16 tokens and the
+task2.tex	1	lopment data chose $h_{loc}{=}1$. All three se
+task2.tex	1	$. All three seeds stayed at $1/K$ (--) so non
+task2.tex	5	f the five predictions held (/5) and the hybri
+task2.tex	6	n the number of bytes} The FP16 reference pass
+task2.tex	6	ion-aware eviction matches FP16 (\%, keeping \
+task2.tex	6	idKV  were not tested. The FP16+INT2 hybrid sc
+task2.tex	6	ction happens after a full FP16 prefill, so th
+task2.tex	4,096	so the prefill peak (\,MiB at 4,096 tokens) is unc
+task2.tex	6	tries are turned back into FP16 before attenti
+task2.tex	6	B and peaks at \,MiB, like FP16 (\,MiB; Table~
+task2.tex	6	is -- times slower than an FP16 step.   
+task3.tex	3	{Task 3: Draft distill
+task3.tex	5	decoding}  {Setup.} The Qwen2.5-0.5B-Instruct 
+task3.tex	0.5	coding}  {Setup.} The Qwen2.5-0.5B-Instruct draf
+task3.tex	5	s distilled towards the Qwen2.5-1.5B-Instruct 
+task3.tex	1.5	distilled towards the Qwen2.5-1.5B-Instruct targ
+task3.tex	8	et with a LoRA adapter  ($r{=}8$,  parameters)
+task3.tex	6304	okens, each method uses seeds 6304 and 6305, and 
+task3.tex	6305,	ch method uses seeds 6304 and 6305, and the final 
+task3.tex	120	ulative decoding is tested on 120 prompts (60 GS
+task3.tex	60	ing is tested on 120 prompts (60 GSM8K problems
+task3.tex	30	0 prompts (60 GSM8K problems, 30 familiar and 3
+task3.tex	30	M8K problems, 30 familiar and 30 new extraction
+task3.tex	1,	ion templates) at temperature 1, with ${=}2$ or
+task3.tex	2	s) at temperature 1, with ${=}2$ or 4 proposed
+task3.tex	4	temperature 1, with ${=}2$ or 4 proposed token
+task3.tex	64	{=}2$ or 4 proposed tokens, a 64-token cap and 
+task3.tex	2	own, the planned fixed-seed $^2$ test passes a
+task3.tex	2	-seed $^2$ test passes at ${=}2$ ($p{=}$) but 
+task3.tex	4	ts the correct sampler at ${=}4$ ($p{=}$; Tabl
+task3.tex	3	; Table~). However, at length 3 the cap allows
+task3.tex	3	t probabilities to  at length 3 and  at length
+task3.tex	5,	o  at length 3 and  at length 5, while a broken
+task3.tex	2	g, with speedups of -- at ${=}2$ and -- at ${=
+task3.tex	4	of -- at ${=}2$ and -- at ${=}4$, all with CIs
+task3.tex	1	at ${=}4$, all with CIs below 1 (Table~). The 
+task3.tex	1,	  explains why. At batch size 1, both models ar
+task3.tex	4	sts about one target step ($v_4{=}$). Breaking
+task3.tex	2	d an acceptance above  at ${=}2$ or  at ${=}4$
+task3.tex	4	e above  at ${=}2$ or  at ${=}4$, higher than 
+task3.tex	2	 allows at most  times at ${=}2$ and  times at
+task3.tex	4	s at ${=}2$ and  times at ${=}4$, so there is 
+task3.tex	2	r than another (on$-$off, ${=}2$:  [, ]).    {
+task3.tex	6304	 --\%, but only the on-policy 6304 drop is signif
+task3.tex	6	one update per seed due to FP16 overflow and t

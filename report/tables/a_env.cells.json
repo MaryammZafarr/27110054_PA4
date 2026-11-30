@@ -1,0 +1,373 @@
+[
+ {
+  "row": 0,
+  "col": 1,
+  "tmpl": "\\texttt{{{0}}}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/local_source_revisions.json",
+     "p": [
+      "repos",
+      "model_base"
+     ]
+    },
+    "fmt": "tex95"
+   }
+  ],
+  "text": "\\texttt{Qwen/Qwen2.5-1.5B}"
+ },
+ {
+  "row": 1,
+  "col": 1,
+  "tmpl": "\\texttt{{{0}}}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/local_source_revisions.json",
+     "p": [
+      "revisions",
+      "model_base"
+     ]
+    },
+    "fmt": "tex95"
+   }
+  ],
+  "text": "\\texttt{8faed761d45a263340a0528343f099c05c9a4323}"
+ },
+ {
+  "row": 2,
+  "col": 1,
+  "tmpl": "\\texttt{{{0}}}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/local_source_revisions.json",
+     "p": [
+      "repos",
+      "model_target"
+     ]
+    },
+    "fmt": "tex95"
+   }
+  ],
+  "text": "\\texttt{Qwen/Qwen2.5-1.5B-Instruct}"
+ },
+ {
+  "row": 3,
+  "col": 1,
+  "tmpl": "\\texttt{{{0}}}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/local_source_revisions.json",
+     "p": [
+      "revisions",
+      "model_target"
+     ]
+    },
+    "fmt": "tex95"
+   }
+  ],
+  "text": "\\texttt{989aa7980e4cf806f80c7fef2b1adb7bc71aa306}"
+ },
+ {
+  "row": 4,
+  "col": 1,
+  "tmpl": "\\texttt{{{0}}}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/local_source_revisions.json",
+     "p": [
+      "repos",
+      "model_draft"
+     ]
+    },
+    "fmt": "tex95"
+   }
+  ],
+  "text": "\\texttt{Qwen/Qwen2.5-0.5B-Instruct}"
+ },
+ {
+  "row": 5,
+  "col": 1,
+  "tmpl": "\\texttt{{{0}}}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/local_source_revisions.json",
+     "p": [
+      "revisions",
+      "model_draft"
+     ]
+    },
+    "fmt": "tex95"
+   }
+  ],
+  "text": "\\texttt{7ae557604adf67be50417f59c2c2f167def9a775}"
+ },
+ {
+  "row": 6,
+  "col": 1,
+  "tmpl": "\\texttt{{{0}}}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/local_source_revisions.json",
+     "p": [
+      "revisions",
+      "c4"
+     ]
+    },
+    "fmt": "tex95"
+   }
+  ],
+  "text": "\\texttt{1588ec454efa1a09f29cd18ddd04fe05fc8653a2}"
+ },
+ {
+  "row": 7,
+  "col": 1,
+  "tmpl": "\\texttt{{{0}}}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/local_source_revisions.json",
+     "p": [
+      "revisions",
+      "wikitext"
+     ]
+    },
+    "fmt": "tex95"
+   }
+  ],
+  "text": "\\texttt{b08601e04326c79dfdd32d625aee71d232d685c3}"
+ },
+ {
+  "row": 8,
+  "col": 1,
+  "tmpl": "\\texttt{{{0}}}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/local_source_revisions.json",
+     "p": [
+      "revisions",
+      "hellaswag"
+     ]
+    },
+    "fmt": "tex95"
+   }
+  ],
+  "text": "\\texttt{218ec52e09a7e7462a5400043bb9a69a41d06b76}"
+ },
+ {
+  "row": 9,
+  "col": 1,
+  "tmpl": "\\texttt{{{0}}}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/local_source_revisions.json",
+     "p": [
+      "revisions",
+      "gsm8k"
+     ]
+    },
+    "fmt": "tex95"
+   }
+  ],
+  "text": "\\texttt{740312add88f781978c0658806c59bc2815b9866}"
+ },
+ {
+  "row": 10,
+  "col": 1,
+  "tmpl": "\\texttt{{{0}}}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/environment.json",
+     "p": [
+      "torch"
+     ]
+    },
+    "fmt": "tex95"
+   }
+  ],
+  "text": "\\texttt{2.11.0+cu130}"
+ },
+ {
+  "row": 11,
+  "col": 1,
+  "tmpl": "\\texttt{{{0}}}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/environment.json",
+     "p": [
+      "transformers"
+     ]
+    },
+    "fmt": "tex95"
+   }
+  ],
+  "text": "\\texttt{4.57.1}"
+ },
+ {
+  "row": 12,
+  "col": 1,
+  "tmpl": "\\texttt{{{0}}}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/environment.json",
+     "p": [
+      "huggingface_hub"
+     ]
+    },
+    "fmt": "tex95"
+   }
+  ],
+  "text": "\\texttt{0.36.2}"
+ },
+ {
+  "row": 13,
+  "col": 1,
+  "tmpl": "\\texttt{{{0}}}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/environment.json",
+     "p": [
+      "python"
+     ]
+    },
+    "fmt": "tex95"
+   }
+  ],
+  "text": "\\texttt{3.13.16}"
+ },
+ {
+  "row": 14,
+  "col": 1,
+  "tmpl": "\\texttt{{{0}}}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/environment.json",
+     "p": [
+      "cuda_device"
+     ]
+    },
+    "fmt": "tex95"
+   }
+  ],
+  "text": "\\texttt{Tesla T4}"
+ },
+ {
+  "row": 15,
+  "col": 1,
+  "tmpl": "\\texttt{{{0}}}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/environment.json",
+     "p": [
+      "cuda_version"
+     ]
+    },
+    "fmt": "tex95"
+   }
+  ],
+  "text": "\\texttt{13.0}"
+ },
+ {
+  "row": 16,
+  "col": 1,
+  "tmpl": "\\texttt{{{0}}}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task2/environment.json",
+     "p": [
+      "cudnn"
+     ]
+    },
+    "fmt": "tex95"
+   }
+  ],
+  "text": "\\texttt{92700}"
+ },
+ {
+  "row": 17,
+  "col": 1,
+  "tmpl": "\\texttt{{{0}}}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/environment.json",
+     "p": [
+      "attn_implementation"
+     ]
+    },
+    "fmt": "tex95"
+   }
+  ],
+  "text": "\\texttt{sdpa}"
+ },
+ {
+  "row": 18,
+  "col": 1,
+  "tmpl": "\\texttt{{{0}}}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/conditions/fp16/summary.json",
+     "p": [
+      "hellaswag",
+      "task_version"
+     ]
+    },
+    "fmt": "tex95"
+   }
+  ],
+  "text": "\\texttt{lm-eval-harness `hellaswag` v1.0 formatting (activity\\_label: ctx\\_a ctx\\_b.capitalize()), zero-sh...}"
+ },
+ {
+  "row": 19,
+  "col": 1,
+  "tmpl": "\\texttt{{{0}}}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task3/environment.json",
+     "p": [
+      "precision"
+     ]
+    },
+    "fmt": "tex95"
+   }
+  ],
+  "text": "\\texttt{float16 weights; FP32 probabilities; LoRA FP32 + FP16 autocast}"
+ }
+]

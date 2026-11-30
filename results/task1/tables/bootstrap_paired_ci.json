@@ -1,0 +1,434 @@
+{
+ "p3_s50 - p2_wanda_s50": {
+  "wikitext2": {
+   "metric": "wiki PPL difference (cand - ref)",
+   "point": -1.1982904099267273,
+   "ci95": [
+    -1.3459548032750974,
+    -1.0734840790272122
+   ],
+   "nll_point": -0.048305505352020266,
+   "nll_ci95": [
+    -0.05224105254216847,
+    -0.044497995485982045
+   ],
+   "n_units": 437
+  },
+  "c4_validation": {
+   "metric": "c4 PPL difference (cand - ref)",
+   "point": -0.4212298965196837,
+   "ci95": [
+    -0.5274805356210319,
+    -0.3329847519488458
+   ],
+   "nll_point": -0.020154318161010744,
+   "nll_ci95": [
+    -0.02466757075154669,
+    -0.016230008847856348
+   ],
+   "n_units": 177
+  },
+  "hellaswag": {
+   "metric": "HellaSwag accuracy difference, percentage points (cand - ref)",
+   "n_examples": 2000,
+   "correct": {
+    "point_pp": -0.3,
+    "ci95_pp": [
+     -0.95,
+     0.35000000000000003
+    ]
+   },
+   "correct_norm": {
+    "point_pp": -0.1,
+    "ci95_pp": [
+     -0.8999999999999999,
+     0.7000000000000001
+    ]
+   }
+  }
+ },
+ "p3_s75 - p2_wanda_s75": {
+  "wikitext2": {
+   "metric": "wiki PPL difference (cand - ref)",
+   "point": -2542.2551946705603,
+   "ci95": [
+    -2749.384798852971,
+    -2352.9053325461778
+   ],
+   "nll_point": -2.3475267638397215,
+   "nll_ci95": [
+    -2.4088357885842253,
+    -2.282158819459521
+   ],
+   "n_units": 437
+  },
+  "c4_validation": {
+   "metric": "c4 PPL difference (cand - ref)",
+   "point": -1587.156324947763,
+   "ci95": [
+    -1810.061567817953,
+    -1380.8161942984034
+   ],
+   "nll_point": -2.2560284063720704,
+   "nll_ci95": [
+    -2.3660182616362158,
+    -2.141645766350787
+   ],
+   "n_units": 177
+  },
+  "hellaswag": {
+   "metric": "HellaSwag accuracy difference, percentage points (cand - ref)",
+   "n_examples": 512,
+   "correct": {
+    "point_pp": 1.171875,
+    "ci95_pp": [
+     -1.171875,
+     3.515625
+    ]
+   },
+   "correct_norm": {
+    "point_pp": 6.640625,
+    "ci95_pp": [
+     2.5390625,
+     10.9375
+    ]
+   }
+  }
+ },
+ "q3_int4budget - q2_awq_int4": {
+  "wikitext2": {
+   "metric": "wiki PPL difference (cand - ref)",
+   "point": -0.27778038972508057,
+   "ci95": [
+    -0.36380837179717107,
+    -0.19789542516488237
+   ],
+   "nll_point": -0.015784088554382323,
+   "nll_ci95": [
+    -0.020254258987529764,
+    -0.011381777530830318
+   ],
+   "n_units": 437
+  },
+  "c4_validation": {
+   "metric": "c4 PPL difference (cand - ref)",
+   "point": -0.07008492748522777,
+   "ci95": [
+    -0.11655661859639607,
+    -0.023586413249910933
+   ],
+   "nll_point": -0.004402403411865235,
+   "nll_ci95": [
+    -0.007328696362237613,
+    -0.0014852122681132858
+   ],
+   "n_units": 177
+  },
+  "hellaswag": {
+   "metric": "HellaSwag accuracy difference, percentage points (cand - ref)",
+   "n_examples": 2000,
+   "correct": {
+    "point_pp": -0.1,
+    "ci95_pp": [
+     -0.7000000000000001,
+     0.5499999999999999
+    ]
+   },
+   "correct_norm": {
+    "point_pp": 0.0,
+    "ci95_pp": [
+     -0.8500000000000001,
+     0.8999999999999999
+    ]
+   }
+  }
+ },
+ "q3_int3budget - q2_awq_int3": {
+  "wikitext2": {
+   "metric": "wiki PPL difference (cand - ref)",
+   "point": -1.412366827511125,
+   "ci95": [
+    -1.6916480096811444,
+    -1.1518766385689136
+   ],
+   "nll_point": -0.056479162406921385,
+   "nll_ci95": [
+    -0.06595994728793608,
+    -0.04687910880777305
+   ],
+   "n_units": 437
+  },
+  "c4_validation": {
+   "metric": "c4 PPL difference (cand - ref)",
+   "point": -1.0547815686469733,
+   "ci95": [
+    -1.303624479469028,
+    -0.8404351585087545
+   ],
+   "nll_point": -0.05120640647888183,
+   "nll_ci95": [
+    -0.06114594163634964,
+    -0.04193991200355873
+   ],
+   "n_units": 177
+  },
+  "hellaswag": {
+   "metric": "HellaSwag accuracy difference, percentage points (cand - ref)",
+   "n_examples": 2000,
+   "correct": {
+    "point_pp": 0.15,
+    "ci95_pp": [
+     -0.8999999999999999,
+     1.2
+    ]
+   },
+   "correct_norm": {
+    "point_pp": 1.05,
+    "ci95_pp": [
+     -0.25,
+     2.35
+    ]
+   }
+  }
+ },
+ "p2_wanda_s50 - p1_mag_s50": {
+  "wikitext2": {
+   "metric": "wiki PPL difference (cand - ref)",
+   "point": -102.38595706003574,
+   "ci95": [
+    -112.4542901213723,
+    -93.92038908916082
+   ],
+   "nll_point": -1.6152774027633667,
+   "nll_ci95": [
+    -1.6456606889741379,
+    -1.5857645679122752
+   ],
+   "n_units": 437
+  },
+  "c4_validation": {
+   "metric": "c4 PPL difference (cand - ref)",
+   "point": -81.34558546076039,
+   "ci95": [
+    -90.48821788394673,
+    -73.09081646529343
+   ],
+   "nll_point": -1.5796241243743896,
+   "nll_ci95": [
+    -1.6208070796561227,
+    -1.5389244612796602
+   ],
+   "n_units": 177
+  },
+  "hellaswag": {
+   "metric": "HellaSwag accuracy difference, percentage points (cand - ref)",
+   "n_examples": 2000,
+   "correct": {
+    "point_pp": 10.05,
+    "ci95_pp": [
+     8.4,
+     11.700000000000001
+    ]
+   },
+   "correct_norm": {
+    "point_pp": 17.9,
+    "ci95_pp": [
+     15.85,
+     19.950000000000003
+    ]
+   }
+  }
+ },
+ "p2_wanda_s75 - p1_mag_s75": {
+  "wikitext2": {
+   "metric": "wiki PPL difference (cand - ref)",
+   "point": -1576561.8192810651,
+   "ci95": [
+    -1875778.590223793,
+    -1317306.9264511215
+   ],
+   "nll_point": -6.331242113571167,
+   "nll_ci95": [
+    -6.505733374835753,
+    -6.156531767323
+   ],
+   "n_units": 437
+  },
+  "c4_validation": {
+   "metric": "c4 PPL difference (cand - ref)",
+   "point": -1220054.1505317767,
+   "ci95": [
+    -1595011.3570471439,
+    -936474.2592611208
+   ],
+   "nll_point": -6.535488796386718,
+   "nll_ci95": [
+    -6.831851469359675,
+    -6.2431056163476075
+   ],
+   "n_units": 177
+  },
+  "hellaswag": {
+   "metric": "HellaSwag accuracy difference, percentage points (cand - ref)",
+   "n_examples": 512,
+   "correct": {
+    "point_pp": -0.78125,
+    "ci95_pp": [
+     -3.515625,
+     1.953125
+    ]
+   },
+   "correct_norm": {
+    "point_pp": 1.171875,
+    "ci95_pp": [
+     -3.515625,
+     5.6640625
+    ]
+   }
+  }
+ },
+ "p2_wanda_2of4 - p2_wanda_s50": {
+  "wikitext2": {
+   "metric": "wiki PPL difference (cand - ref)",
+   "point": 41.5730774870719,
+   "ci95": [
+    37.934639234877956,
+    45.74788107619539
+   ],
+   "nll_point": 0.9692858225250244,
+   "nll_ci95": [
+    0.9434799181741164,
+    0.9953755612632115
+   ],
+   "n_units": 437
+  },
+  "c4_validation": {
+   "metric": "c4 PPL difference (cand - ref)",
+   "point": 30.13657332693277,
+   "ci95": [
+    26.84805454065328,
+    33.838171977087924
+   ],
+   "nll_point": 0.8868586322784424,
+   "nll_ci95": [
+    0.8513536508720725,
+    0.9221082475180892
+   ],
+   "n_units": 177
+  },
+  "hellaswag": {
+   "metric": "HellaSwag accuracy difference, percentage points (cand - ref)",
+   "n_examples": 512,
+   "correct": {
+    "point_pp": -6.25,
+    "ci95_pp": [
+     -8.984375,
+     -3.7109375
+    ]
+   },
+   "correct_norm": {
+    "point_pp": -9.375,
+    "ci95_pp": [
+     -12.6953125,
+     -6.0546875
+    ]
+   }
+  }
+ },
+ "q2_awq_int4 - q1_rtn_int4": {
+  "wikitext2": {
+   "metric": "wiki PPL difference (cand - ref)",
+   "point": -1.1584987814623204,
+   "ci95": [
+    -1.3777212961256649,
+    -0.9701868958297644
+   ],
+   "nll_point": -0.06326736972808839,
+   "nll_ci95": [
+    -0.07245691041929059,
+    -0.05451067612005862
+   ],
+   "n_units": 437
+  },
+  "c4_validation": {
+   "metric": "c4 PPL difference (cand - ref)",
+   "point": -0.7740590417879591,
+   "ci95": [
+    -0.9057154897693612,
+    -0.654864014391468
+   ],
+   "nll_point": -0.047375691528320316,
+   "nll_ci95": [
+    -0.05341395795128109,
+    -0.04161918474316011
+   ],
+   "n_units": 177
+  },
+  "hellaswag": {
+   "metric": "HellaSwag accuracy difference, percentage points (cand - ref)",
+   "n_examples": 2000,
+   "correct": {
+    "point_pp": 0.5,
+    "ci95_pp": [
+     -0.44999999999999996,
+     1.4500000000000002
+    ]
+   },
+   "correct_norm": {
+    "point_pp": 0.7000000000000001,
+    "ci95_pp": [
+     -0.4,
+     1.7999999999999998
+    ]
+   }
+  }
+ },
+ "q2_awq_int3 - q1_rtn_int3": {
+  "wikitext2": {
+   "metric": "wiki PPL difference (cand - ref)",
+   "point": -14.813813218860478,
+   "ci95": [
+    -16.19937673234392,
+    -13.600217127361029
+   ],
+   "nll_point": -0.45487193798065184,
+   "nll_ci95": [
+    -0.4703043181863926,
+    -0.44075057982092586
+   ],
+   "n_units": 437
+  },
+  "c4_validation": {
+   "metric": "c4 PPL difference (cand - ref)",
+   "point": -9.440519817371921,
+   "ci95": [
+    -10.666869662542432,
+    -8.402380249650616
+   ],
+   "nll_point": -0.36933475799560544,
+   "nll_ci95": [
+    -0.38933588749155956,
+    -0.3513392021239053
+   ],
+   "n_units": 177
+  },
+  "hellaswag": {
+   "metric": "HellaSwag accuracy difference, percentage points (cand - ref)",
+   "n_examples": 2000,
+   "correct": {
+    "point_pp": 3.75,
+    "ci95_pp": [
+     2.5,
+     5.0
+    ]
+   },
+   "correct_norm": {
+    "point_pp": 4.2,
+    "ci95_pp": [
+     2.55,
+     5.8500000000000005
+    ]
+   }
+  }
+ }
+}

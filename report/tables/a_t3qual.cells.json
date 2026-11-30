@@ -1,0 +1,674 @@
+[
+ {
+  "row": 0,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "GSM8K-0000",
+      "condition": "target-only (seed of rep 0)"
+     },
+     "c": "output_tokens"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "64"
+ },
+ {
+  "row": 0,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "GSM8K-0000",
+      "condition": "target-only (seed of rep 0)"
+     },
+     "c": "text",
+     "str": true
+    },
+    "fmt": "tex110"
+   }
+  ],
+  "text": "Let's calculate how many eggs Janet has available after feeding her ducks and baking muffins. Janet's ducks la..."
+ },
+ {
+  "row": 1,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "GSM8K-0000",
+      "condition": "speculative, draft=original, gamma=4"
+     },
+     "c": "output_tokens"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "64"
+ },
+ {
+  "row": 1,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "GSM8K-0000",
+      "condition": "speculative, draft=original, gamma=4"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.804"
+ },
+ {
+  "row": 1,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "GSM8K-0000",
+      "condition": "speculative, draft=original, gamma=4"
+     },
+     "c": "text",
+     "str": true
+    },
+    "fmt": "tex110"
+   }
+  ],
+  "text": "To determine how much Janet makes every day at the farmers' market, we'll start by calculating the number of e..."
+ },
+ {
+  "row": 2,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "GSM8K-0000",
+      "condition": "speculative, draft=offpolicy_s6304, gamma=4"
+     },
+     "c": "output_tokens"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "64"
+ },
+ {
+  "row": 2,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "GSM8K-0000",
+      "condition": "speculative, draft=offpolicy_s6304, gamma=4"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.772"
+ },
+ {
+  "row": 2,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "GSM8K-0000",
+      "condition": "speculative, draft=offpolicy_s6304, gamma=4"
+     },
+     "c": "text",
+     "str": true
+    },
+    "fmt": "tex110"
+   }
+  ],
+  "text": "For the past four days, Janet gave away 33 eggs because 3 per day for breakfast = 3 x 4 = 12 eggs. The total e..."
+ },
+ {
+  "row": 3,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "GSM8K-0000",
+      "condition": "speculative, draft=onpolicy_s6304, gamma=4"
+     },
+     "c": "output_tokens"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "64"
+ },
+ {
+  "row": 3,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "GSM8K-0000",
+      "condition": "speculative, draft=onpolicy_s6304, gamma=4"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.925"
+ },
+ {
+  "row": 3,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "GSM8K-0000",
+      "condition": "speculative, draft=onpolicy_s6304, gamma=4"
+     },
+     "c": "text",
+     "str": true
+    },
+    "fmt": "tex110"
+   }
+  ],
+  "text": "To determine how much Janet makes every day at the farmers' market, we'll break down the problem into steps. 1..."
+ },
+ {
+  "row": 4,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "SHORT-familiar-0000",
+      "condition": "target-only (seed of rep 0)"
+     },
+     "c": "output_tokens"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "2"
+ },
+ {
+  "row": 4,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "SHORT-familiar-0000",
+      "condition": "target-only (seed of rep 0)"
+     },
+     "c": "text",
+     "str": true
+    },
+    "fmt": "tex110"
+   }
+  ],
+  "text": "May<|im\\_end|>"
+ },
+ {
+  "row": 5,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "SHORT-familiar-0000",
+      "condition": "speculative, draft=original, gamma=4"
+     },
+     "c": "output_tokens"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "2"
+ },
+ {
+  "row": 5,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "SHORT-familiar-0000",
+      "condition": "speculative, draft=original, gamma=4"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.000"
+ },
+ {
+  "row": 5,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "SHORT-familiar-0000",
+      "condition": "speculative, draft=original, gamma=4"
+     },
+     "c": "text",
+     "str": true
+    },
+    "fmt": "tex110"
+   }
+  ],
+  "text": "May<|im\\_end|>"
+ },
+ {
+  "row": 6,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "SHORT-familiar-0000",
+      "condition": "speculative, draft=offpolicy_s6304, gamma=4"
+     },
+     "c": "output_tokens"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "2"
+ },
+ {
+  "row": 6,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "SHORT-familiar-0000",
+      "condition": "speculative, draft=offpolicy_s6304, gamma=4"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.000"
+ },
+ {
+  "row": 6,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "SHORT-familiar-0000",
+      "condition": "speculative, draft=offpolicy_s6304, gamma=4"
+     },
+     "c": "text",
+     "str": true
+    },
+    "fmt": "tex110"
+   }
+  ],
+  "text": "May<|im\\_end|>"
+ },
+ {
+  "row": 7,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "SHORT-familiar-0000",
+      "condition": "speculative, draft=onpolicy_s6304, gamma=4"
+     },
+     "c": "output_tokens"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "2"
+ },
+ {
+  "row": 7,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "SHORT-familiar-0000",
+      "condition": "speculative, draft=onpolicy_s6304, gamma=4"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.000"
+ },
+ {
+  "row": 7,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "SHORT-familiar-0000",
+      "condition": "speculative, draft=onpolicy_s6304, gamma=4"
+     },
+     "c": "text",
+     "str": true
+    },
+    "fmt": "tex110"
+   }
+  ],
+  "text": "May<|im\\_end|>"
+ },
+ {
+  "row": 8,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "SHORT-shifted-0000",
+      "condition": "target-only (seed of rep 0)"
+     },
+     "c": "output_tokens"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "2"
+ },
+ {
+  "row": 8,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "SHORT-shifted-0000",
+      "condition": "target-only (seed of rep 0)"
+     },
+     "c": "text",
+     "str": true
+    },
+    "fmt": "tex110"
+   }
+  ],
+  "text": "October<|im\\_end|>"
+ },
+ {
+  "row": 9,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "SHORT-shifted-0000",
+      "condition": "speculative, draft=original, gamma=4"
+     },
+     "c": "output_tokens"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "2"
+ },
+ {
+  "row": 9,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "SHORT-shifted-0000",
+      "condition": "speculative, draft=original, gamma=4"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.000"
+ },
+ {
+  "row": 9,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "SHORT-shifted-0000",
+      "condition": "speculative, draft=original, gamma=4"
+     },
+     "c": "text",
+     "str": true
+    },
+    "fmt": "tex110"
+   }
+  ],
+  "text": "October<|im\\_end|>"
+ },
+ {
+  "row": 10,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "SHORT-shifted-0000",
+      "condition": "speculative, draft=offpolicy_s6304, gamma=4"
+     },
+     "c": "output_tokens"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "2"
+ },
+ {
+  "row": 10,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "SHORT-shifted-0000",
+      "condition": "speculative, draft=offpolicy_s6304, gamma=4"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.000"
+ },
+ {
+  "row": 10,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "SHORT-shifted-0000",
+      "condition": "speculative, draft=offpolicy_s6304, gamma=4"
+     },
+     "c": "text",
+     "str": true
+    },
+    "fmt": "tex110"
+   }
+  ],
+  "text": "October<|im\\_end|>"
+ },
+ {
+  "row": 11,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "SHORT-shifted-0000",
+      "condition": "speculative, draft=onpolicy_s6304, gamma=4"
+     },
+     "c": "output_tokens"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "2"
+ },
+ {
+  "row": 11,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "SHORT-shifted-0000",
+      "condition": "speculative, draft=onpolicy_s6304, gamma=4"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.000"
+ },
+ {
+  "row": 11,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/qualitative.csv",
+     "m": {
+      "prompt_id": "SHORT-shifted-0000",
+      "condition": "speculative, draft=onpolicy_s6304, gamma=4"
+     },
+     "c": "text",
+     "str": true
+    },
+    "fmt": "tex110"
+   }
+  ],
+  "text": "October<|im\\_end|>"
+ }
+]

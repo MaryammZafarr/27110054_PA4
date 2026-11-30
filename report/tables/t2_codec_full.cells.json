@@ -1,0 +1,1850 @@
+[
+ {
+  "row": 0,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int4"
+     },
+     "c": "serialized_bytes"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "21,417,984"
+ },
+ {
+  "row": 0,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int4"
+     },
+     "c": "formula_bytes"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "21,417,984"
+ },
+ {
+  "row": 0,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int4"
+     },
+     "c": "pack_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "24.9"
+ },
+ {
+  "row": 0,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int4"
+     },
+     "c": "unpack_dequant_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "13.4"
+ },
+ {
+  "row": 0,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int4"
+     },
+     "c": "decode_step_with_unpack_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "58.5"
+ },
+ {
+  "row": 0,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int4"
+     },
+     "c": "peak_MiB_step_unpack"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "3,295"
+ },
+ {
+  "row": 0,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int4"
+     },
+     "c": "peak_MiB_step_fp16"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "3,106"
+ },
+ {
+  "row": 1,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "tokenwise_int4"
+     },
+     "c": "serialized_bytes"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "21,417,984"
+ },
+ {
+  "row": 1,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "tokenwise_int4"
+     },
+     "c": "formula_bytes"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "21,417,984"
+ },
+ {
+  "row": 1,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "tokenwise_int4"
+     },
+     "c": "pack_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "24.4"
+ },
+ {
+  "row": 1,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "tokenwise_int4"
+     },
+     "c": "unpack_dequant_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "12.5"
+ },
+ {
+  "row": 1,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "tokenwise_int4"
+     },
+     "c": "decode_step_with_unpack_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "52.1"
+ },
+ {
+  "row": 1,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "tokenwise_int4"
+     },
+     "c": "peak_MiB_step_unpack"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "3,295"
+ },
+ {
+  "row": 1,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "tokenwise_int4"
+     },
+     "c": "peak_MiB_step_fp16"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "3,106"
+ },
+ {
+  "row": 2,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int2"
+     },
+     "c": "serialized_bytes"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "12,013,568"
+ },
+ {
+  "row": 2,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int2"
+     },
+     "c": "formula_bytes"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "12,013,568"
+ },
+ {
+  "row": 2,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int2"
+     },
+     "c": "pack_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "28.2"
+ },
+ {
+  "row": 2,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int2"
+     },
+     "c": "unpack_dequant_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "17.4"
+ },
+ {
+  "row": 2,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int2"
+     },
+     "c": "decode_step_with_unpack_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "57.6"
+ },
+ {
+  "row": 2,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int2"
+     },
+     "c": "peak_MiB_step_unpack"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "3,286"
+ },
+ {
+  "row": 2,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int2"
+     },
+     "c": "peak_MiB_step_fp16"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "3,106"
+ },
+ {
+  "row": 3,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "8",
+      "prefill": "direct batch",
+      "layout": "kivi_int4"
+     },
+     "c": "serialized_bytes"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "171,343,872"
+ },
+ {
+  "row": 3,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "8",
+      "prefill": "direct batch",
+      "layout": "kivi_int4"
+     },
+     "c": "formula_bytes"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "171,343,872"
+ },
+ {
+  "row": 3,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "8",
+      "prefill": "direct batch",
+      "layout": "kivi_int4"
+     },
+     "c": "pack_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "113.3"
+ },
+ {
+  "row": 3,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "8",
+      "prefill": "direct batch",
+      "layout": "kivi_int4"
+     },
+     "c": "unpack_dequant_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "102.5"
+ },
+ {
+  "row": 3,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "8",
+      "prefill": "direct batch",
+      "layout": "kivi_int4"
+     },
+     "c": "decode_step_with_unpack_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "249.9"
+ },
+ {
+  "row": 3,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "8",
+      "prefill": "direct batch",
+      "layout": "kivi_int4"
+     },
+     "c": "peak_MiB_step_unpack"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "5,264"
+ },
+ {
+  "row": 3,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "8",
+      "prefill": "direct batch",
+      "layout": "kivi_int4"
+     },
+     "c": "peak_MiB_step_fp16"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "3,946"
+ },
+ {
+  "row": 4,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "8",
+      "prefill": "direct batch",
+      "layout": "tokenwise_int4"
+     },
+     "c": "serialized_bytes"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "171,343,872"
+ },
+ {
+  "row": 4,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "8",
+      "prefill": "direct batch",
+      "layout": "tokenwise_int4"
+     },
+     "c": "formula_bytes"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "171,343,872"
+ },
+ {
+  "row": 4,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "8",
+      "prefill": "direct batch",
+      "layout": "tokenwise_int4"
+     },
+     "c": "pack_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "117.6"
+ },
+ {
+  "row": 4,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "8",
+      "prefill": "direct batch",
+      "layout": "tokenwise_int4"
+     },
+     "c": "unpack_dequant_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "96.2"
+ },
+ {
+  "row": 4,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "8",
+      "prefill": "direct batch",
+      "layout": "tokenwise_int4"
+     },
+     "c": "decode_step_with_unpack_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "243.1"
+ },
+ {
+  "row": 4,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "8",
+      "prefill": "direct batch",
+      "layout": "tokenwise_int4"
+     },
+     "c": "peak_MiB_step_unpack"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "5,264"
+ },
+ {
+  "row": 4,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "8",
+      "prefill": "direct batch",
+      "layout": "tokenwise_int4"
+     },
+     "c": "peak_MiB_step_fp16"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "3,946"
+ },
+ {
+  "row": 5,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "8",
+      "prefill": "direct batch",
+      "layout": "kivi_int2"
+     },
+     "c": "serialized_bytes"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "96,108,544"
+ },
+ {
+  "row": 5,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "8",
+      "prefill": "direct batch",
+      "layout": "kivi_int2"
+     },
+     "c": "formula_bytes"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "96,108,544"
+ },
+ {
+  "row": 5,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "8",
+      "prefill": "direct batch",
+      "layout": "kivi_int2"
+     },
+     "c": "pack_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "115.0"
+ },
+ {
+  "row": 5,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "8",
+      "prefill": "direct batch",
+      "layout": "kivi_int2"
+     },
+     "c": "unpack_dequant_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "122.7"
+ },
+ {
+  "row": 5,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "8",
+      "prefill": "direct batch",
+      "layout": "kivi_int2"
+     },
+     "c": "decode_step_with_unpack_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "269.9"
+ },
+ {
+  "row": 5,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "8",
+      "prefill": "direct batch",
+      "layout": "kivi_int2"
+     },
+     "c": "peak_MiB_step_unpack"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "5,217"
+ },
+ {
+  "row": 5,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-2048-start-0-00",
+      "batch": "8",
+      "prefill": "direct batch",
+      "layout": "kivi_int2"
+     },
+     "c": "peak_MiB_step_fp16"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "3,946"
+ },
+ {
+  "row": 6,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int4"
+     },
+     "c": "serialized_bytes"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "42,749,952"
+ },
+ {
+  "row": 6,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int4"
+     },
+     "c": "formula_bytes"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "42,749,952"
+ },
+ {
+  "row": 6,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int4"
+     },
+     "c": "pack_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "30.1"
+ },
+ {
+  "row": 6,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int4"
+     },
+     "c": "unpack_dequant_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "24.3"
+ },
+ {
+  "row": 6,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int4"
+     },
+     "c": "decode_step_with_unpack_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "79.2"
+ },
+ {
+  "row": 6,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int4"
+     },
+     "c": "peak_MiB_step_unpack"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "3,529"
+ },
+ {
+  "row": 6,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int4"
+     },
+     "c": "peak_MiB_step_fp16"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "3,203"
+ },
+ {
+  "row": 7,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "tokenwise_int4"
+     },
+     "c": "serialized_bytes"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "42,749,952"
+ },
+ {
+  "row": 7,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "tokenwise_int4"
+     },
+     "c": "formula_bytes"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "42,749,952"
+ },
+ {
+  "row": 7,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "tokenwise_int4"
+     },
+     "c": "pack_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "31.8"
+ },
+ {
+  "row": 7,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "tokenwise_int4"
+     },
+     "c": "unpack_dequant_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "22.6"
+ },
+ {
+  "row": 7,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "tokenwise_int4"
+     },
+     "c": "decode_step_with_unpack_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "77.2"
+ },
+ {
+  "row": 7,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "tokenwise_int4"
+     },
+     "c": "peak_MiB_step_unpack"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "3,529"
+ },
+ {
+  "row": 7,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "tokenwise_int4"
+     },
+     "c": "peak_MiB_step_fp16"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "3,203"
+ },
+ {
+  "row": 8,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int2"
+     },
+     "c": "serialized_bytes"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "24,170,496"
+ },
+ {
+  "row": 8,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int2"
+     },
+     "c": "formula_bytes"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "24,170,496"
+ },
+ {
+  "row": 8,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int2"
+     },
+     "c": "pack_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "29.4"
+ },
+ {
+  "row": 8,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int2"
+     },
+     "c": "unpack_dequant_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "28.5"
+ },
+ {
+  "row": 8,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int2"
+     },
+     "c": "decode_step_with_unpack_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "83.3"
+ },
+ {
+  "row": 8,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int2"
+     },
+     "c": "peak_MiB_step_unpack"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "3,511"
+ },
+ {
+  "row": 8,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "1",
+      "prefill": "direct batch",
+      "layout": "kivi_int2"
+     },
+     "c": "peak_MiB_step_fp16"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "3,203"
+ },
+ {
+  "row": 9,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "8",
+      "prefill": "replicated batch-1",
+      "layout": "kivi_int4"
+     },
+     "c": "serialized_bytes"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "341,999,616"
+ },
+ {
+  "row": 9,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "8",
+      "prefill": "replicated batch-1",
+      "layout": "kivi_int4"
+     },
+     "c": "formula_bytes"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "341,999,616"
+ },
+ {
+  "row": 9,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "8",
+      "prefill": "replicated batch-1",
+      "layout": "kivi_int4"
+     },
+     "c": "pack_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "217.0"
+ },
+ {
+  "row": 9,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "8",
+      "prefill": "replicated batch-1",
+      "layout": "kivi_int4"
+     },
+     "c": "unpack_dequant_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "200.6"
+ },
+ {
+  "row": 9,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "8",
+      "prefill": "replicated batch-1",
+      "layout": "kivi_int4"
+     },
+     "c": "decode_step_with_unpack_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "498.5"
+ },
+ {
+  "row": 9,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "8",
+      "prefill": "replicated batch-1",
+      "layout": "kivi_int4"
+     },
+     "c": "peak_MiB_step_unpack"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "7,525"
+ },
+ {
+  "row": 9,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "8",
+      "prefill": "replicated batch-1",
+      "layout": "kivi_int4"
+     },
+     "c": "peak_MiB_step_fp16"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "4,914"
+ },
+ {
+  "row": 10,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "8",
+      "prefill": "replicated batch-1",
+      "layout": "tokenwise_int4"
+     },
+     "c": "serialized_bytes"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "341,999,616"
+ },
+ {
+  "row": 10,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "8",
+      "prefill": "replicated batch-1",
+      "layout": "tokenwise_int4"
+     },
+     "c": "formula_bytes"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "341,999,616"
+ },
+ {
+  "row": 10,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "8",
+      "prefill": "replicated batch-1",
+      "layout": "tokenwise_int4"
+     },
+     "c": "pack_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "226.2"
+ },
+ {
+  "row": 10,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "8",
+      "prefill": "replicated batch-1",
+      "layout": "tokenwise_int4"
+     },
+     "c": "unpack_dequant_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "189.2"
+ },
+ {
+  "row": 10,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "8",
+      "prefill": "replicated batch-1",
+      "layout": "tokenwise_int4"
+     },
+     "c": "decode_step_with_unpack_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "486.2"
+ },
+ {
+  "row": 10,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "8",
+      "prefill": "replicated batch-1",
+      "layout": "tokenwise_int4"
+     },
+     "c": "peak_MiB_step_unpack"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "7,525"
+ },
+ {
+  "row": 10,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "8",
+      "prefill": "replicated batch-1",
+      "layout": "tokenwise_int4"
+     },
+     "c": "peak_MiB_step_fp16"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "4,914"
+ },
+ {
+  "row": 11,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "8",
+      "prefill": "replicated batch-1",
+      "layout": "kivi_int2"
+     },
+     "c": "serialized_bytes"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "193,363,968"
+ },
+ {
+  "row": 11,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "8",
+      "prefill": "replicated batch-1",
+      "layout": "kivi_int2"
+     },
+     "c": "formula_bytes"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "193,363,968"
+ },
+ {
+  "row": 11,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "8",
+      "prefill": "replicated batch-1",
+      "layout": "kivi_int2"
+     },
+     "c": "pack_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "221.7"
+ },
+ {
+  "row": 11,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "8",
+      "prefill": "replicated batch-1",
+      "layout": "kivi_int2"
+     },
+     "c": "unpack_dequant_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "240.2"
+ },
+ {
+  "row": 11,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "8",
+      "prefill": "replicated batch-1",
+      "layout": "kivi_int2"
+     },
+     "c": "decode_step_with_unpack_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "537.9"
+ },
+ {
+  "row": 11,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "8",
+      "prefill": "replicated batch-1",
+      "layout": "kivi_int2"
+     },
+     "c": "peak_MiB_step_unpack"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "7,383"
+ },
+ {
+  "row": 11,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_codec.csv",
+     "m": {
+      "case": "KV-4096-start-0-00",
+      "batch": "8",
+      "prefill": "replicated batch-1",
+      "layout": "kivi_int2"
+     },
+     "c": "peak_MiB_step_fp16"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "4,914"
+ }
+]

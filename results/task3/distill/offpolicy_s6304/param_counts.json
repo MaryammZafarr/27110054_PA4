@@ -1,0 +1,6 @@
+{
+ "total_params": 495114112,
+ "adapter_params": 1081344,
+ "backbone_params": 494032768,
+ "adapter_fraction": 0.0021888102774591666
+}

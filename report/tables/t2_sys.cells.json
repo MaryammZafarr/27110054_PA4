@@ -1,0 +1,722 @@
+[
+ {
+  "row": 0,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "fp16_full",
+      "target_tokens": "4096"
+     },
+     "c": "score_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "0.0"
+ },
+ {
+  "row": 0,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "fp16_full",
+      "target_tokens": "4096"
+     },
+     "c": "compress_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "5.0"
+ },
+ {
+  "row": 0,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "fp16_full",
+      "target_tokens": "4096"
+     },
+     "c": "decode_ms_per_token"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "44.1"
+ },
+ {
+  "row": 0,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "fp16_full",
+      "target_tokens": "4096"
+     },
+     "c": "packed_context_bytes"
+    },
+    "fmt": "mb1"
+   }
+  ],
+  "text": "149.6"
+ },
+ {
+  "row": 0,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "fp16_full",
+      "target_tokens": "4096"
+     },
+     "c": "working_cache_tensor_bytes_end"
+    },
+    "fmt": "mb1"
+   }
+  ],
+  "text": "150.7"
+ },
+ {
+  "row": 0,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "fp16_full",
+      "target_tokens": "4096"
+     },
+     "c": "peak_allocated_MiB"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "3,496"
+ },
+ {
+  "row": 1,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "evict_sink_recent",
+      "target_tokens": "4096"
+     },
+     "c": "score_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "0.0"
+ },
+ {
+  "row": 1,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "evict_sink_recent",
+      "target_tokens": "4096"
+     },
+     "c": "compress_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "3.0"
+ },
+ {
+  "row": 1,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "evict_sink_recent",
+      "target_tokens": "4096"
+     },
+     "c": "decode_ms_per_token"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "32.2"
+ },
+ {
+  "row": 1,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "evict_sink_recent",
+      "target_tokens": "4096"
+     },
+     "c": "packed_context_bytes"
+    },
+    "fmt": "mb1"
+   }
+  ],
+  "text": "42.7"
+ },
+ {
+  "row": 1,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "evict_sink_recent",
+      "target_tokens": "4096"
+     },
+     "c": "working_cache_tensor_bytes_end"
+    },
+    "fmt": "mb1"
+   }
+  ],
+  "text": "43.8"
+ },
+ {
+  "row": 1,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "evict_sink_recent",
+      "target_tokens": "4096"
+     },
+     "c": "peak_allocated_MiB"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "3,222"
+ },
+ {
+  "row": 2,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "evict_question",
+      "target_tokens": "4096"
+     },
+     "c": "score_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "91.9"
+ },
+ {
+  "row": 2,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "evict_question",
+      "target_tokens": "4096"
+     },
+     "c": "compress_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "3.8"
+ },
+ {
+  "row": 2,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "evict_question",
+      "target_tokens": "4096"
+     },
+     "c": "decode_ms_per_token"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "32.3"
+ },
+ {
+  "row": 2,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "evict_question",
+      "target_tokens": "4096"
+     },
+     "c": "packed_context_bytes"
+    },
+    "fmt": "mb1"
+   }
+  ],
+  "text": "42.7"
+ },
+ {
+  "row": 2,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "evict_question",
+      "target_tokens": "4096"
+     },
+     "c": "working_cache_tensor_bytes_end"
+    },
+    "fmt": "mb1"
+   }
+  ],
+  "text": "43.8"
+ },
+ {
+  "row": 2,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "evict_question",
+      "target_tokens": "4096"
+     },
+     "c": "peak_allocated_MiB"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "3,225"
+ },
+ {
+  "row": 3,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "int4_tokenwise",
+      "target_tokens": "4096"
+     },
+     "c": "score_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "0.0"
+ },
+ {
+  "row": 3,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "int4_tokenwise",
+      "target_tokens": "4096"
+     },
+     "c": "compress_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "108.6"
+ },
+ {
+  "row": 3,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "int4_tokenwise",
+      "target_tokens": "4096"
+     },
+     "c": "decode_ms_per_token"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "50.0"
+ },
+ {
+  "row": 3,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "int4_tokenwise",
+      "target_tokens": "4096"
+     },
+     "c": "packed_context_bytes"
+    },
+    "fmt": "mb1"
+   }
+  ],
+  "text": "42.7"
+ },
+ {
+  "row": 3,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "int4_tokenwise",
+      "target_tokens": "4096"
+     },
+     "c": "working_cache_tensor_bytes_end"
+    },
+    "fmt": "mb1"
+   }
+  ],
+  "text": "151.0"
+ },
+ {
+  "row": 3,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "int4_tokenwise",
+      "target_tokens": "4096"
+     },
+     "c": "peak_allocated_MiB"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "3,502"
+ },
+ {
+  "row": 4,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "int4_kivi",
+      "target_tokens": "4096"
+     },
+     "c": "score_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "0.0"
+ },
+ {
+  "row": 4,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "int4_kivi",
+      "target_tokens": "4096"
+     },
+     "c": "compress_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "111.3"
+ },
+ {
+  "row": 4,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "int4_kivi",
+      "target_tokens": "4096"
+     },
+     "c": "decode_ms_per_token"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "44.4"
+ },
+ {
+  "row": 4,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "int4_kivi",
+      "target_tokens": "4096"
+     },
+     "c": "packed_context_bytes"
+    },
+    "fmt": "mb1"
+   }
+  ],
+  "text": "42.7"
+ },
+ {
+  "row": 4,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "int4_kivi",
+      "target_tokens": "4096"
+     },
+     "c": "working_cache_tensor_bytes_end"
+    },
+    "fmt": "mb1"
+   }
+  ],
+  "text": "150.7"
+ },
+ {
+  "row": 4,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "int4_kivi",
+      "target_tokens": "4096"
+     },
+     "c": "peak_allocated_MiB"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "3,502"
+ },
+ {
+  "row": 5,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "hybrid_int2",
+      "target_tokens": "4096"
+     },
+     "c": "score_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "91.9"
+ },
+ {
+  "row": 5,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "hybrid_int2",
+      "target_tokens": "4096"
+     },
+     "c": "compress_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "117.1"
+ },
+ {
+  "row": 5,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "hybrid_int2",
+      "target_tokens": "4096"
+     },
+     "c": "decode_ms_per_token"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "44.1"
+ },
+ {
+  "row": 5,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "hybrid_int2",
+      "target_tokens": "4096"
+     },
+     "c": "packed_context_bytes"
+    },
+    "fmt": "mb1"
+   }
+  ],
+  "text": "41.2"
+ },
+ {
+  "row": 5,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "hybrid_int2",
+      "target_tokens": "4096"
+     },
+     "c": "working_cache_tensor_bytes_end"
+    },
+    "fmt": "mb1"
+   }
+  ],
+  "text": "150.7"
+ },
+ {
+  "row": 5,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_systems.csv",
+     "m": {
+      "policy": "hybrid_int2",
+      "target_tokens": "4096"
+     },
+     "c": "peak_allocated_MiB"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "3,502"
+ }
+]

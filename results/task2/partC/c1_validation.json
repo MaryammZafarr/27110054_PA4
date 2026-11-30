@@ -1,0 +1,276 @@
+{
+ "summary": {
+  "all_finite": true,
+  "all_full_retention_reproduce_generate": true,
+  "all_argmax_agree_full_vs_split": true,
+  "max_abs_logit_diff_full_vs_split": 0.09375,
+  "max_abs_logit_diff_evicted_vs_masked": 0.1171875,
+  "max_scoring_rel_err": 0.00024197270977310836
+ },
+ "cases": [
+  {
+   "id": "KV-2048-start-0-00",
+   "n_context": 2633,
+   "n_suffix": 34,
+   "full_vs_split": {
+    "max_abs_logit_diff": 0.0546875,
+    "max_kl": 2.350124304939527e-06,
+    "argmax_agree": true,
+    "finite": true
+   },
+   "generate_tokens": [
+    17,
+    21,
+    23,
+    18,
+    21,
+    151645
+   ],
+   "edited_full_retention_tokens": [
+    17,
+    21,
+    23,
+    18,
+    21,
+    151645
+   ],
+   "full_retention_reproduces_generate": true,
+   "full_retention_first_logits_vs_split": {
+    "max_abs_logit_diff": 0.0,
+    "max_kl": 0.0,
+    "argmax_agree": true,
+    "finite": true
+   },
+   "evicted_edit_vs_masked_full_forward": {
+    "max_abs_logit_diff": 0.1171875,
+    "max_kl": 0.0003190143033862114,
+    "argmax_agree": true,
+    "finite": true
+   },
+   "evicted_fraction_in_check": 0.4861374857576909,
+   "scoring_manual_vs_sdpa_max_rel_err": 0.00024197270977310836,
+   "int4_pack_roundtrip_exact": true,
+   "int4_packed_bytes_equal_formula": true
+  },
+  {
+   "id": "KV-2048-middle-0-00",
+   "n_context": 2642,
+   "n_suffix": 34,
+   "full_vs_split": {
+    "max_abs_logit_diff": 0.09375,
+    "max_kl": 1.2243353921803646e-06,
+    "argmax_agree": true,
+    "finite": true
+   },
+   "generate_tokens": [
+    18,
+    17,
+    15,
+    20,
+    21,
+    151645
+   ],
+   "edited_full_retention_tokens": [
+    18,
+    17,
+    15,
+    20,
+    21,
+    151645
+   ],
+   "full_retention_reproduces_generate": true,
+   "full_retention_first_logits_vs_split": {
+    "max_abs_logit_diff": 0.0,
+    "max_kl": 0.0,
+    "argmax_agree": true,
+    "finite": true
+   },
+   "evicted_edit_vs_masked_full_forward": {
+    "max_abs_logit_diff": 0.103515625,
+    "max_kl": 0.0001933812309289351,
+    "argmax_agree": true,
+    "finite": true
+   },
+   "evicted_fraction_in_check": 0.4863739591218774,
+   "scoring_manual_vs_sdpa_max_rel_err": 0.00024007704632822424,
+   "int4_pack_roundtrip_exact": true,
+   "int4_packed_bytes_equal_formula": true
+  },
+  {
+   "id": "KV-2048-end-0-00",
+   "n_context": 2638,
+   "n_suffix": 33,
+   "full_vs_split": {
+    "max_abs_logit_diff": 0.0703125,
+    "max_kl": 3.987111085734796e-07,
+    "argmax_agree": true,
+    "finite": true
+   },
+   "generate_tokens": [
+    18,
+    23,
+    22,
+    20,
+    22,
+    151645
+   ],
+   "edited_full_retention_tokens": [
+    18,
+    23,
+    22,
+    20,
+    22,
+    151645
+   ],
+   "full_retention_reproduces_generate": true,
+   "full_retention_first_logits_vs_split": {
+    "max_abs_logit_diff": 0.0,
+    "max_kl": 0.0,
+    "argmax_agree": true,
+    "finite": true
+   },
+   "evicted_edit_vs_masked_full_forward": {
+    "max_abs_logit_diff": 0.095703125,
+    "max_kl": 0.00014851760352030396,
+    "argmax_agree": true,
+    "finite": true
+   },
+   "evicted_fraction_in_check": 0.48635329795299465,
+   "scoring_manual_vs_sdpa_max_rel_err": 0.0002374596951995045,
+   "int4_pack_roundtrip_exact": true,
+   "int4_packed_bytes_equal_formula": true
+  },
+  {
+   "id": "KV-4096-start-0-00",
+   "n_context": 5217,
+   "n_suffix": 34,
+   "full_vs_split": {
+    "max_abs_logit_diff": 0.05078125,
+    "max_kl": 9.143104762188159e-07,
+    "argmax_agree": true,
+    "finite": true
+   },
+   "generate_tokens": [
+    19,
+    20,
+    16,
+    19,
+    17,
+    151645
+   ],
+   "edited_full_retention_tokens": [
+    19,
+    20,
+    16,
+    19,
+    17,
+    151645
+   ],
+   "full_retention_reproduces_generate": true,
+   "full_retention_first_logits_vs_split": {
+    "max_abs_logit_diff": 0.0,
+    "max_kl": 0.0,
+    "argmax_agree": true,
+    "finite": true
+   },
+   "evicted_edit_vs_masked_full_forward": {
+    "max_abs_logit_diff": 0.11328125,
+    "max_kl": 0.00011595292016863823,
+    "argmax_agree": true,
+    "finite": true
+   },
+   "evicted_fraction_in_check": 0.49300364193981216,
+   "scoring_manual_vs_sdpa_max_rel_err": 0.00023780937772244215,
+   "int4_pack_roundtrip_exact": true,
+   "int4_packed_bytes_equal_formula": true
+  },
+  {
+   "id": "KV-4096-middle-0-00",
+   "n_context": 5212,
+   "n_suffix": 34,
+   "full_vs_split": {
+    "max_abs_logit_diff": 0.09375,
+    "max_kl": 3.8148105119262254e-08,
+    "argmax_agree": true,
+    "finite": true
+   },
+   "generate_tokens": [
+    18,
+    15,
+    17,
+    19,
+    21,
+    151645
+   ],
+   "edited_full_retention_tokens": [
+    18,
+    15,
+    17,
+    19,
+    21,
+    151645
+   ],
+   "full_retention_reproduces_generate": true,
+   "full_retention_first_logits_vs_split": {
+    "max_abs_logit_diff": 0.0,
+    "max_kl": 0.0,
+    "argmax_agree": true,
+    "finite": true
+   },
+   "evicted_edit_vs_masked_full_forward": {
+    "max_abs_logit_diff": 0.099609375,
+    "max_kl": 9.980821050703526e-05,
+    "argmax_agree": true,
+    "finite": true
+   },
+   "evicted_fraction_in_check": 0.4930928626247122,
+   "scoring_manual_vs_sdpa_max_rel_err": 0.00023957899247761816,
+   "int4_pack_roundtrip_exact": true,
+   "int4_packed_bytes_equal_formula": true
+  },
+  {
+   "id": "KV-4096-end-0-00",
+   "n_context": 5233,
+   "n_suffix": 33,
+   "full_vs_split": {
+    "max_abs_logit_diff": 0.05859375,
+    "max_kl": 8.065017027547583e-07,
+    "argmax_agree": true,
+    "finite": true
+   },
+   "generate_tokens": [
+    21,
+    23,
+    20,
+    18,
+    19,
+    151645
+   ],
+   "edited_full_retention_tokens": [
+    21,
+    23,
+    20,
+    18,
+    19,
+    151645
+   ],
+   "full_retention_reproduces_generate": true,
+   "full_retention_first_logits_vs_split": {
+    "max_abs_logit_diff": 0.0,
+    "max_kl": 0.0,
+    "argmax_agree": true,
+    "finite": true
+   },
+   "evicted_edit_vs_masked_full_forward": {
+    "max_abs_logit_diff": 0.11328125,
+    "max_kl": 0.00011127977631986141,
+    "argmax_agree": true,
+    "finite": true
+   },
+   "evicted_fraction_in_check": 0.4930250334416205,
+   "scoring_manual_vs_sdpa_max_rel_err": 0.00023785553639754653,
+   "int4_pack_roundtrip_exact": true,
+   "int4_packed_bytes_equal_formula": true
+  }
+ ]
+}

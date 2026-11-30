@@ -1,0 +1,522 @@
+[
+ {
+  "row": 0,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      0,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "2.8382"
+ },
+ {
+  "row": 1,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      1,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "2.8238"
+ },
+ {
+  "row": 1,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      2,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "2.8209"
+ },
+ {
+  "row": 1,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      3,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "2.8276"
+ },
+ {
+  "row": 1,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      4,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "2.8398"
+ },
+ {
+  "row": 2,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      5,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "2.8216"
+ },
+ {
+  "row": 2,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      6,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "2.8182"
+ },
+ {
+  "row": 2,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      7,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "2.8191"
+ },
+ {
+  "row": 2,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      8,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "2.8292"
+ },
+ {
+  "row": 3,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      9,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "2.8247"
+ },
+ {
+  "row": 3,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      10,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "2.8197"
+ },
+ {
+  "row": 3,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      11,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "2.8235"
+ },
+ {
+  "row": 3,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      12,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "2.8332"
+ },
+ {
+  "row": 4,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      13,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "7.2879"
+ },
+ {
+  "row": 5,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      14,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "6.4827"
+ },
+ {
+  "row": 5,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      15,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "5.6332"
+ },
+ {
+  "row": 5,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      16,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "5.2902"
+ },
+ {
+  "row": 5,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      17,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "5.1961"
+ },
+ {
+  "row": 6,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      18,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "6.6241"
+ },
+ {
+  "row": 6,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      19,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "6.3951"
+ },
+ {
+  "row": 6,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      20,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "6.1023"
+ },
+ {
+  "row": 6,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      21,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "6.2354"
+ },
+ {
+  "row": 7,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      22,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "6.4542"
+ },
+ {
+  "row": 7,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      23,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "5.6940"
+ },
+ {
+  "row": 7,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      24,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "5.2071"
+ },
+ {
+  "row": 7,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/selection/p3_selection.json",
+     "p": [
+      "runs",
+      25,
+      "dev_nll"
+     ]
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "5.1349"
+ }
+]

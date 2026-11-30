@@ -1,0 +1,7 @@
+dtype,impl,L,perturbed_from,max_abs_change_at_or_before_i0,max_abs_change_after_i0
+float32,dense,512,201,0.0,19.562089920043945
+float32,tiled,512,201,0.0,19.56208610534668
+float32,sdpa_default,512,201,0.0,19.562088012695312
+float16,dense,512,201,0.0,19.578125
+float16,tiled,512,201,0.0,19.5625
+float16,sdpa_default,512,201,0.0,19.5625

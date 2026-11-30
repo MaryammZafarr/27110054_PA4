@@ -1,0 +1,29 @@
+{
+ "rule": "max final (update 4500) development accuracy on K=16/mixed at seed 6304; ties -> fewer local heads",
+ "split_used": "development only",
+ "candidates": [
+  {
+   "n_local": 1,
+   "local_w": 16,
+   "run": "b3_hybrid_l1w16_mixed_K16_s6304",
+   "dev_acc_mixed_K16_final": 0.0654296875,
+   "n_params": 462592
+  },
+  {
+   "n_local": 2,
+   "local_w": 16,
+   "run": "b3_hybrid_l2w16_mixed_K16_s6304",
+   "dev_acc_mixed_K16_final": 0.060546875,
+   "n_params": 462592
+  }
+ ],
+ "chosen": {
+  "n_local": 1,
+  "local_w": 16,
+  "run": "b3_hybrid_l1w16_mixed_K16_s6304",
+  "dev_acc_mixed_K16_final": 0.0654296875,
+  "n_params": 462592
+ },
+ "seed_6304_dual_role": "the chosen candidate's seed-6304 run is both the h_loc selection run and one of the three reported seeds (6304/6305/6306); the selection looked only at development accuracy",
+ "prediction_file_mtime_utc": "2026-11-27T06:17:36Z"
+}

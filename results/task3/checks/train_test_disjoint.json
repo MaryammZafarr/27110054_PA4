@@ -1,0 +1,39 @@
+{
+ "id_overlap": [],
+ "text_overlap": [],
+ "gsm8k_row_overlap": [
+  20,
+  212,
+  283,
+  465,
+  860
+ ],
+ "short_template_heads": {
+  "train": [
+   "Invoice",
+   "Read this report date",
+   "Shipping label"
+  ],
+  "familiar": [
+   "Invoice",
+   "Read this report date",
+   "Shipping label"
+  ],
+  "shifted": [
+   "Entry country_code=AU; timestamp=2026. E",
+   "Entry country_code=CA; timestamp=2020. E",
+   "Entry country_code=CA; timestamp=2024. E",
+   "Entry country_code=DE; timestamp=2021. E",
+   "Entry country_code=DE; timestamp=2023. E",
+   "Entry country_code=FR; timestamp=2020. E",
+   "Entry country_code=FR; timestamp=2022. E",
+   "Entry country_code=PK; timestamp=2022. E",
+   "Entry country_code=PK; timestamp=2023. E",
+   "Entry country_code=US; timestamp=2024. E",
+   "JSON line {\"count\"",
+   "Which month is encoded in the date-field"
+  ]
+ },
+ "dev_prompts_are_training_prompts": true,
+ "dev_prompts_in_test": []
+}

@@ -1,0 +1,6 @@
+{
+  "tokens": 65408,
+  "sequences_skipped_nonfinite": 0,
+  "time_s": 32.76898181300004,
+  "loss": "summed next-token NLL per 512-token sequence"
+}

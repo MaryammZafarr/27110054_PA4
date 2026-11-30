@@ -1,0 +1,17 @@
+{
+  "model_id": "Qwen/Qwen2.5-1.5B",
+  "model_revision": "8faed761d45a263340a0528343f099c05c9a4323",
+  "torch": "2.11.0+cu130",
+  "transformers": "4.57.1",
+  "python": "3.13.16",
+  "attn_implementation": "sdpa",
+  "dtype": "torch.float16",
+  "seed": 6304,
+  "huggingface_hub": "0.36.2",
+  "cuda_device": "Tesla T4",
+  "cuda_version": "13.0",
+  "cuda_capability": [
+    7,
+    5
+  ]
+}

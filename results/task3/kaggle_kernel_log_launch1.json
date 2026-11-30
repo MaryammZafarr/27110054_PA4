@@ -1,0 +1,221 @@
+[{"stream_name":"stderr","time":12.059050088,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.059093964,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.059098004,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.059100523,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.781152353,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.781178007,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.781187727,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.781205184000001,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.221274976,"data":"Fri Nov 27 10:31:48 2026       \r\n"}
+,{"stream_name":"stdout","time":14.221304867,"data":"+-----------------------------------------------------------------------------------------+\r\n"}
+,{"stream_name":"stdout","time":14.221309196,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\r\n"}
+,{"stream_name":"stdout","time":14.221312877999999,"data":"+-----------------------------------------+------------------------+----------------------+\r\n"}
+,{"stream_name":"stdout","time":14.221316434,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\r\n"}
+,{"stream_name":"stdout","time":14.2213198,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\r\n"}
+,{"stream_name":"stdout","time":14.221323279,"data":"|                                         |                        |               MIG M. |\r\n"}
+,{"stream_name":"stdout","time":14.221326611,"data":"|=========================================+========================+======================|\r\n"}
+,{"stream_name":"stdout","time":14.323308075,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\r\n"}
+,{"stream_name":"stdout","time":14.323337421,"data":"| N/A   54C    P8             11W /   70W |       0MiB /  15360MiB |      0%      Default |\r\n"}
+,{"stream_name":"stdout","time":14.323342517,"data":"|                                         |                        |                  N/A |\r\n"}
+,{"stream_name":"stdout","time":14.323346145,"data":"+-----------------------------------------+------------------------+----------------------+\r\n"}
+,{"stream_name":"stdout","time":14.323351629,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\r\n"}
+,{"stream_name":"stdout","time":14.323360226,"data":"| N/A   50C    P8             11W /   70W |       0MiB /  15360MiB |      0%      Default |\r\n"}
+,{"stream_name":"stdout","time":14.323363031,"data":"|                                         |                        |                  N/A |\r\n"}
+,{"stream_name":"stdout","time":14.323365543,"data":"+-----------------------------------------+------------------------+----------------------+\r\n"}
+,{"stream_name":"stdout","time":14.323368233,"data":"\r\n"}
+,{"stream_name":"stdout","time":14.323370565,"data":"+-----------------------------------------------------------------------------------------+\r\n"}
+,{"stream_name":"stdout","time":14.323373028,"data":"| Processes:                                                                              |\r\n"}
+,{"stream_name":"stdout","time":14.323384897,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\r\n"}
+,{"stream_name":"stdout","time":14.323387689,"data":"|        ID   ID                                                               Usage      |\r\n"}
+,{"stream_name":"stdout","time":14.323390113,"data":"|=========================================================================================|\r\n"}
+,{"stream_name":"stdout","time":14.323392537,"data":"|  No running processes found                                                             |\r\n"}
+,{"stream_name":"stdout","time":14.323394987,"data":"+-----------------------------------------------------------------------------------------+\r\n"}
+,{"stream_name":"stdout","time":25.768393232,"data":"2.11.0+cu130 True Tesla T4\n"}
+,{"stream_name":"stdout","time":44.483717404,"data":"\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":44.483749596,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":44.483756296,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":44.483761416,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":44.483766271,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":49.42721265,"data":"\u001b[0m4.57.1 0.36.2 1.16.3 23.0.1\n"}
+,{"stream_name":"stdout","time":49.520112198,"data":"/kaggle/working\n"}
+,{"stream_name":"stdout","time":51.021544517,"data":"6a0a9ec9da7ef3d313ee3036cfec493886723644\r\n"}
+,{"stream_name":"stdout","time":51.700332571,"data":"code source: /kaggle/input/datasets/maryamzafarkhan/atml-pa4-task3-code ['README.md', 'TASK3_SPEC_CHECKLIST.md', 'notebooks', 'requirements.txt', 'results', 'task3_speculative']\n"}
+,{"stream_name":"stdout","time":51.700362838,"data":"{\n"}
+,{"stream_name":"stdout","time":51.700369247,"data":"  \"repos\": {\n"}
+,{"stream_name":"stdout","time":51.70037433,"data":"    \"c4\": \"allenai/c4\",\n"}
+,{"stream_name":"stdout","time":51.700379889,"data":"    \"wikitext\": \"Salesforce/wikitext\",\n"}
+,{"stream_name":"stdout","time":51.700385523,"data":"    \"hellaswag\": \"Rowan/hellaswag\",\n"}
+,{"stream_name":"stdout","time":51.700391071,"data":"    \"gsm8k\": \"openai/gsm8k\",\n"}
+,{"stream_name":"stdout","time":51.700396709,"data":"    \"model_base\": \"Qwen/Qwen2.5-1.5B\",\n"}
+,{"stream_name":"stdout","time":51.700401762,"data":"    \"model_target\": \"Qwen/Qwen2.5-1.5B-Instruct\",\n"}
+,{"stream_name":"stdout","time":51.700407226,"data":"    \"model_draft\": \"Qwen/Qwen2.5-0.5B-Instruct\"\n"}
+,{"stream_name":"stdout","time":51.700412825,"data":"  },\n"}
+,{"stream_name":"stdout","time":51.700418622,"data":"  \"revisions\": {\n"}
+,{"stream_name":"stdout","time":51.700424419,"data":"    \"c4\": \"1588ec454efa1a09f29cd18ddd04fe05fc8653a2\",\n"}
+,{"stream_name":"stdout","time":51.7004298,"data":"    \"wikitext\": \"b08601e04326c79dfdd32d625aee71d232d685c3\",\n"}
+,{"stream_name":"stdout","time":51.700435257,"data":"    \"hellaswag\": \"218ec52e09a7e7462a5400043bb9a69a41d06b76\",\n"}
+,{"stream_name":"stdout","time":51.700440598,"data":"    \"gsm8k\": \"740312add88f781978c0658806c59bc2815b9866\",\n"}
+,{"stream_name":"stdout","time":51.700459648,"data":"    \"model_base\": \"8faed761d45a263340a0528343f099c05c9a4323\",\n"}
+,{"stream_name":"stdout","time":51.700464245,"data":"    \"model_target\": \"989aa7980e4cf806f80c7fef2b1adb7bc71aa306\",\n"}
+,{"stream_name":"stdout","time":51.700468268,"data":"    \"model_draft\": \"7ae557604adf67be50417f59c2c2f167def9a775\"\n"}
+,{"stream_name":"stdout","time":51.700472212,"data":"  }\n"}
+,{"stream_name":"stdout","time":51.700476621,"data":"}\n"}
+,{"stream_name":"stdout","time":51.700480747,"data":"\n"}
+,{"stream_name":"stdout","time":58.375810234,"data":"PASS MQAR: 9216 deterministic rows, 9 cells\r\n"}
+,{"stream_name":"stdout","time":58.375847117,"data":"PASS KV: 180 prompt cases, char spans (not tokenizer lengths)\r\n"}
+,{"stream_name":"stdout","time":58.375851993,"data":"PASS short: 300 60\r\n"}
+,{"stream_name":"stdout","time":58.375855791,"data":"PASS hellaswag_val_ids 2000\r\n"}
+,{"stream_name":"stdout","time":58.398363015,"data":"PASS gsm8k_train_ids 500\r\n"}
+,{"stream_name":"stdout","time":58.398392873,"data":"PASS gsm8k_test_ids 60\r\n"}
+,{"stream_name":"stdout","time":58.398397161,"data":"\r\n"}
+,{"stream_name":"stdout","time":58.398400842,"data":"PASS: available local assets structurally valid.\r\n"}
+,{"stream_name":"stdout","time":58.39840408,"data":"NOT CHECKED: dataset revision hashes, locked token windows, prefix banks, model retrieval accuracy.\r\n"}
+,{"stream_name":"stdout","time":59.462237381,"data":"/kaggle/working/ATML_PA4\n"}
+,{"stream_name":"stdout","time":140.690961035,"data":"----------------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":140.691000918,"data":"Ran 17 tests in 70.394s\n"}
+,{"stream_name":"stdout","time":140.691006346,"data":"\n"}
+,{"stream_name":"stdout","time":140.691010553,"data":"OK\n"}
+,{"stream_name":"stdout","time":140.705543284,"data":"----------------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":140.705567368,"data":"Ran 17 tests in 70.394s\n"}
+,{"stream_name":"stdout","time":140.705572395,"data":"\n"}
+,{"stream_name":"stdout","time":140.705577155,"data":"OK\n"}
+,{"stream_name":"stdout","time":140.887989246,"data":"previous results found: []\n"}
+,{"stream_name":"stdout","time":143.666934633,"data":"===== stage setup  (t=0s)\n"}
+,{"stream_name":"stdout","time":143.868943655,"data":"===== stage setup  (t=0s)\n"}
+,{"stream_name":"stdout","time":153.923314801,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stdout","time":153.92334289,"data":"I0000 00:00:1795775648.152812     102 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":154.126136669,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stdout","time":154.126192791,"data":"I0000 00:00:1795775648.152812     102 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":155.766781348,"data":"===== stage sampler_check  (t=12s)\n"}
+,{"stream_name":"stdout","time":155.969522014,"data":"===== stage sampler_check  (t=12s)\n"}
+,{"stream_name":"stdout","time":312.534431873,"data":"  Markov chi2 pass=False correct/g2: p=0.387, correct/g4: p=0.00459, negative_residual_is_p/g2: p=0, negative_no_target_rollback/g2: p=0\n"}
+,{"stream_name":"stdout","time":312.741826307,"data":"  Markov chi2 pass=False correct/g2: p=0.387, correct/g4: p=0.00459, negative_residual_is_p/g2: p=0, negative_no_target_rollback/g2: p=0\n"}
+,{"stream_name":"stdout","time":1233.509807666,"data":"===== stage banks  (t=1090s)\n"}
+,{"stream_name":"stdout","time":1233.71581008,"data":"===== stage banks  (t=1090s)\n"}
+,{"stream_name":"stdout","time":2120.594959436,"data":"  bank teacher: 20/120\n"}
+,{"stream_name":"stdout","time":2120.594996674,"data":"  bank teacher: 40/120\n"}
+,{"stream_name":"stdout","time":2120.595002589,"data":"  bank teacher: 60/120\n"}
+,{"stream_name":"stdout","time":2120.595007223,"data":"  bank teacher: 80/120\n"}
+,{"stream_name":"stdout","time":2120.595011823,"data":"  bank teacher: 100/120\n"}
+,{"stream_name":"stdout","time":2120.595016597,"data":"  bank teacher: 120/120\n"}
+,{"stream_name":"stdout","time":2120.595021171,"data":"  bank original_draft: 20/120\n"}
+,{"stream_name":"stdout","time":2120.595025948,"data":"  bank original_draft: 40/120\n"}
+,{"stream_name":"stdout","time":2120.595031149,"data":"  bank original_draft: 60/120\n"}
+,{"stream_name":"stdout","time":2120.595035949,"data":"  bank original_draft: 80/120\n"}
+,{"stream_name":"stdout","time":2120.595040412,"data":"  bank original_draft: 100/120\n"}
+,{"stream_name":"stdout","time":2120.595044913,"data":"  bank original_draft: 120/120\n"}
+,{"stream_name":"stdout","time":2120.595050128,"data":"===== stage costs  (t=1977s)\n"}
+,{"stream_name":"stdout","time":2120.799900595,"data":"  bank teacher: 20/120\n"}
+,{"stream_name":"stdout","time":2120.799928081,"data":"  bank teacher: 40/120\n"}
+,{"stream_name":"stdout","time":2120.799933514,"data":"  bank teacher: 60/120\n"}
+,{"stream_name":"stdout","time":2120.799937848,"data":"  bank teacher: 80/120\n"}
+,{"stream_name":"stdout","time":2120.799941903,"data":"  bank teacher: 100/120\n"}
+,{"stream_name":"stdout","time":2120.799946417,"data":"  bank teacher: 120/120\n"}
+,{"stream_name":"stdout","time":2120.799950693,"data":"  bank original_draft: 20/120\n"}
+,{"stream_name":"stdout","time":2120.799954635,"data":"  bank original_draft: 40/120\n"}
+,{"stream_name":"stdout","time":2120.799958841,"data":"  bank original_draft: 60/120\n"}
+,{"stream_name":"stdout","time":2120.799963113,"data":"  bank original_draft: 80/120\n"}
+,{"stream_name":"stdout","time":2120.799967368,"data":"  bank original_draft: 100/120\n"}
+,{"stream_name":"stdout","time":2120.799971628,"data":"  bank original_draft: 120/120\n"}
+,{"stream_name":"stdout","time":2120.79997591,"data":"===== stage costs  (t=1977s)\n"}
+,{"stream_name":"stdout","time":2139.123584017,"data":"all requested stages finished in 1995s\n"}
+,{"stream_name":"stdout","time":2139.325987991,"data":"all requested stages finished in 1995s\n"}
+,{"stream_name":"stdout","time":2141.354304201,"data":"exit code 0\n"}
+,{"stream_name":"stdout","time":2144.176666676,"data":"===== stage spec_original  (t=0s)\n"}
+,{"stream_name":"stdout","time":2144.378721215,"data":"===== stage spec_original  (t=0s)\n"}
+,{"stream_name":"stdout","time":2149.389986122,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stdout","time":2149.390143552,"data":"I0000 00:00:1795777643.619502     201 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":2149.592213644,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stdout","time":2149.592244475,"data":"I0000 00:00:1795777643.619502     201 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":2555.700024371,"data":"  spec main original gamma=2 rep=0 (402s)\n"}
+,{"stream_name":"stdout","time":2555.905276074,"data":"  spec main original gamma=2 rep=0 (402s)\n"}
+,{"stream_name":"stdout","time":2944.110105918,"data":"  spec main original gamma=2 rep=1 (388s)\n"}
+,{"stream_name":"stdout","time":2944.316843071,"data":"  spec main original gamma=2 rep=1 (388s)\n"}
+,{"stream_name":"stdout","time":3359.071422326,"data":"  spec main original gamma=4 rep=0 (415s)\n"}
+,{"stream_name":"stdout","time":3359.278407903,"data":"  spec main original gamma=4 rep=0 (415s)\n"}
+,{"stream_name":"stdout","time":3766.320893074,"data":"  spec main original gamma=4 rep=1 (407s)\n"}
+,{"stream_name":"stdout","time":3766.527754704,"data":"  spec main original gamma=4 rep=1 (407s)\n"}
+,{"stream_name":"stdout","time":3887.66636668,"data":"  spec fixed64 original gamma=2 rep=0 (121s)\n"}
+,{"stream_name":"stdout","time":3887.871305173,"data":"  spec fixed64 original gamma=2 rep=0 (121s)\n"}
+,{"stream_name":"stdout","time":4012.321678835,"data":"  spec fixed64 original gamma=2 rep=1 (125s)\n"}
+,{"stream_name":"stdout","time":4012.526632633,"data":"  spec fixed64 original gamma=2 rep=1 (125s)\n"}
+,{"stream_name":"stdout","time":4143.628575448,"data":"  spec fixed64 original gamma=4 rep=0 (131s)\n"}
+,{"stream_name":"stdout","time":4143.835714208,"data":"  spec fixed64 original gamma=4 rep=0 (131s)\n"}
+,{"stream_name":"stdout","time":4274.113706405,"data":"  spec fixed64 original gamma=4 rep=1 (130s)\n"}
+,{"stream_name":"stdout","time":4274.11416984,"data":"===== stage spec_bank  (t=2130s)\n"}
+,{"stream_name":"stdout","time":4274.318819292,"data":"  spec fixed64 original gamma=4 rep=1 (130s)\n"}
+,{"stream_name":"stdout","time":4274.31884121,"data":"===== stage spec_bank  (t=2130s)\n"}
+,{"stream_name":"stdout","time":4790.951676773,"data":"  bank exact_spec_original_gamma4: 20/120\n"}
+,{"stream_name":"stdout","time":4790.951714521,"data":"  bank exact_spec_original_gamma4: 40/120\n"}
+,{"stream_name":"stdout","time":4790.951730258,"data":"  bank exact_spec_original_gamma4: 60/120\n"}
+,{"stream_name":"stdout","time":4790.951735382,"data":"  bank exact_spec_original_gamma4: 80/120\n"}
+,{"stream_name":"stdout","time":4790.951740548,"data":"  bank exact_spec_original_gamma4: 100/120\n"}
+,{"stream_name":"stdout","time":4790.951745463,"data":"  bank exact_spec_original_gamma4: 120/120\n"}
+,{"stream_name":"stdout","time":4790.951756898,"data":"all requested stages finished in 2647s\n"}
+,{"stream_name":"stdout","time":4791.15688949,"data":"  bank exact_spec_original_gamma4: 20/120\n"}
+,{"stream_name":"stdout","time":4791.156916849,"data":"  bank exact_spec_original_gamma4: 40/120\n"}
+,{"stream_name":"stdout","time":4791.156922448,"data":"  bank exact_spec_original_gamma4: 60/120\n"}
+,{"stream_name":"stdout","time":4791.156927237,"data":"  bank exact_spec_original_gamma4: 80/120\n"}
+,{"stream_name":"stdout","time":4791.156931415,"data":"  bank exact_spec_original_gamma4: 100/120\n"}
+,{"stream_name":"stdout","time":4791.156935607,"data":"  bank exact_spec_original_gamma4: 120/120\n"}
+,{"stream_name":"stdout","time":4791.156939654,"data":"all requested stages finished in 2647s\n"}
+,{"stream_name":"stdout","time":4793.237312955,"data":"exit code 0\n"}
+,{"stream_name":"stdout","time":4795.942068983,"data":"===== stage teacher_pool  (t=0s)\n"}
+,{"stream_name":"stdout","time":4796.144126915,"data":"===== stage teacher_pool  (t=0s)\n"}
+,{"stream_name":"stdout","time":4802.17966829,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stdout","time":4802.179694854,"data":"I0000 00:00:1795780296.409140     230 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":4802.382037799,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stdout","time":4802.382070043,"data":"I0000 00:00:1795780296.409140     230 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":5266.807873719,"data":"===== stage dev_bank  (t=471s)\n"}
+,{"stream_name":"stdout","time":5267.012968307,"data":"===== stage dev_bank  (t=471s)\n"}
+,{"stream_name":"stdout","time":5279.493906246,"data":"===== stage distill  (t=484s)\n"}
+,{"stream_name":"stdout","time":5279.696686085,"data":"===== stage distill  (t=484s)\n"}
+,{"stream_name":"stdout","time":5453.465730883,"data":"  distilled offpolicy_s6304: 157 updates, scored 30000+10000, skipped 0 (174s)\n"}
+,{"stream_name":"stdout","time":5453.672403598,"data":"  distilled offpolicy_s6304: 157 updates, scored 30000+10000, skipped 0 (174s)\n"}
+,{"stream_name":"stdout","time":5626.918431621,"data":"  distilled offpolicy_s6305: 157 updates, scored 30000+10000, skipped 0 (173s)\n"}
+,{"stream_name":"stdout","time":5627.126565252,"data":"  distilled offpolicy_s6305: 157 updates, scored 30000+10000, skipped 0 (173s)\n"}
+,{"stream_name":"stdout","time":7817.356562354,"data":"  distilled onpolicy_s6304: 157 updates, scored 30000+10000, skipped 1 (2190s)\n"}
+,{"stream_name":"stdout","time":7817.562437469,"data":"  distilled onpolicy_s6304: 157 updates, scored 30000+10000, skipped 1 (2190s)\n"}
+,{"stream_name":"stdout","time":10043.140216585,"data":"  distilled onpolicy_s6305: 157 updates, scored 30000+10000, skipped 1 (2225s)\n"}
+,{"stream_name":"stdout","time":10043.345491828,"data":"  distilled onpolicy_s6305: 157 updates, scored 30000+10000, skipped 1 (2225s)\n"}
+,{"stream_name":"stdout","time":10043.639412533,"data":"===== stage select  (t=5248s)\n"}
+,{"stream_name":"stdout","time":10043.841661899,"data":"===== stage select  (t=5248s)\n"}
+,{"stream_name":"stdout","time":10096.367833323,"data":"===== stage merge  (t=5300s)\n"}
+,{"stream_name":"stdout","time":10096.576754368,"data":"===== stage merge  (t=5300s)\n"}
+,{"stream_name":"stdout","time":10112.364707795,"data":"all requested stages finished in 5316s\n"}
+,{"stream_name":"stdout","time":10112.567346356,"data":"all requested stages finished in 5316s\n"}
+,{"stream_name":"stdout","time":10122.403526167,"data":"exit code 0\n"}
+,{"stream_name":"stdout","time":10125.237195913,"data":"===== stage analysis  (t=0s)\n"}
+,{"stream_name":"stdout","time":10125.439400926,"data":"===== stage analysis  (t=0s)\n"}
+,{"stream_name":"stdout","time":10130.791893721,"data":"analysis written to /kaggle/working/results/task3/tables and /kaggle/working/results/task3/figures\n"}
+,{"stream_name":"stdout","time":10130.792180035,"data":"all requested stages finished in 6s\n"}
+,{"stream_name":"stdout","time":10130.99412749,"data":"analysis written to /kaggle/working/results/task3/tables and /kaggle/working/results/task3/figures\n"}
+,{"stream_name":"stdout","time":10130.994160314,"data":"all requested stages finished in 6s\n"}
+,{"stream_name":"stdout","time":10139.186613232,"data":"exit code 0\n"}
+,{"stream_name":"stdout","time":10139.186642944,"data":"/kaggle/working/results/task3/figures:\r\n"}
+,{"stream_name":"stdout","time":10139.186650267,"data":"T1_markov_joint.png\tT6_speedup_pred_vs_meas.png\r\n"}
+,{"stream_name":"stdout","time":10139.186659044,"data":"T2_distill_curves.png\tT7_throughput_by_workload.png\r\n"}
+,{"stream_name":"stdout","time":10139.186662378,"data":"T5_round_breakdown.png\r\n"}
+,{"stream_name":"stdout","time":10139.186665404,"data":"\r\n"}
+,{"stream_name":"stdout","time":10139.186668458,"data":"/kaggle/working/results/task3/tables:\r\n"}
+,{"stream_name":"stdout","time":10139.186682784,"data":"checkpoint_selection.csv  sampler_edge_cases.csv      spec_by_workload.csv\r\n"}
+,{"stream_name":"stdout","time":10139.186685458,"data":"checkpoint_selection.md   sampler_edge_cases.md       spec_by_workload.md\r\n"}
+,{"stream_name":"stdout","time":10139.186687929,"data":"distill_cost.csv\t  sampler_joint.csv\t      spec_costs.csv\r\n"}
+,{"stream_name":"stdout","time":10139.186690551,"data":"distill_cost.md\t\t  sampler_joint.md\t      spec_costs.md\r\n"}
+,{"stream_name":"stdout","time":10139.186693114,"data":"distill_runs.csv\t  sampler_real_cache.csv      spec_fixed64.csv\r\n"}
+,{"stream_name":"stdout","time":10139.186695591,"data":"distill_runs.md\t\t  sampler_real_cache.md       spec_fixed64.md\r\n"}
+,{"stream_name":"stdout","time":10139.186698061,"data":"merge_check.csv\t\t  sampler_real_exactness.csv  spec_main.csv\r\n"}
+,{"stream_name":"stdout","time":10139.186700602,"data":"merge_check.md\t\t  sampler_real_exactness.md   spec_main.md\r\n"}
+,{"stream_name":"stdout","time":10139.186703468,"data":"qualitative.csv\t\t  spec_bootstrap.csv\t      spec_round_breakdown.csv\r\n"}
+,{"stream_name":"stdout","time":10139.186706006,"data":"qualitative.md\t\t  spec_bootstrap.md\t      spec_round_breakdown.md\r\n"}
+,{"stream_name":"stdout","time":10139.186708558,"data":"sampler_chi2.csv\t  spec_by_length.csv\t      spec_speedup_model.csv\r\n"}
+,{"stream_name":"stdout","time":10139.186711189,"data":"sampler_chi2.md\t\t  spec_by_length.md\t      spec_speedup_model.md\r\n"}
+,{"stream_name":"stderr","time":10143.089828286,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":10143.089875455,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":10143.295634499,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":10143.295664343,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":10144.179040208,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":10144.262421105,"data":"[NbConvertApp] Writing 26808 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":10146.823297869,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":10147.382941438,"data":"[NbConvertApp] Writing 308013 bytes to __results__.html\n"}
+]

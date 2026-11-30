@@ -1,0 +1,213 @@
+{
+ "data_repo": "/kaggle/working/atml-pa4-datasets",
+ "file_sha256": {
+  "data/mqar/mqar_test.jsonl.gz": "84925dc5f2b7a7e0b042fc354e5ec34435002b829a90b35813accd005ad4b549",
+  "data/mqar/mqar_development.jsonl.gz": "b960a5c503956afdb77edb43c9c89003ca5cbed07cca3ca65fbc71d50be5d9fd",
+  "data/kv_retrieval/kv_retrieval_cases.jsonl.gz": "6e2c12dae84805ed54666ff647a06e51d9412adde65729635ce07a0caa64fc13",
+  "scripts/mqar_generator.py": "af69fe1cfd03a63ddbe2cc5844691bff138f06206bd94e8c7cb7aad93c727d08"
+ },
+ "mqar_training_streams": {
+  "train_K4_mixed_s6304.npz": {
+   "K": 4,
+   "regime": "mixed",
+   "seed": 6304,
+   "split": "train",
+   "generator_index_range": [
+    0,
+    144000
+   ],
+   "sha256": "3f8a970abd686643561d1d8746e669140950d98dd0dc854d3adb9463e8845191"
+  },
+  "train_K4_mixed_s6305.npz": {
+   "K": 4,
+   "regime": "mixed",
+   "seed": 6305,
+   "split": "train",
+   "generator_index_range": [
+    144000,
+    288000
+   ],
+   "sha256": "b0d426e33c929266dd6eaa8a0b8cb2abfd71b894362530efe67ff8d1fb7ff6a3"
+  },
+  "train_K4_mixed_s6306.npz": {
+   "K": 4,
+   "regime": "mixed",
+   "seed": 6306,
+   "split": "train",
+   "generator_index_range": [
+    288000,
+    432000
+   ],
+   "sha256": "cb12fda6c0889e2f82d4a921c12d33d548d8b51253bfe3150ea73c684c50b443"
+  },
+  "train_K4_near_s6304.npz": {
+   "K": 4,
+   "regime": "near",
+   "seed": 6304,
+   "split": "train",
+   "generator_index_range": [
+    0,
+    144000
+   ],
+   "sha256": "dab0a064586dd84e1b97d9403ec17a85c825c74fae586471e4edde87653007ad"
+  },
+  "train_K4_near_s6305.npz": {
+   "K": 4,
+   "regime": "near",
+   "seed": 6305,
+   "split": "train",
+   "generator_index_range": [
+    144000,
+    288000
+   ],
+   "sha256": "2ddea3fe2681adaaebc82e9b2dbc4285d52c5400922da4a6a3e56b93dec5b65b"
+  },
+  "train_K4_near_s6306.npz": {
+   "K": 4,
+   "regime": "near",
+   "seed": 6306,
+   "split": "train",
+   "generator_index_range": [
+    288000,
+    432000
+   ],
+   "sha256": "43572f2c0b57886e23f60ba8e4fb65a6bb0d190d537605d5fa485be9673229a6"
+  },
+  "train_K8_mixed_s6304.npz": {
+   "K": 8,
+   "regime": "mixed",
+   "seed": 6304,
+   "split": "train",
+   "generator_index_range": [
+    0,
+    144000
+   ],
+   "sha256": "1b263156553652afd38992f587b415d24acbf11c66d331413496988069cbbd11"
+  },
+  "train_K8_mixed_s6305.npz": {
+   "K": 8,
+   "regime": "mixed",
+   "seed": 6305,
+   "split": "train",
+   "generator_index_range": [
+    144000,
+    288000
+   ],
+   "sha256": "83f3ec59499bebb53fae625f5f1a5149abd4c988f65bc4f37de5623b15d89445"
+  },
+  "train_K8_mixed_s6306.npz": {
+   "K": 8,
+   "regime": "mixed",
+   "seed": 6306,
+   "split": "train",
+   "generator_index_range": [
+    288000,
+    432000
+   ],
+   "sha256": "55b79b94296e22234777a1cbe929e22aeb9c4cc175c739730e8f4883afb1589a"
+  },
+  "train_K8_near_s6304.npz": {
+   "K": 8,
+   "regime": "near",
+   "seed": 6304,
+   "split": "train",
+   "generator_index_range": [
+    0,
+    144000
+   ],
+   "sha256": "9780568c14352155afdf39320d66d72ddb898ab0239607a7ae6e48040534bd79"
+  },
+  "train_K8_near_s6305.npz": {
+   "K": 8,
+   "regime": "near",
+   "seed": 6305,
+   "split": "train",
+   "generator_index_range": [
+    144000,
+    288000
+   ],
+   "sha256": "27d4764590dfb182cb4a58c856dc7d3e78944be335f0830bf11f1f92c787d0b4"
+  },
+  "train_K8_near_s6306.npz": {
+   "K": 8,
+   "regime": "near",
+   "seed": 6306,
+   "split": "train",
+   "generator_index_range": [
+    288000,
+    432000
+   ],
+   "sha256": "d1b1a77b63b24f8c7358990b9965888059594e60b9e73f93f1163f0fe04d505a"
+  },
+  "train_K16_mixed_s6304.npz": {
+   "K": 16,
+   "regime": "mixed",
+   "seed": 6304,
+   "split": "train",
+   "generator_index_range": [
+    0,
+    144000
+   ],
+   "sha256": "9e91fa520a8d60f3329370144e1ec2f2d6e8dc161d23abc2333afbdc9b4de9b0"
+  },
+  "train_K16_mixed_s6305.npz": {
+   "K": 16,
+   "regime": "mixed",
+   "seed": 6305,
+   "split": "train",
+   "generator_index_range": [
+    144000,
+    288000
+   ],
+   "sha256": "0d56a9a3157ad3e68a1795e55960efec2ba021c0b0159e60f40afd870adaf58d"
+  },
+  "train_K16_mixed_s6306.npz": {
+   "K": 16,
+   "regime": "mixed",
+   "seed": 6306,
+   "split": "train",
+   "generator_index_range": [
+    288000,
+    432000
+   ],
+   "sha256": "d4e791885641343e385807545110f841101d19f21994a40387bf8843bfd64227"
+  },
+  "train_K16_near_s6304.npz": {
+   "K": 16,
+   "regime": "near",
+   "seed": 6304,
+   "split": "train",
+   "generator_index_range": [
+    0,
+    144000
+   ],
+   "sha256": "08c244a7fd8b1a7e3163b8991f617f87058733b85fe1a1eee1091d1ce6763f40"
+  },
+  "train_K16_near_s6305.npz": {
+   "K": 16,
+   "regime": "near",
+   "seed": 6305,
+   "split": "train",
+   "generator_index_range": [
+    144000,
+    288000
+   ],
+   "sha256": "689383b8bec7dcf8825a7ac298069ae0409420784d92512e4e7a99af4577bc97"
+  },
+  "train_K16_near_s6306.npz": {
+   "K": 16,
+   "regime": "near",
+   "seed": 6306,
+   "split": "train",
+   "generator_index_range": [
+    288000,
+    432000
+   ],
+   "sha256": "96c175e7b6c49e6895023695324ec444504b0b610203e2c02b804554e91b6cd1"
+  }
+ },
+ "mqar_stream_rule": "seed s uses train-split generator indices [(s-6304)*N, (s-6303)*N), N = 32 x 4500; batch t of a run = sequences perm[32t:32t+32], perm = torch.randperm(N, seed=s)",
+ "mqar_test": "frozen data/mqar/mqar_test.jsonl.gz, 1024 per (K, regime), file order",
+ "mqar_development": "frozen data/mqar/mqar_development.jsonl.gz, 256 per (K, regime)",
+ "kv_cases": "frozen data/kv_retrieval/kv_retrieval_cases.jsonl.gz (180)"
+}

@@ -1,0 +1,31 @@
+{
+ "files": {
+  "gsm8k_train.jsonl": {
+   "sha256": "5cba49ba6df64f0fea7c8421f05550aabd42780fe18bcc3cbb9b730c9c54a86f",
+   "rows": 500
+  },
+  "gsm8k_test.jsonl": {
+   "sha256": "69b4f487610d6ac8e315f938fc10fd7d9b8278dcbf4f76456922e843360392ac",
+   "rows": 60
+  },
+  "short_train.jsonl": {
+   "sha256": "50eb7a8240bb1e8bd17eef6e4758d4309a0369d330608ef419df14cd8eda67e5",
+   "rows": 300
+  },
+  "short_test.jsonl": {
+   "sha256": "2563b25d65f43b92a179a22dd2fd4621dfe209758927a6ee29022798ec4e6b5d",
+   "rows": 60
+  }
+ },
+ "train_pool": {
+  "math": 500,
+  "short": 300
+ },
+ "test": {
+  "math": 60,
+  "familiar": 30,
+  "shifted": 30
+ },
+ "gsm8k_revision": "740312add88f781978c0658806c59bc2815b9866",
+ "manifests": "data/public_manifests/gsm8k_{train,test}_ids.jsonl"
+}

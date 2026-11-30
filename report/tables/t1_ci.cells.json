@@ -1,0 +1,2153 @@
+[
+ {
+  "row": 0,
+  "col": 1,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_s50 - p1_mag_s50",
+      "wikitext2",
+      "point"
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_s50 - p1_mag_s50",
+      "wikitext2",
+      "ci95",
+      0
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_s50 - p1_mag_s50",
+      "wikitext2",
+      "ci95",
+      1
+     ]
+    },
+    "fmt": "s2"
+   }
+  ],
+  "text": "\\ensuremath{-}102.39 [\\ensuremath{-}112.45, \\ensuremath{-}93.92]"
+ },
+ {
+  "row": 0,
+  "col": 2,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_s50 - p1_mag_s50",
+      "c4_validation",
+      "point"
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_s50 - p1_mag_s50",
+      "c4_validation",
+      "ci95",
+      0
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_s50 - p1_mag_s50",
+      "c4_validation",
+      "ci95",
+      1
+     ]
+    },
+    "fmt": "s2"
+   }
+  ],
+  "text": "\\ensuremath{-}81.35 [\\ensuremath{-}90.49, \\ensuremath{-}73.09]"
+ },
+ {
+  "row": 0,
+  "col": 3,
+  "tmpl": "{0} [{1}, {2}] ({3})",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_s50 - p1_mag_s50",
+      "hellaswag",
+      "correct_norm",
+      "point_pp"
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_s50 - p1_mag_s50",
+      "hellaswag",
+      "correct_norm",
+      "ci95_pp",
+      0
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_s50 - p1_mag_s50",
+      "hellaswag",
+      "correct_norm",
+      "ci95_pp",
+      1
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_s50 - p1_mag_s50",
+      "hellaswag",
+      "n_examples"
+     ]
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "+17.9 [+15.8, +20.0] (2,000)"
+ },
+ {
+  "row": 0,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "expr",
+     "e": "x-y",
+     "a": {
+      "x": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "p2_wanda_s50"
+       },
+       "c": "calib_nll"
+      },
+      "y": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "p1_mag_s50"
+       },
+       "c": "calib_nll"
+      }
+     }
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}1.587"
+ },
+ {
+  "row": 0,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "expr",
+     "e": "x-y",
+     "a": {
+      "x": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "p2_wanda_s50"
+       },
+       "c": "dev_nll"
+      },
+      "y": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "p1_mag_s50"
+       },
+       "c": "dev_nll"
+      }
+     }
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}1.638"
+ },
+ {
+  "row": 0,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_s50 - p1_mag_s50",
+      "wikitext2",
+      "nll_point"
+     ]
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}1.615"
+ },
+ {
+  "row": 1,
+  "col": 1,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_s75 - p1_mag_s75",
+      "wikitext2",
+      "point"
+     ]
+    },
+    "fmt": "sci1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_s75 - p1_mag_s75",
+      "wikitext2",
+      "ci95",
+      0
+     ]
+    },
+    "fmt": "sci1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_s75 - p1_mag_s75",
+      "wikitext2",
+      "ci95",
+      1
+     ]
+    },
+    "fmt": "sci1"
+   }
+  ],
+  "text": "\\ensuremath{-1.6\\times10^{6}} [\\ensuremath{-1.9\\times10^{6}}, \\ensuremath{-1.3\\times10^{6}}]"
+ },
+ {
+  "row": 1,
+  "col": 2,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_s75 - p1_mag_s75",
+      "c4_validation",
+      "point"
+     ]
+    },
+    "fmt": "sci1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_s75 - p1_mag_s75",
+      "c4_validation",
+      "ci95",
+      0
+     ]
+    },
+    "fmt": "sci1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_s75 - p1_mag_s75",
+      "c4_validation",
+      "ci95",
+      1
+     ]
+    },
+    "fmt": "sci1"
+   }
+  ],
+  "text": "\\ensuremath{-1.2\\times10^{6}} [\\ensuremath{-1.6\\times10^{6}}, \\ensuremath{-9.4\\times10^{5}}]"
+ },
+ {
+  "row": 1,
+  "col": 3,
+  "tmpl": "{0} [{1}, {2}] ({3})",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_s75 - p1_mag_s75",
+      "hellaswag",
+      "correct_norm",
+      "point_pp"
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_s75 - p1_mag_s75",
+      "hellaswag",
+      "correct_norm",
+      "ci95_pp",
+      0
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_s75 - p1_mag_s75",
+      "hellaswag",
+      "correct_norm",
+      "ci95_pp",
+      1
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_s75 - p1_mag_s75",
+      "hellaswag",
+      "n_examples"
+     ]
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "+1.2 [\\ensuremath{-}3.5, +5.7] (512)"
+ },
+ {
+  "row": 1,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "expr",
+     "e": "x-y",
+     "a": {
+      "x": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "p2_wanda_s75"
+       },
+       "c": "calib_nll"
+      },
+      "y": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "p1_mag_s75"
+       },
+       "c": "calib_nll"
+      }
+     }
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}6.781"
+ },
+ {
+  "row": 1,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "expr",
+     "e": "x-y",
+     "a": {
+      "x": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "p2_wanda_s75"
+       },
+       "c": "dev_nll"
+      },
+      "y": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "p1_mag_s75"
+       },
+       "c": "dev_nll"
+      }
+     }
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}6.941"
+ },
+ {
+  "row": 1,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_s75 - p1_mag_s75",
+      "wikitext2",
+      "nll_point"
+     ]
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}6.331"
+ },
+ {
+  "row": 2,
+  "col": 1,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p3_s50 - p2_wanda_s50",
+      "wikitext2",
+      "point"
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p3_s50 - p2_wanda_s50",
+      "wikitext2",
+      "ci95",
+      0
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p3_s50 - p2_wanda_s50",
+      "wikitext2",
+      "ci95",
+      1
+     ]
+    },
+    "fmt": "s2"
+   }
+  ],
+  "text": "\\ensuremath{-}1.20 [\\ensuremath{-}1.35, \\ensuremath{-}1.07]"
+ },
+ {
+  "row": 2,
+  "col": 2,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p3_s50 - p2_wanda_s50",
+      "c4_validation",
+      "point"
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p3_s50 - p2_wanda_s50",
+      "c4_validation",
+      "ci95",
+      0
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p3_s50 - p2_wanda_s50",
+      "c4_validation",
+      "ci95",
+      1
+     ]
+    },
+    "fmt": "s2"
+   }
+  ],
+  "text": "\\ensuremath{-}0.42 [\\ensuremath{-}0.53, \\ensuremath{-}0.33]"
+ },
+ {
+  "row": 2,
+  "col": 3,
+  "tmpl": "{0} [{1}, {2}] ({3})",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p3_s50 - p2_wanda_s50",
+      "hellaswag",
+      "correct_norm",
+      "point_pp"
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p3_s50 - p2_wanda_s50",
+      "hellaswag",
+      "correct_norm",
+      "ci95_pp",
+      0
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p3_s50 - p2_wanda_s50",
+      "hellaswag",
+      "correct_norm",
+      "ci95_pp",
+      1
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p3_s50 - p2_wanda_s50",
+      "hellaswag",
+      "n_examples"
+     ]
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "\\ensuremath{-}0.1 [\\ensuremath{-}0.9, +0.7] (2,000)"
+ },
+ {
+  "row": 2,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "expr",
+     "e": "x-y",
+     "a": {
+      "x": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "p3_s50"
+       },
+       "c": "calib_nll"
+      },
+      "y": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "p2_wanda_s50"
+       },
+       "c": "calib_nll"
+      }
+     }
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.010"
+ },
+ {
+  "row": 2,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "expr",
+     "e": "x-y",
+     "a": {
+      "x": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "p3_s50"
+       },
+       "c": "dev_nll"
+      },
+      "y": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "p2_wanda_s50"
+       },
+       "c": "dev_nll"
+      }
+     }
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.020"
+ },
+ {
+  "row": 2,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p3_s50 - p2_wanda_s50",
+      "wikitext2",
+      "nll_point"
+     ]
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.048"
+ },
+ {
+  "row": 3,
+  "col": 1,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p3_s75 - p2_wanda_s75",
+      "wikitext2",
+      "point"
+     ]
+    },
+    "fmt": "sci1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p3_s75 - p2_wanda_s75",
+      "wikitext2",
+      "ci95",
+      0
+     ]
+    },
+    "fmt": "sci1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p3_s75 - p2_wanda_s75",
+      "wikitext2",
+      "ci95",
+      1
+     ]
+    },
+    "fmt": "sci1"
+   }
+  ],
+  "text": "\\ensuremath{-2.5\\times10^{3}} [\\ensuremath{-2.7\\times10^{3}}, \\ensuremath{-2.4\\times10^{3}}]"
+ },
+ {
+  "row": 3,
+  "col": 2,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p3_s75 - p2_wanda_s75",
+      "c4_validation",
+      "point"
+     ]
+    },
+    "fmt": "sci1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p3_s75 - p2_wanda_s75",
+      "c4_validation",
+      "ci95",
+      0
+     ]
+    },
+    "fmt": "sci1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p3_s75 - p2_wanda_s75",
+      "c4_validation",
+      "ci95",
+      1
+     ]
+    },
+    "fmt": "sci1"
+   }
+  ],
+  "text": "\\ensuremath{-1.6\\times10^{3}} [\\ensuremath{-1.8\\times10^{3}}, \\ensuremath{-1.4\\times10^{3}}]"
+ },
+ {
+  "row": 3,
+  "col": 3,
+  "tmpl": "{0} [{1}, {2}] ({3})",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p3_s75 - p2_wanda_s75",
+      "hellaswag",
+      "correct_norm",
+      "point_pp"
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p3_s75 - p2_wanda_s75",
+      "hellaswag",
+      "correct_norm",
+      "ci95_pp",
+      0
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p3_s75 - p2_wanda_s75",
+      "hellaswag",
+      "correct_norm",
+      "ci95_pp",
+      1
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p3_s75 - p2_wanda_s75",
+      "hellaswag",
+      "n_examples"
+     ]
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "+6.6 [+2.5, +10.9] (512)"
+ },
+ {
+  "row": 3,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "expr",
+     "e": "x-y",
+     "a": {
+      "x": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "p3_s75"
+       },
+       "c": "calib_nll"
+      },
+      "y": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "p2_wanda_s75"
+       },
+       "c": "calib_nll"
+      }
+     }
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}2.212"
+ },
+ {
+  "row": 3,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "expr",
+     "e": "x-y",
+     "a": {
+      "x": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "p3_s75"
+       },
+       "c": "dev_nll"
+      },
+      "y": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "p2_wanda_s75"
+       },
+       "c": "dev_nll"
+      }
+     }
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}2.153"
+ },
+ {
+  "row": 3,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p3_s75 - p2_wanda_s75",
+      "wikitext2",
+      "nll_point"
+     ]
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}2.348"
+ },
+ {
+  "row": 4,
+  "col": 1,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_2of4 - p2_wanda_s50",
+      "wikitext2",
+      "point"
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_2of4 - p2_wanda_s50",
+      "wikitext2",
+      "ci95",
+      0
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_2of4 - p2_wanda_s50",
+      "wikitext2",
+      "ci95",
+      1
+     ]
+    },
+    "fmt": "s2"
+   }
+  ],
+  "text": "+41.57 [+37.93, +45.75]"
+ },
+ {
+  "row": 4,
+  "col": 2,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_2of4 - p2_wanda_s50",
+      "c4_validation",
+      "point"
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_2of4 - p2_wanda_s50",
+      "c4_validation",
+      "ci95",
+      0
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_2of4 - p2_wanda_s50",
+      "c4_validation",
+      "ci95",
+      1
+     ]
+    },
+    "fmt": "s2"
+   }
+  ],
+  "text": "+30.14 [+26.85, +33.84]"
+ },
+ {
+  "row": 4,
+  "col": 3,
+  "tmpl": "{0} [{1}, {2}] ({3})",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_2of4 - p2_wanda_s50",
+      "hellaswag",
+      "correct_norm",
+      "point_pp"
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_2of4 - p2_wanda_s50",
+      "hellaswag",
+      "correct_norm",
+      "ci95_pp",
+      0
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_2of4 - p2_wanda_s50",
+      "hellaswag",
+      "correct_norm",
+      "ci95_pp",
+      1
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_2of4 - p2_wanda_s50",
+      "hellaswag",
+      "n_examples"
+     ]
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "\\ensuremath{-}9.4 [\\ensuremath{-}12.7, \\ensuremath{-}6.1] (512)"
+ },
+ {
+  "row": 4,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "expr",
+     "e": "x-y",
+     "a": {
+      "x": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "p2_wanda_2of4"
+       },
+       "c": "calib_nll"
+      },
+      "y": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "p2_wanda_s50"
+       },
+       "c": "calib_nll"
+      }
+     }
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "+0.883"
+ },
+ {
+  "row": 4,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "expr",
+     "e": "x-y",
+     "a": {
+      "x": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "p2_wanda_2of4"
+       },
+       "c": "dev_nll"
+      },
+      "y": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "p2_wanda_s50"
+       },
+       "c": "dev_nll"
+      }
+     }
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "+0.917"
+ },
+ {
+  "row": 4,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "p2_wanda_2of4 - p2_wanda_s50",
+      "wikitext2",
+      "nll_point"
+     ]
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "+0.969"
+ },
+ {
+  "row": 5,
+  "col": 1,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q2_awq_int4 - q1_rtn_int4",
+      "wikitext2",
+      "point"
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q2_awq_int4 - q1_rtn_int4",
+      "wikitext2",
+      "ci95",
+      0
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q2_awq_int4 - q1_rtn_int4",
+      "wikitext2",
+      "ci95",
+      1
+     ]
+    },
+    "fmt": "s2"
+   }
+  ],
+  "text": "\\ensuremath{-}1.16 [\\ensuremath{-}1.38, \\ensuremath{-}0.97]"
+ },
+ {
+  "row": 5,
+  "col": 2,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q2_awq_int4 - q1_rtn_int4",
+      "c4_validation",
+      "point"
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q2_awq_int4 - q1_rtn_int4",
+      "c4_validation",
+      "ci95",
+      0
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q2_awq_int4 - q1_rtn_int4",
+      "c4_validation",
+      "ci95",
+      1
+     ]
+    },
+    "fmt": "s2"
+   }
+  ],
+  "text": "\\ensuremath{-}0.77 [\\ensuremath{-}0.91, \\ensuremath{-}0.65]"
+ },
+ {
+  "row": 5,
+  "col": 3,
+  "tmpl": "{0} [{1}, {2}] ({3})",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q2_awq_int4 - q1_rtn_int4",
+      "hellaswag",
+      "correct_norm",
+      "point_pp"
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q2_awq_int4 - q1_rtn_int4",
+      "hellaswag",
+      "correct_norm",
+      "ci95_pp",
+      0
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q2_awq_int4 - q1_rtn_int4",
+      "hellaswag",
+      "correct_norm",
+      "ci95_pp",
+      1
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q2_awq_int4 - q1_rtn_int4",
+      "hellaswag",
+      "n_examples"
+     ]
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "+0.7 [\\ensuremath{-}0.4, +1.8] (2,000)"
+ },
+ {
+  "row": 5,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "expr",
+     "e": "x-y",
+     "a": {
+      "x": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "q2_awq_int4"
+       },
+       "c": "calib_nll"
+      },
+      "y": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "q1_rtn_int4"
+       },
+       "c": "calib_nll"
+      }
+     }
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.044"
+ },
+ {
+  "row": 5,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "expr",
+     "e": "x-y",
+     "a": {
+      "x": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "q2_awq_int4"
+       },
+       "c": "dev_nll"
+      },
+      "y": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "q1_rtn_int4"
+       },
+       "c": "dev_nll"
+      }
+     }
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.034"
+ },
+ {
+  "row": 5,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q2_awq_int4 - q1_rtn_int4",
+      "wikitext2",
+      "nll_point"
+     ]
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.063"
+ },
+ {
+  "row": 6,
+  "col": 1,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q2_awq_int3 - q1_rtn_int3",
+      "wikitext2",
+      "point"
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q2_awq_int3 - q1_rtn_int3",
+      "wikitext2",
+      "ci95",
+      0
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q2_awq_int3 - q1_rtn_int3",
+      "wikitext2",
+      "ci95",
+      1
+     ]
+    },
+    "fmt": "s2"
+   }
+  ],
+  "text": "\\ensuremath{-}14.81 [\\ensuremath{-}16.20, \\ensuremath{-}13.60]"
+ },
+ {
+  "row": 6,
+  "col": 2,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q2_awq_int3 - q1_rtn_int3",
+      "c4_validation",
+      "point"
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q2_awq_int3 - q1_rtn_int3",
+      "c4_validation",
+      "ci95",
+      0
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q2_awq_int3 - q1_rtn_int3",
+      "c4_validation",
+      "ci95",
+      1
+     ]
+    },
+    "fmt": "s2"
+   }
+  ],
+  "text": "\\ensuremath{-}9.44 [\\ensuremath{-}10.67, \\ensuremath{-}8.40]"
+ },
+ {
+  "row": 6,
+  "col": 3,
+  "tmpl": "{0} [{1}, {2}] ({3})",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q2_awq_int3 - q1_rtn_int3",
+      "hellaswag",
+      "correct_norm",
+      "point_pp"
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q2_awq_int3 - q1_rtn_int3",
+      "hellaswag",
+      "correct_norm",
+      "ci95_pp",
+      0
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q2_awq_int3 - q1_rtn_int3",
+      "hellaswag",
+      "correct_norm",
+      "ci95_pp",
+      1
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q2_awq_int3 - q1_rtn_int3",
+      "hellaswag",
+      "n_examples"
+     ]
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "+4.2 [+2.5, +5.9] (2,000)"
+ },
+ {
+  "row": 6,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "expr",
+     "e": "x-y",
+     "a": {
+      "x": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "q2_awq_int3"
+       },
+       "c": "calib_nll"
+      },
+      "y": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "q1_rtn_int3"
+       },
+       "c": "calib_nll"
+      }
+     }
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.375"
+ },
+ {
+  "row": 6,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "expr",
+     "e": "x-y",
+     "a": {
+      "x": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "q2_awq_int3"
+       },
+       "c": "dev_nll"
+      },
+      "y": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "q1_rtn_int3"
+       },
+       "c": "dev_nll"
+      }
+     }
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.355"
+ },
+ {
+  "row": 6,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q2_awq_int3 - q1_rtn_int3",
+      "wikitext2",
+      "nll_point"
+     ]
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.455"
+ },
+ {
+  "row": 7,
+  "col": 1,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q3_int4budget - q2_awq_int4",
+      "wikitext2",
+      "point"
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q3_int4budget - q2_awq_int4",
+      "wikitext2",
+      "ci95",
+      0
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q3_int4budget - q2_awq_int4",
+      "wikitext2",
+      "ci95",
+      1
+     ]
+    },
+    "fmt": "s2"
+   }
+  ],
+  "text": "\\ensuremath{-}0.28 [\\ensuremath{-}0.36, \\ensuremath{-}0.20]"
+ },
+ {
+  "row": 7,
+  "col": 2,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q3_int4budget - q2_awq_int4",
+      "c4_validation",
+      "point"
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q3_int4budget - q2_awq_int4",
+      "c4_validation",
+      "ci95",
+      0
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q3_int4budget - q2_awq_int4",
+      "c4_validation",
+      "ci95",
+      1
+     ]
+    },
+    "fmt": "s2"
+   }
+  ],
+  "text": "\\ensuremath{-}0.07 [\\ensuremath{-}0.12, \\ensuremath{-}0.02]"
+ },
+ {
+  "row": 7,
+  "col": 3,
+  "tmpl": "{0} [{1}, {2}] ({3})",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q3_int4budget - q2_awq_int4",
+      "hellaswag",
+      "correct_norm",
+      "point_pp"
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q3_int4budget - q2_awq_int4",
+      "hellaswag",
+      "correct_norm",
+      "ci95_pp",
+      0
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q3_int4budget - q2_awq_int4",
+      "hellaswag",
+      "correct_norm",
+      "ci95_pp",
+      1
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q3_int4budget - q2_awq_int4",
+      "hellaswag",
+      "n_examples"
+     ]
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "+0.0 [\\ensuremath{-}0.9, +0.9] (2,000)"
+ },
+ {
+  "row": 7,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "expr",
+     "e": "x-y",
+     "a": {
+      "x": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "q3_int4budget"
+       },
+       "c": "calib_nll"
+      },
+      "y": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "q2_awq_int4"
+       },
+       "c": "calib_nll"
+      }
+     }
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.002"
+ },
+ {
+  "row": 7,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "expr",
+     "e": "x-y",
+     "a": {
+      "x": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "q3_int4budget"
+       },
+       "c": "dev_nll"
+      },
+      "y": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "q2_awq_int4"
+       },
+       "c": "dev_nll"
+      }
+     }
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.004"
+ },
+ {
+  "row": 7,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q3_int4budget - q2_awq_int4",
+      "wikitext2",
+      "nll_point"
+     ]
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.016"
+ },
+ {
+  "row": 8,
+  "col": 1,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q3_int3budget - q2_awq_int3",
+      "wikitext2",
+      "point"
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q3_int3budget - q2_awq_int3",
+      "wikitext2",
+      "ci95",
+      0
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q3_int3budget - q2_awq_int3",
+      "wikitext2",
+      "ci95",
+      1
+     ]
+    },
+    "fmt": "s2"
+   }
+  ],
+  "text": "\\ensuremath{-}1.41 [\\ensuremath{-}1.69, \\ensuremath{-}1.15]"
+ },
+ {
+  "row": 8,
+  "col": 2,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q3_int3budget - q2_awq_int3",
+      "c4_validation",
+      "point"
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q3_int3budget - q2_awq_int3",
+      "c4_validation",
+      "ci95",
+      0
+     ]
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q3_int3budget - q2_awq_int3",
+      "c4_validation",
+      "ci95",
+      1
+     ]
+    },
+    "fmt": "s2"
+   }
+  ],
+  "text": "\\ensuremath{-}1.05 [\\ensuremath{-}1.30, \\ensuremath{-}0.84]"
+ },
+ {
+  "row": 8,
+  "col": 3,
+  "tmpl": "{0} [{1}, {2}] ({3})",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q3_int3budget - q2_awq_int3",
+      "hellaswag",
+      "correct_norm",
+      "point_pp"
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q3_int3budget - q2_awq_int3",
+      "hellaswag",
+      "correct_norm",
+      "ci95_pp",
+      0
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q3_int3budget - q2_awq_int3",
+      "hellaswag",
+      "correct_norm",
+      "ci95_pp",
+      1
+     ]
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q3_int3budget - q2_awq_int3",
+      "hellaswag",
+      "n_examples"
+     ]
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "+1.1 [\\ensuremath{-}0.2, +2.4] (2,000)"
+ },
+ {
+  "row": 8,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "expr",
+     "e": "x-y",
+     "a": {
+      "x": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "q3_int3budget"
+       },
+       "c": "calib_nll"
+      },
+      "y": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "q2_awq_int3"
+       },
+       "c": "calib_nll"
+      }
+     }
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.042"
+ },
+ {
+  "row": 8,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "expr",
+     "e": "x-y",
+     "a": {
+      "x": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "q3_int3budget"
+       },
+       "c": "dev_nll"
+      },
+      "y": {
+       "t": "csv",
+       "f": "results/task1/tables/summary_all_conditions.csv",
+       "m": {
+        "condition": "q2_awq_int3"
+       },
+       "c": "dev_nll"
+      }
+     }
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.049"
+ },
+ {
+  "row": 8,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/tables/bootstrap_paired_ci.json",
+     "p": [
+      "q3_int3budget - q2_awq_int3",
+      "wikitext2",
+      "nll_point"
+     ]
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.056"
+ }
+]

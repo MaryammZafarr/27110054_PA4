@@ -1,0 +1,49 @@
+{
+ "written_utc": "2026-11-27T03:33:07Z",
+ "written_before": "any B3 training, development selection or test evaluation (no partB/runs/b3_* exist at this time)",
+ "intervention": "state-matched local-softmax + linear hybrid: in BOTH blocks, heads 0..h_loc-1 use exact causal softmax over a local window of w=16 tokens (query i attends to j in [i-15, i]); the remaining 4-h_loc heads keep the B2 ELU+1 causal linear attention. Projections, MLP, norms, optimizer, data streams, seeds and the 4,500-update budget are unchanged; only the attention operator of some heads changes.",
+ "comparator": "linear_mixed_K16 (4-head ELU+1 linear attention, B2)",
+ "motivation_from_B1_B2": [
+  "linear_mixed_K16 dev accuracy on K16/mixed sits at the 1/K plateau (~0.06) through update 3000 on all 3 seeds; training loss plateaus at ~2.8 ~= ln 16 (the model outputs one of the 16 values present but has not bound keys to values). Seeds then escape abruptly at seed-dependent times: s6305 between 3000-3500 (final 0.996), s6306 between 3750-4500 (final 0.876, still rising), s6304 not within the budget (final 0.104).",
+  "linear accuracy is flat across distance bins (0.65-0.66 in every bin): the failure is not about reach, it is about learning the key->value binding (the token-shift step of the associative-recall circuit).",
+  "window W=64 trained on near data solves every reachable query (1.000 in bins [0,32) and [32,64)), so exact local softmax learns the local binding step easily; dense softmax solves every cell.",
+  "hypothesis: a few exact short-range softmax heads supply the precise previous-token/binding step that diffuse ELU+1 feature maps learn slowly, while the remaining linear heads keep global, distance-independent lookup with a fixed-size state."
+ ],
+ "parameters": {
+  "comparator_linear": 462592,
+  "hybrid_l1w16": 462592,
+  "hybrid_l2w16": 462592,
+  "relative_difference": 0.0,
+  "tolerance": 0.05
+ },
+ "persistent_state_per_layer_fp32": {
+  "comparator_linear": {
+   "values": 4224,
+   "bytes": 16896,
+   "breakdown": "4 heads x (S 32x32 + z 32)"
+  },
+  "hybrid_l1w16": {
+   "values": 4192,
+   "bytes": 16768,
+   "breakdown": "1 local head x 16 tokens x (k 32 + v 32) + 3 x (32x32 + 32)",
+   "difference_vs_comparator": "-32 values (-0.76%)"
+  },
+  "hybrid_l2w16": {
+   "values": 4160,
+   "bytes": 16640,
+   "breakdown": "2 local heads x 16 tokens x (k 32 + v 32) + 2 x (32x32 + 32)",
+   "difference_vs_comparator": "-64 values (-1.52%)"
+  },
+  "matching_rule": "largest integer window w with hybrid state <= comparator state (w=17 with h_loc=1 would give 4256 > 4224); the hybrid never holds more state than the comparator"
+ },
+ "development_selection_rule": "train h_loc in {1, 2} (w=16) at seed 6304 on K=16/mixed; choose the larger final (update 4500) development accuracy on K16/mixed; ties -> fewer local heads. The chosen h_loc is then trained at seeds 6305 and 6306 (the seed-6304 run is reused). Test sets are not looked at for selection.",
+ "predictions": {
+  "P1_primary": "selected hybrid K16/mixed TEST accuracy: mean over 3 seeds >= 0.95 and every seed >= 0.90 (linear comparator: 0.660 +/- 0.394; seeds 0.10 / 0.996 / 0.88). No seed flagged did_not_learn.",
+  "P2_training_dynamics": "the ~ln K loss plateau is shorter: dev K16/mixed accuracy >= 0.5 at the update-2000 checkpoint for at least 2 of 3 seeds (linear comparator: 0 of 3 seeds above 0.11 at any checkpoint <= 3000).",
+  "P3_no_reach_limit": "no window-style distance penalty: on K16/mixed test, max - min accuracy over the 4 distance bins <= 0.05, and K16/far accuracy >= 0.90 (W=64 window models: ~0.015 on far).",
+  "P4_paired": "paired bootstrap (10,000 resamples, per-sequence accuracy averaged over seeds) hybrid - linear on K16/mixed: 95% CI lower bound > 0 pp.",
+  "P5_load_transfer": "trained at K=16, the hybrid scores >= 0.95 mean on K4/mixed and K8/mixed test (linear K16: 0.748 / 0.696).",
+  "no_prediction": "which h_loc (1 or 2) the development rule selects"
+ },
+ "falsification": "if >= 2 of 3 seeds of the selected hybrid still end at the 1/K plateau (K16/mixed test < 0.2), the binding/token-shift hypothesis is wrong for this setup (the bottleneck would instead be e.g. linear-state interference or optimisation). The result is reported either way."
+}

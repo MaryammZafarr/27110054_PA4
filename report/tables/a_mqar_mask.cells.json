@@ -1,0 +1,512 @@
+[
+ {
+  "row": 0,
+  "col": 1,
+  "tmpl": "{0}$\\pm${1}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "dense_mixed_K16",
+      "test_time_attention": "window_test"
+     },
+     "c": "K16_near",
+     "pm": 0
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "dense_mixed_K16",
+      "test_time_attention": "window_test"
+     },
+     "c": "K16_near",
+     "pm": 1
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.000$\\pm$0.000"
+ },
+ {
+  "row": 0,
+  "col": 2,
+  "tmpl": "{0}$\\pm${1}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "dense_mixed_K16",
+      "test_time_attention": "window_test"
+     },
+     "c": "K16_far",
+     "pm": 0
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "dense_mixed_K16",
+      "test_time_attention": "window_test"
+     },
+     "c": "K16_far",
+     "pm": 1
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.016$\\pm$0.000"
+ },
+ {
+  "row": 0,
+  "col": 3,
+  "tmpl": "{0}$\\pm${1}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "dense_mixed_K16",
+      "test_time_attention": "window_test"
+     },
+     "c": "K16_mixed",
+     "pm": 0
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "dense_mixed_K16",
+      "test_time_attention": "window_test"
+     },
+     "c": "K16_mixed",
+     "pm": 1
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.224$\\pm$0.001"
+ },
+ {
+  "row": 1,
+  "col": 1,
+  "tmpl": "{0}$\\pm${1}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "dense_near_K16",
+      "test_time_attention": "window_test"
+     },
+     "c": "K16_near",
+     "pm": 0
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "dense_near_K16",
+      "test_time_attention": "window_test"
+     },
+     "c": "K16_near",
+     "pm": 1
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.000$\\pm$0.000"
+ },
+ {
+  "row": 1,
+  "col": 2,
+  "tmpl": "{0}$\\pm${1}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "dense_near_K16",
+      "test_time_attention": "window_test"
+     },
+     "c": "K16_far",
+     "pm": 0
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "dense_near_K16",
+      "test_time_attention": "window_test"
+     },
+     "c": "K16_far",
+     "pm": 1
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.016$\\pm$0.000"
+ },
+ {
+  "row": 1,
+  "col": 3,
+  "tmpl": "{0}$\\pm${1}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "dense_near_K16",
+      "test_time_attention": "window_test"
+     },
+     "c": "K16_mixed",
+     "pm": 0
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "dense_near_K16",
+      "test_time_attention": "window_test"
+     },
+     "c": "K16_mixed",
+     "pm": 1
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.224$\\pm$0.000"
+ },
+ {
+  "row": 2,
+  "col": 1,
+  "tmpl": "{0}$\\pm${1}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "window_near_K16",
+      "test_time_attention": "trained with W=64 (separately trained)"
+     },
+     "c": "K16_near",
+     "pm": 0
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "window_near_K16",
+      "test_time_attention": "trained with W=64 (separately trained)"
+     },
+     "c": "K16_near",
+     "pm": 1
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.000$\\pm$0.000"
+ },
+ {
+  "row": 2,
+  "col": 2,
+  "tmpl": "{0}$\\pm${1}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "window_near_K16",
+      "test_time_attention": "trained with W=64 (separately trained)"
+     },
+     "c": "K16_far",
+     "pm": 0
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "window_near_K16",
+      "test_time_attention": "trained with W=64 (separately trained)"
+     },
+     "c": "K16_far",
+     "pm": 1
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.016$\\pm$0.001"
+ },
+ {
+  "row": 2,
+  "col": 3,
+  "tmpl": "{0}$\\pm${1}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "window_near_K16",
+      "test_time_attention": "trained with W=64 (separately trained)"
+     },
+     "c": "K16_mixed",
+     "pm": 0
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "window_near_K16",
+      "test_time_attention": "trained with W=64 (separately trained)"
+     },
+     "c": "K16_mixed",
+     "pm": 1
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.224$\\pm$0.000"
+ },
+ {
+  "row": 3,
+  "col": 1,
+  "tmpl": "{0}$\\pm${1}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "dense_mixed_K16",
+      "test_time_attention": "topk:8"
+     },
+     "c": "K16_near",
+     "pm": 0
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "dense_mixed_K16",
+      "test_time_attention": "topk:8"
+     },
+     "c": "K16_near",
+     "pm": 1
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.000$\\pm$0.000"
+ },
+ {
+  "row": 3,
+  "col": 2,
+  "tmpl": "{0}$\\pm${1}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "dense_mixed_K16",
+      "test_time_attention": "topk:8"
+     },
+     "c": "K16_far",
+     "pm": 0
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "dense_mixed_K16",
+      "test_time_attention": "topk:8"
+     },
+     "c": "K16_far",
+     "pm": 1
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.000$\\pm$0.000"
+ },
+ {
+  "row": 3,
+  "col": 3,
+  "tmpl": "{0}$\\pm${1}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "dense_mixed_K16",
+      "test_time_attention": "topk:8"
+     },
+     "c": "K16_mixed",
+     "pm": 0
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "dense_mixed_K16",
+      "test_time_attention": "topk:8"
+     },
+     "c": "K16_mixed",
+     "pm": 1
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.000$\\pm$0.000"
+ },
+ {
+  "row": 4,
+  "col": 1,
+  "tmpl": "{0}$\\pm${1}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "dense_near_K16",
+      "test_time_attention": "topk:8"
+     },
+     "c": "K16_near",
+     "pm": 0
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "dense_near_K16",
+      "test_time_attention": "topk:8"
+     },
+     "c": "K16_near",
+     "pm": 1
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.000$\\pm$0.000"
+ },
+ {
+  "row": 4,
+  "col": 2,
+  "tmpl": "{0}$\\pm${1}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "dense_near_K16",
+      "test_time_attention": "topk:8"
+     },
+     "c": "K16_far",
+     "pm": 0
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "dense_near_K16",
+      "test_time_attention": "topk:8"
+     },
+     "c": "K16_far",
+     "pm": 1
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.996$\\pm$0.003"
+ },
+ {
+  "row": 4,
+  "col": 3,
+  "tmpl": "{0}$\\pm${1}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "dense_near_K16",
+      "test_time_attention": "topk:8"
+     },
+     "c": "K16_mixed",
+     "pm": 0
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_mask_controls.csv",
+     "m": {
+      "model": "dense_near_K16",
+      "test_time_attention": "topk:8"
+     },
+     "c": "K16_mixed",
+     "pm": 1
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.998$\\pm$0.002"
+ }
+]

@@ -1,0 +1,442 @@
+[
+ {
+  "row": 0,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partA_backends.csv",
+     "m": {
+      "L": "1024",
+      "dtype": "float16",
+      "backend": "math"
+     },
+     "c": "status",
+     "str": true
+    },
+    "fmt": "tex40"
+   }
+  ],
+  "text": "ok"
+ },
+ {
+  "row": 0,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partA_backends.csv",
+     "m": {
+      "L": "1024",
+      "dtype": "float16",
+      "backend": "efficient"
+     },
+     "c": "status",
+     "str": true
+    },
+    "fmt": "tex40"
+   }
+  ],
+  "text": "ok"
+ },
+ {
+  "row": 0,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partA_backends.csv",
+     "m": {
+      "L": "1024",
+      "dtype": "float16",
+      "backend": "flash"
+     },
+     "c": "status",
+     "str": true
+    },
+    "fmt": "tex40"
+   }
+  ],
+  "text": "unsupported: No available kernel. Aborti..."
+ },
+ {
+  "row": 0,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partA_backends.csv",
+     "m": {
+      "L": "1024",
+      "dtype": "float16",
+      "backend": "cudnn"
+     },
+     "c": "status",
+     "str": true
+    },
+    "fmt": "tex40"
+   }
+  ],
+  "text": "unsupported: No available kernel. Aborti..."
+ },
+ {
+  "row": 0,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partA_backends.csv",
+     "m": {
+      "L": "1024",
+      "dtype": "float16",
+      "backend": "default (forward_backward)"
+     },
+     "c": "status",
+     "str": true
+    },
+    "fmt": "tex40"
+   }
+  ],
+  "text": "dispatched -> efficient"
+ },
+ {
+  "row": 1,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partA_backends.csv",
+     "m": {
+      "L": "1024",
+      "dtype": "float32",
+      "backend": "math"
+     },
+     "c": "status",
+     "str": true
+    },
+    "fmt": "tex40"
+   }
+  ],
+  "text": "ok"
+ },
+ {
+  "row": 1,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partA_backends.csv",
+     "m": {
+      "L": "1024",
+      "dtype": "float32",
+      "backend": "efficient"
+     },
+     "c": "status",
+     "str": true
+    },
+    "fmt": "tex40"
+   }
+  ],
+  "text": "ok"
+ },
+ {
+  "row": 1,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partA_backends.csv",
+     "m": {
+      "L": "1024",
+      "dtype": "float32",
+      "backend": "flash"
+     },
+     "c": "status",
+     "str": true
+    },
+    "fmt": "tex40"
+   }
+  ],
+  "text": "unsupported: No available kernel. Aborti..."
+ },
+ {
+  "row": 1,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partA_backends.csv",
+     "m": {
+      "L": "1024",
+      "dtype": "float32",
+      "backend": "cudnn"
+     },
+     "c": "status",
+     "str": true
+    },
+    "fmt": "tex40"
+   }
+  ],
+  "text": "unsupported: No available kernel. Aborti..."
+ },
+ {
+  "row": 1,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partA_backends.csv",
+     "m": {
+      "L": "1024",
+      "dtype": "float32",
+      "backend": "default (forward_backward)"
+     },
+     "c": "status",
+     "str": true
+    },
+    "fmt": "tex40"
+   }
+  ],
+  "text": "dispatched -> efficient"
+ },
+ {
+  "row": 2,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partA_backends.csv",
+     "m": {
+      "L": "8192",
+      "dtype": "float16",
+      "backend": "math"
+     },
+     "c": "status",
+     "str": true
+    },
+    "fmt": "tex40"
+   }
+  ],
+  "text": "ok"
+ },
+ {
+  "row": 2,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partA_backends.csv",
+     "m": {
+      "L": "8192",
+      "dtype": "float16",
+      "backend": "efficient"
+     },
+     "c": "status",
+     "str": true
+    },
+    "fmt": "tex40"
+   }
+  ],
+  "text": "ok"
+ },
+ {
+  "row": 2,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partA_backends.csv",
+     "m": {
+      "L": "8192",
+      "dtype": "float16",
+      "backend": "flash"
+     },
+     "c": "status",
+     "str": true
+    },
+    "fmt": "tex40"
+   }
+  ],
+  "text": "unsupported: No available kernel. Aborti..."
+ },
+ {
+  "row": 2,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partA_backends.csv",
+     "m": {
+      "L": "8192",
+      "dtype": "float16",
+      "backend": "cudnn"
+     },
+     "c": "status",
+     "str": true
+    },
+    "fmt": "tex40"
+   }
+  ],
+  "text": "unsupported: No available kernel. Aborti..."
+ },
+ {
+  "row": 2,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partA_backends.csv",
+     "m": {
+      "L": "8192",
+      "dtype": "float16",
+      "backend": "default (forward_backward)"
+     },
+     "c": "status",
+     "str": true
+    },
+    "fmt": "tex40"
+   }
+  ],
+  "text": "dispatched -> efficient"
+ },
+ {
+  "row": 3,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partA_backends.csv",
+     "m": {
+      "L": "8192",
+      "dtype": "float32",
+      "backend": "math"
+     },
+     "c": "status",
+     "str": true
+    },
+    "fmt": "tex40"
+   }
+  ],
+  "text": "ok"
+ },
+ {
+  "row": 3,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partA_backends.csv",
+     "m": {
+      "L": "8192",
+      "dtype": "float32",
+      "backend": "efficient"
+     },
+     "c": "status",
+     "str": true
+    },
+    "fmt": "tex40"
+   }
+  ],
+  "text": "ok"
+ },
+ {
+  "row": 3,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partA_backends.csv",
+     "m": {
+      "L": "8192",
+      "dtype": "float32",
+      "backend": "flash"
+     },
+     "c": "status",
+     "str": true
+    },
+    "fmt": "tex40"
+   }
+  ],
+  "text": "unsupported: No available kernel. Aborti..."
+ },
+ {
+  "row": 3,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partA_backends.csv",
+     "m": {
+      "L": "8192",
+      "dtype": "float32",
+      "backend": "cudnn"
+     },
+     "c": "status",
+     "str": true
+    },
+    "fmt": "tex40"
+   }
+  ],
+  "text": "unsupported: No available kernel. Aborti..."
+ },
+ {
+  "row": 3,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partA_backends.csv",
+     "m": {
+      "L": "8192",
+      "dtype": "float32",
+      "backend": "default (forward_backward)"
+     },
+     "c": "status",
+     "str": true
+    },
+    "fmt": "tex40"
+   }
+  ],
+  "text": "dispatched -> efficient"
+ }
+]

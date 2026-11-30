@@ -1,0 +1,608 @@
+[{"stream_name":"stderr","time":9.465572551,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.465644881,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.465660011,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.465667105,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.082394326,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.082424399,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.082445676,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.08244941,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":11.33837982,"data":"Thu Nov 26 17:44:15 2026       \r\n"}
+,{"stream_name":"stdout","time":11.338405941,"data":"+-----------------------------------------------------------------------------------------+\r\n"}
+,{"stream_name":"stdout","time":11.338411901,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\r\n"}
+,{"stream_name":"stdout","time":11.338415981,"data":"+-----------------------------------------+------------------------+----------------------+\r\n"}
+,{"stream_name":"stdout","time":11.338420413,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\r\n"}
+,{"stream_name":"stdout","time":11.338424338,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\r\n"}
+,{"stream_name":"stdout","time":11.338428212,"data":"|                                         |                        |               MIG M. |\r\n"}
+,{"stream_name":"stdout","time":11.338431879,"data":"|=========================================+========================+======================|\r\n"}
+,{"stream_name":"stdout","time":11.388255127,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\r\n"}
+,{"stream_name":"stdout","time":11.388275768,"data":"| N/A   60C    P8             12W /   70W |       0MiB /  15360MiB |      0%      Default |\r\n"}
+,{"stream_name":"stdout","time":11.388281004,"data":"|                                         |                        |                  N/A |\r\n"}
+,{"stream_name":"stdout","time":11.388285018,"data":"+-----------------------------------------+------------------------+----------------------+\r\n"}
+,{"stream_name":"stdout","time":11.388289274,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\r\n"}
+,{"stream_name":"stdout","time":11.388293734,"data":"| N/A   61C    P8             13W /   70W |       0MiB /  15360MiB |      0%      Default |\r\n"}
+,{"stream_name":"stdout","time":11.388298035,"data":"|                                         |                        |                  N/A |\r\n"}
+,{"stream_name":"stdout","time":11.388301816,"data":"+-----------------------------------------+------------------------+----------------------+\r\n"}
+,{"stream_name":"stdout","time":11.388305604,"data":"\r\n"}
+,{"stream_name":"stdout","time":11.388308966,"data":"+-----------------------------------------------------------------------------------------+\r\n"}
+,{"stream_name":"stdout","time":11.388312672,"data":"| Processes:                                                                              |\r\n"}
+,{"stream_name":"stdout","time":11.388333208,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\r\n"}
+,{"stream_name":"stdout","time":11.388336294,"data":"|        ID   ID                                                               Usage      |\r\n"}
+,{"stream_name":"stdout","time":11.388338714,"data":"|=========================================================================================|\r\n"}
+,{"stream_name":"stdout","time":11.388341149,"data":"|  No running processes found                                                             |\r\n"}
+,{"stream_name":"stdout","time":11.388343646,"data":"+-----------------------------------------------------------------------------------------+\r\n"}
+,{"stream_name":"stdout","time":19.842722059,"data":"2.11.0+cu130 True Tesla T4\n"}
+,{"stream_name":"stdout","time":36.127257039,"data":"\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":36.127288307,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":36.127294054,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":36.127298477,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":36.127302867,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":40.36990986,"data":"\u001b[0m4.57.1 0.36.2\n"}
+,{"stream_name":"stdout","time":40.461916402,"data":"/kaggle/working\n"}
+,{"stream_name":"stdout","time":41.529864597,"data":"6a0a9ec9da7ef3d313ee3036cfec493886723644\r\n"}
+,{"stream_name":"stdout","time":44.326301029,"data":"code source: /kaggle/input/datasets/maryamzafarkhan/atml-pa4-task2-code ['README.md', 'TASK2_SPEC_CHECKLIST.md', 'notebooks', 'requirements.txt', 'results', 'task2_attention']\n"}
+,{"stream_name":"stdout","time":44.504304271,"data":"{\n"}
+,{"stream_name":"stdout","time":44.50433492,"data":"  \"repos\": {\n"}
+,{"stream_name":"stdout","time":44.504340515,"data":"    \"c4\": \"allenai/c4\",\n"}
+,{"stream_name":"stdout","time":44.504345521,"data":"    \"wikitext\": \"Salesforce/wikitext\",\n"}
+,{"stream_name":"stdout","time":44.504350615,"data":"    \"hellaswag\": \"Rowan/hellaswag\",\n"}
+,{"stream_name":"stdout","time":44.504355035,"data":"    \"gsm8k\": \"openai/gsm8k\",\n"}
+,{"stream_name":"stdout","time":44.504359364,"data":"    \"model_base\": \"Qwen/Qwen2.5-1.5B\",\n"}
+,{"stream_name":"stdout","time":44.504363609,"data":"    \"model_target\": \"Qwen/Qwen2.5-1.5B-Instruct\",\n"}
+,{"stream_name":"stdout","time":44.504367947,"data":"    \"model_draft\": \"Qwen/Qwen2.5-0.5B-Instruct\"\n"}
+,{"stream_name":"stdout","time":44.504372241,"data":"  },\n"}
+,{"stream_name":"stdout","time":44.50437618,"data":"  \"revisions\": {\n"}
+,{"stream_name":"stdout","time":44.504382085,"data":"    \"c4\": \"1588ec454efa1a09f29cd18ddd04fe05fc8653a2\",\n"}
+,{"stream_name":"stdout","time":44.50439034,"data":"    \"wikitext\": \"b08601e04326c79dfdd32d625aee71d232d685c3\",\n"}
+,{"stream_name":"stdout","time":44.504393493,"data":"    \"hellaswag\": \"218ec52e09a7e7462a5400043bb9a69a41d06b76\",\n"}
+,{"stream_name":"stdout","time":44.50439638,"data":"    \"gsm8k\": \"740312add88f781978c0658806c59bc2815b9866\",\n"}
+,{"stream_name":"stdout","time":44.504409408,"data":"    \"model_base\": \"8faed761d45a263340a0528343f099c05c9a4323\",\n"}
+,{"stream_name":"stdout","time":44.504412531,"data":"    \"model_target\": \"989aa7980e4cf806f80c7fef2b1adb7bc71aa306\",\n"}
+,{"stream_name":"stdout","time":44.504433369,"data":"    \"model_draft\": \"7ae557604adf67be50417f59c2c2f167def9a775\"\n"}
+,{"stream_name":"stdout","time":44.50443757,"data":"  }\n"}
+,{"stream_name":"stdout","time":44.504441085,"data":"}\n"}
+,{"stream_name":"stdout","time":44.504444893,"data":"\n"}
+,{"stream_name":"stdout","time":51.190638018,"data":"PASS MQAR: 9216 deterministic rows, 9 cells\r\n"}
+,{"stream_name":"stdout","time":51.19066936,"data":"PASS KV: 180 prompt cases, char spans (not tokenizer lengths)\r\n"}
+,{"stream_name":"stdout","time":51.190674115,"data":"PASS short: 300 60\r\n"}
+,{"stream_name":"stdout","time":51.19067772,"data":"PASS hellaswag_val_ids 2000\r\n"}
+,{"stream_name":"stdout","time":51.190681306,"data":"PASS gsm8k_train_ids 500\r\n"}
+,{"stream_name":"stdout","time":51.190684691,"data":"PASS gsm8k_test_ids 60\r\n"}
+,{"stream_name":"stdout","time":51.190688185,"data":"\r\n"}
+,{"stream_name":"stdout","time":51.190691561,"data":"PASS: available local assets structurally valid.\r\n"}
+,{"stream_name":"stdout","time":51.190694975,"data":"NOT CHECKED: dataset revision hashes, locked token windows, prefix banks, model retrieval accuracy.\r\n"}
+,{"stream_name":"stdout","time":56.053882517,"data":"/kaggle/working/ATML_PA4\n"}
+,{"stream_name":"stdout","time":93.518379891,"data":"----------------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":93.518422026,"data":"Ran 25 tests in 1.622s\n"}
+,{"stream_name":"stdout","time":93.518426446,"data":"\n"}
+,{"stream_name":"stdout","time":93.518429302,"data":"OK\n"}
+,{"stream_name":"stdout","time":93.533336476,"data":"----------------------------------------------------------------------\n"}
+,{"stream_name":"stdout","time":93.533358029,"data":"Ran 25 tests in 1.622s\n"}
+,{"stream_name":"stdout","time":93.533363123,"data":"\n"}
+,{"stream_name":"stdout","time":93.533367268,"data":"OK\n"}
+,{"stream_name":"stdout","time":98.733077993,"data":"===== stage a_check  (t=0s)\n"}
+,{"stream_name":"stdout","time":98.935613094,"data":"===== stage a_check  (t=0s)\n"}
+,{"stream_name":"stdout","time":99.80024874,"data":"/usr/local/lib/python3.13/dist-packages/torch/autograd/graph.py:869: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:335.)\n"}
+,{"stream_name":"stdout","time":99.800278108,"data":"  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n"}
+,{"stream_name":"stdout","time":100.002666291,"data":"/usr/local/lib/python3.13/dist-packages/torch/autograd/graph.py:869: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:335.)\n"}
+,{"stream_name":"stdout","time":100.002701508,"data":"  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass\n"}
+,{"stream_name":"stdout","time":100.940296934,"data":"/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: Memory efficient kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:986.)\n"}
+,{"stream_name":"stdout","time":100.940326789,"data":"  return F.scaled_dot_product_attention(q, k, v, **kw)\n"}
+,{"stream_name":"stdout","time":100.94034624,"data":"/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: Memory Efficient attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:552.)\n"}
+,{"stream_name":"stdout","time":100.940351566,"data":"  return F.scaled_dot_product_attention(q, k, v, **kw)\n"}
+,{"stream_name":"stdout","time":100.940676171,"data":"/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: Flash attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:988.)\n"}
+,{"stream_name":"stdout","time":100.94068788,"data":"  return F.scaled_dot_product_attention(q, k, v, **kw)\n"}
+,{"stream_name":"stdout","time":100.940692355,"data":"/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: Flash attention only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:342.)\n"}
+,{"stream_name":"stdout","time":100.940697186,"data":"  return F.scaled_dot_product_attention(q, k, v, **kw)\n"}
+,{"stream_name":"stdout","time":100.940700802,"data":"/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: cuDNN attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:990.)\n"}
+,{"stream_name":"stdout","time":100.940704817,"data":"  return F.scaled_dot_product_attention(q, k, v, **kw)\n"}
+,{"stream_name":"stdout","time":100.940708383,"data":"/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: cuDNN attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:706.)\n"}
+,{"stream_name":"stdout","time":100.940712404,"data":"  return F.scaled_dot_product_attention(q, k, v, **kw)\n"}
+,{"stream_name":"stdout","time":100.945590589,"data":"/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: Flash attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:540.)\n"}
+,{"stream_name":"stdout","time":100.945610692,"data":"  return F.scaled_dot_product_attention(q, k, v, **kw)\n"}
+,{"stream_name":"stdout","time":100.945615896,"data":"/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: Expected query, key and value to all be of dtype: {Half}. Got Query dtype: float, Key dtype: float, and Value dtype: float instead. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:91.)\n"}
+,{"stream_name":"stdout","time":100.945619858,"data":"  return F.scaled_dot_product_attention(q, k, v, **kw)\n"}
+,{"stream_name":"stdout","time":101.143210577,"data":"/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: Memory efficient kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:986.)\n"}
+,{"stream_name":"stdout","time":101.143235456,"data":"  return F.scaled_dot_product_attention(q, k, v, **kw)\n"}
+,{"stream_name":"stdout","time":101.143240714,"data":"/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: Memory Efficient attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:552.)\n"}
+,{"stream_name":"stdout","time":101.143245021,"data":"  return F.scaled_dot_product_attention(q, k, v, **kw)\n"}
+,{"stream_name":"stdout","time":101.143248734,"data":"/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: Flash attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:988.)\n"}
+,{"stream_name":"stdout","time":101.143283113,"data":"  return F.scaled_dot_product_attention(q, k, v, **kw)\n"}
+,{"stream_name":"stdout","time":101.143288979,"data":"/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: Flash attention only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:342.)\n"}
+,{"stream_name":"stdout","time":101.143293874,"data":"  return F.scaled_dot_product_attention(q, k, v, **kw)\n"}
+,{"stream_name":"stdout","time":101.143297529,"data":"/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: cuDNN attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:990.)\n"}
+,{"stream_name":"stdout","time":101.143301472,"data":"  return F.scaled_dot_product_attention(q, k, v, **kw)\n"}
+,{"stream_name":"stdout","time":101.143305028,"data":"/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: cuDNN attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:706.)\n"}
+,{"stream_name":"stdout","time":101.143309093,"data":"  return F.scaled_dot_product_attention(q, k, v, **kw)\n"}
+,{"stream_name":"stdout","time":101.143312759,"data":"/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: Flash attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:540.)\n"}
+,{"stream_name":"stdout","time":101.143318921,"data":"  return F.scaled_dot_product_attention(q, k, v, **kw)\n"}
+,{"stream_name":"stdout","time":101.143327089,"data":"/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: Expected query, key and value to all be of dtype: {Half}. Got Query dtype: float, Key dtype: float, and Value dtype: float instead. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:91.)\n"}
+,{"stream_name":"stdout","time":101.14333031,"data":"  return F.scaled_dot_product_attention(q, k, v, **kw)\n"}
+,{"stream_name":"stdout","time":101.575563025,"data":"/usr/local/lib/python3.13/dist-packages/torch/profiler/profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.\n"}
+,{"stream_name":"stdout","time":101.575588128,"data":"  _warn_once(\n"}
+,{"stream_name":"stdout","time":101.778356293,"data":"/usr/local/lib/python3.13/dist-packages/torch/profiler/profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.\n"}
+,{"stream_name":"stdout","time":101.77839114,"data":"  _warn_once(\n"}
+,{"stream_name":"stdout","time":101.784116229,"data":"/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: cuDNN MHA only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:647.)\n"}
+,{"stream_name":"stdout","time":101.784137125,"data":"  return F.scaled_dot_product_attention(q, k, v, **kw)\n"}
+,{"stream_name":"stdout","time":101.987010733,"data":"/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: cuDNN MHA only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:647.)\n"}
+,{"stream_name":"stdout","time":101.987063534,"data":"  return F.scaled_dot_product_attention(q, k, v, **kw)\n"}
+,{"stream_name":"stdout","time":134.81690879,"data":"  correctness L=256 float32 done\n"}
+,{"stream_name":"stdout","time":134.816953269,"data":"  correctness L=256 float16 done\n"}
+,{"stream_name":"stdout","time":134.816958203,"data":"  correctness L=512 float32 done\n"}
+,{"stream_name":"stdout","time":134.816961428,"data":"  correctness L=512 float16 done\n"}
+,{"stream_name":"stdout","time":134.816964848,"data":"  correctness L=1024 float32 done\n"}
+,{"stream_name":"stdout","time":134.816968141,"data":"  correctness L=1024 float16 done\n"}
+,{"stream_name":"stdout","time":134.816971414,"data":"  correctness L=2048 float32 done\n"}
+,{"stream_name":"stdout","time":134.816974552,"data":"  correctness L=2048 float16 done\n"}
+,{"stream_name":"stdout","time":134.816977787,"data":"  correctness L=4096 float32 done\n"}
+,{"stream_name":"stdout","time":134.81698118,"data":"  correctness L=4096 float16 done\n"}
+,{"stream_name":"stdout","time":134.816984392,"data":"  correctness L=8192 float32 done\n"}
+,{"stream_name":"stdout","time":134.816987961,"data":"  correctness L=8192 float16 done\n"}
+,{"stream_name":"stdout","time":134.816991137,"data":"===== stage a_bench  (t=36s)\n"}
+,{"stream_name":"stdout","time":135.02396106,"data":"  correctness L=256 float32 done\n"}
+,{"stream_name":"stdout","time":135.023985269,"data":"  correctness L=256 float16 done\n"}
+,{"stream_name":"stdout","time":135.023989614,"data":"  correctness L=512 float32 done\n"}
+,{"stream_name":"stdout","time":135.02399325,"data":"  correctness L=512 float16 done\n"}
+,{"stream_name":"stdout","time":135.023996723,"data":"  correctness L=1024 float32 done\n"}
+,{"stream_name":"stdout","time":135.024000225,"data":"  correctness L=1024 float16 done\n"}
+,{"stream_name":"stdout","time":135.02400364,"data":"  correctness L=2048 float32 done\n"}
+,{"stream_name":"stdout","time":135.02400703,"data":"  correctness L=2048 float16 done\n"}
+,{"stream_name":"stdout","time":135.024010447,"data":"  correctness L=4096 float32 done\n"}
+,{"stream_name":"stdout","time":135.024016308,"data":"  correctness L=4096 float16 done\n"}
+,{"stream_name":"stdout","time":135.024035035,"data":"  correctness L=8192 float32 done\n"}
+,{"stream_name":"stdout","time":135.024039536,"data":"  correctness L=8192 float16 done\n"}
+,{"stream_name":"stdout","time":135.024043685,"data":"===== stage a_bench  (t=36s)\n"}
+,{"stream_name":"stdout","time":342.069616789,"data":"  bench 256|float32|dense: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.069687548,"data":"  bench 256|float32|tiled: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.069693775,"data":"  bench 256|float32|sdpa_default: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.06969891,"data":"  bench 256|float32|sdpa_math: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.069707043,"data":"  bench 256|float32|sdpa_efficient: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.069711651,"data":"  bench 256|float32|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.069716471,"data":"  bench 256|float32|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.069721261,"data":"  bench 256|float16|dense: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.06972547,"data":"  bench 256|float16|tiled: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.069729862,"data":"  bench 256|float16|sdpa_default: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.069734595,"data":"  bench 256|float16|sdpa_math: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.069748546,"data":"  bench 256|float16|sdpa_efficient: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.069752301,"data":"  bench 256|float16|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.069756431,"data":"  bench 256|float16|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.069760329,"data":"  bench 512|float32|dense: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.069763599,"data":"  bench 512|float32|tiled: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.069767309,"data":"  bench 512|float32|sdpa_default: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.069770734,"data":"  bench 512|float32|sdpa_math: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.069774042,"data":"  bench 512|float32|sdpa_efficient: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.069798977,"data":"  bench 512|float32|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.069802911,"data":"  bench 512|float32|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.069806355,"data":"  bench 512|float16|dense: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.069809906,"data":"  bench 512|float16|tiled: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.069813458,"data":"  bench 512|float16|sdpa_default: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.069817291,"data":"  bench 512|float16|sdpa_math: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.069820897,"data":"  bench 512|float16|sdpa_efficient: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.069824382,"data":"  bench 512|float16|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.069830105,"data":"  bench 512|float16|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.069834039,"data":"  bench 1024|float32|dense: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.069837727,"data":"  bench 1024|float32|tiled: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.069841515,"data":"  bench 1024|float32|sdpa_default: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.069844887,"data":"  bench 1024|float32|sdpa_math: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.069848291,"data":"  bench 1024|float32|sdpa_efficient: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.069852265,"data":"  bench 1024|float32|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.069855795,"data":"  bench 1024|float32|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.069859655,"data":"  bench 1024|float16|dense: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.069863357,"data":"  bench 1024|float16|tiled: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070070812,"data":"  bench 1024|float16|sdpa_default: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070134232,"data":"  bench 1024|float16|sdpa_math: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070174445,"data":"  bench 1024|float16|sdpa_efficient: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070191508,"data":"  bench 1024|float16|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.070230373,"data":"  bench 1024|float16|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.070251071,"data":"  bench 2048|float32|dense: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070271215,"data":"  bench 2048|float32|tiled: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070289224,"data":"  bench 2048|float32|sdpa_default: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070298638,"data":"  bench 2048|float32|sdpa_math: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070302444,"data":"  bench 2048|float32|sdpa_efficient: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070306191,"data":"  bench 2048|float32|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.070309854,"data":"  bench 2048|float32|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.070313424,"data":"  bench 2048|float16|dense: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070316678,"data":"  bench 2048|float16|tiled: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070319882,"data":"  bench 2048|float16|sdpa_default: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070323478,"data":"  bench 2048|float16|sdpa_math: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070326878,"data":"  bench 2048|float16|sdpa_efficient: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070331892,"data":"  bench 2048|float16|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.070336129,"data":"  bench 2048|float16|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.070340024,"data":"  bench 4096|float32|dense: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070345321,"data":"  bench 4096|float32|tiled: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070348891,"data":"  bench 4096|float32|sdpa_default: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070352334,"data":"  bench 4096|float32|sdpa_math: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070355712,"data":"  bench 4096|float32|sdpa_efficient: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070359596,"data":"  bench 4096|float32|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.070363166,"data":"  bench 4096|float32|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.070367092,"data":"  bench 4096|float16|dense: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.07037057,"data":"  bench 4096|float16|tiled: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.07037443,"data":"  bench 4096|float16|sdpa_default: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.07038659,"data":"  bench 4096|float16|sdpa_math: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070390669,"data":"  bench 4096|float16|sdpa_efficient: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070393805,"data":"  bench 4096|float16|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.070397472,"data":"  bench 4096|float16|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.07040122,"data":"  bench 8192|float32|dense: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070404527,"data":"  bench 8192|float32|tiled: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070408158,"data":"  bench 8192|float32|sdpa_default: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070411578,"data":"  bench 8192|float32|sdpa_math: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070415006,"data":"  bench 8192|float32|sdpa_efficient: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070418295,"data":"  bench 8192|float32|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.07042239,"data":"  bench 8192|float32|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.070426428,"data":"  bench 8192|float16|dense: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070429765,"data":"  bench 8192|float16|tiled: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070434102,"data":"  bench 8192|float16|sdpa_default: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070437764,"data":"  bench 8192|float16|sdpa_math: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.07044093,"data":"  bench 8192|float16|sdpa_efficient: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.070444338,"data":"  bench 8192|float16|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.070448272,"data":"  bench 8192|float16|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.070452571,"data":"all requested stages finished in 243s\n"}
+,{"stream_name":"stdout","time":342.275264449,"data":"  bench 256|float32|dense: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275307673,"data":"  bench 256|float32|tiled: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275315202,"data":"  bench 256|float32|sdpa_default: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275320535,"data":"  bench 256|float32|sdpa_math: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275324555,"data":"  bench 256|float32|sdpa_efficient: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.27533062,"data":"  bench 256|float32|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.275334951,"data":"  bench 256|float32|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.275339645,"data":"  bench 256|float16|dense: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.27534423,"data":"  bench 256|float16|tiled: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275360707,"data":"  bench 256|float16|sdpa_default: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275365654,"data":"  bench 256|float16|sdpa_math: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275369696,"data":"  bench 256|float16|sdpa_efficient: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275374396,"data":"  bench 256|float16|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.275379652,"data":"  bench 256|float16|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.275384105,"data":"  bench 512|float32|dense: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275388678,"data":"  bench 512|float32|tiled: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275393439,"data":"  bench 512|float32|sdpa_default: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275397025,"data":"  bench 512|float32|sdpa_math: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275400962,"data":"  bench 512|float32|sdpa_efficient: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275404953,"data":"  bench 512|float32|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.275409193,"data":"  bench 512|float32|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.275420818,"data":"  bench 512|float16|dense: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275424093,"data":"  bench 512|float16|tiled: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275426799,"data":"  bench 512|float16|sdpa_default: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275430531,"data":"  bench 512|float16|sdpa_math: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.27545159,"data":"  bench 512|float16|sdpa_efficient: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.27545597,"data":"  bench 512|float16|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.275462973,"data":"  bench 512|float16|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.275467878,"data":"  bench 1024|float32|dense: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275472701,"data":"  bench 1024|float32|tiled: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275477413,"data":"  bench 1024|float32|sdpa_default: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275482151,"data":"  bench 1024|float32|sdpa_math: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275486931,"data":"  bench 1024|float32|sdpa_efficient: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275490851,"data":"  bench 1024|float32|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.27549511,"data":"  bench 1024|float32|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.27549924,"data":"  bench 1024|float16|dense: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.27550314,"data":"  bench 1024|float16|tiled: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275512182,"data":"  bench 1024|float16|sdpa_default: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275522804,"data":"  bench 1024|float16|sdpa_math: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275526716,"data":"  bench 1024|float16|sdpa_efficient: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275546921,"data":"  bench 1024|float16|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.275552951,"data":"  bench 1024|float16|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.275557994,"data":"  bench 2048|float32|dense: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.27556206,"data":"  bench 2048|float32|tiled: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275566578,"data":"  bench 2048|float32|sdpa_default: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275570819,"data":"  bench 2048|float32|sdpa_math: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.27557503,"data":"  bench 2048|float32|sdpa_efficient: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275579834,"data":"  bench 2048|float32|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.275583842,"data":"  bench 2048|float32|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.275587839,"data":"  bench 2048|float16|dense: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275591748,"data":"  bench 2048|float16|tiled: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275595277,"data":"  bench 2048|float16|sdpa_default: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275598862,"data":"  bench 2048|float16|sdpa_math: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.27560272,"data":"  bench 2048|float16|sdpa_efficient: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275607024,"data":"  bench 2048|float16|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.275610981,"data":"  bench 2048|float16|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.275614978,"data":"  bench 4096|float32|dense: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275618497,"data":"  bench 4096|float32|tiled: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275622389,"data":"  bench 4096|float32|sdpa_default: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275629189,"data":"  bench 4096|float32|sdpa_math: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275633907,"data":"  bench 4096|float32|sdpa_efficient: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275638647,"data":"  bench 4096|float32|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.275643144,"data":"  bench 4096|float32|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.275647278,"data":"  bench 4096|float16|dense: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275656536,"data":"  bench 4096|float16|tiled: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275660714,"data":"  bench 4096|float16|sdpa_default: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275665289,"data":"  bench 4096|float16|sdpa_math: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275669668,"data":"  bench 4096|float16|sdpa_efficient: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275674525,"data":"  bench 4096|float16|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.275678977,"data":"  bench 4096|float16|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.275684155,"data":"  bench 8192|float32|dense: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275688331,"data":"  bench 8192|float32|tiled: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275692813,"data":"  bench 8192|float32|sdpa_default: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275697314,"data":"  bench 8192|float32|sdpa_math: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275701645,"data":"  bench 8192|float32|sdpa_efficient: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275706569,"data":"  bench 8192|float32|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.275710964,"data":"  bench 8192|float32|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.275715439,"data":"  bench 8192|float16|dense: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275719987,"data":"  bench 8192|float16|tiled: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275724531,"data":"  bench 8192|float16|sdpa_default: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275728582,"data":"  bench 8192|float16|sdpa_math: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275732979,"data":"  bench 8192|float16|sdpa_efficient: fwd=ok fwdbwd=ok\n"}
+,{"stream_name":"stdout","time":342.275737406,"data":"  bench 8192|float16|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.275742415,"data":"  bench 8192|float16|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.\n"}
+,{"stream_name":"stdout","time":342.275747735,"data":"all requested stages finished in 243s\n"}
+,{"stream_name":"stdout","time":342.932198614,"data":"exit code 0\n"}
+,{"stream_name":"stdout","time":345.790371186,"data":"===== stage b_data  (t=0s)\n"}
+,{"stream_name":"stdout","time":345.992826047,"data":"===== stage b_data  (t=0s)\n"}
+,{"stream_name":"stdout","time":397.950955565,"data":"  stream train_K4_mixed_s6304.npz ready (41s)\n"}
+,{"stream_name":"stdout","time":398.186829012,"data":"  stream train_K4_mixed_s6304.npz ready (41s)\n"}
+,{"stream_name":"stdout","time":438.54150327,"data":"  stream train_K4_mixed_s6305.npz ready (41s)\n"}
+,{"stream_name":"stdout","time":438.766182567,"data":"  stream train_K4_mixed_s6305.npz ready (41s)\n"}
+,{"stream_name":"stdout","time":478.814844086,"data":"  stream train_K4_mixed_s6306.npz ready (40s)\n"}
+,{"stream_name":"stdout","time":479.056014424,"data":"  stream train_K4_mixed_s6306.npz ready (40s)\n"}
+,{"stream_name":"stdout","time":502.647679718,"data":"  stream train_K4_near_s6304.npz ready (24s)\n"}
+,{"stream_name":"stdout","time":502.854928848,"data":"  stream train_K4_near_s6304.npz ready (24s)\n"}
+,{"stream_name":"stdout","time":526.507874829,"data":"  stream train_K4_near_s6305.npz ready (24s)\n"}
+,{"stream_name":"stdout","time":526.740566147,"data":"  stream train_K4_near_s6305.npz ready (24s)\n"}
+,{"stream_name":"stdout","time":549.978098747,"data":"  stream train_K4_near_s6306.npz ready (23s)\n"}
+,{"stream_name":"stdout","time":550.191176867,"data":"  stream train_K4_near_s6306.npz ready (23s)\n"}
+,{"stream_name":"stdout","time":614.263646796,"data":"  stream train_K8_mixed_s6304.npz ready (64s)\n"}
+,{"stream_name":"stdout","time":614.491351024,"data":"  stream train_K8_mixed_s6304.npz ready (64s)\n"}
+,{"stream_name":"stdout","time":678.937994789,"data":"  stream train_K8_mixed_s6305.npz ready (65s)\n"}
+,{"stream_name":"stdout","time":679.173598795,"data":"  stream train_K8_mixed_s6305.npz ready (65s)\n"}
+,{"stream_name":"stdout","time":743.241728255,"data":"  stream train_K8_mixed_s6306.npz ready (64s)\n"}
+,{"stream_name":"stdout","time":743.46527078,"data":"  stream train_K8_mixed_s6306.npz ready (64s)\n"}
+,{"stream_name":"stdout","time":775.542995736,"data":"  stream train_K8_near_s6304.npz ready (32s)\n"}
+,{"stream_name":"stdout","time":775.785026501,"data":"  stream train_K8_near_s6304.npz ready (32s)\n"}
+,{"stream_name":"stdout","time":807.857922252,"data":"  stream train_K8_near_s6305.npz ready (32s)\n"}
+,{"stream_name":"stdout","time":808.096176321,"data":"  stream train_K8_near_s6305.npz ready (32s)\n"}
+,{"stream_name":"stdout","time":840.346945527,"data":"  stream train_K8_near_s6306.npz ready (32s)\n"}
+,{"stream_name":"stdout","time":840.572740969,"data":"  stream train_K8_near_s6306.npz ready (32s)\n"}
+,{"stream_name":"stdout","time":950.12248703,"data":"  stream train_K16_mixed_s6304.npz ready (110s)\n"}
+,{"stream_name":"stdout","time":950.363006171,"data":"  stream train_K16_mixed_s6304.npz ready (110s)\n"}
+,{"stream_name":"stdout","time":1060.104116942,"data":"  stream train_K16_mixed_s6305.npz ready (110s)\n"}
+,{"stream_name":"stdout","time":1060.337676061,"data":"  stream train_K16_mixed_s6305.npz ready (110s)\n"}
+,{"stream_name":"stdout","time":1169.495105189,"data":"  stream train_K16_mixed_s6306.npz ready (109s)\n"}
+,{"stream_name":"stdout","time":1169.732557255,"data":"  stream train_K16_mixed_s6306.npz ready (109s)\n"}
+,{"stream_name":"stdout","time":1216.249385182,"data":"  stream train_K16_near_s6304.npz ready (47s)\n"}
+,{"stream_name":"stdout","time":1216.492365184,"data":"  stream train_K16_near_s6304.npz ready (47s)\n"}
+,{"stream_name":"stdout","time":1262.623024909,"data":"  stream train_K16_near_s6305.npz ready (46s)\n"}
+,{"stream_name":"stdout","time":1262.858104976,"data":"  stream train_K16_near_s6305.npz ready (46s)\n"}
+,{"stream_name":"stdout","time":1309.452987628,"data":"  stream train_K16_near_s6306.npz ready (47s)\n"}
+,{"stream_name":"stdout","time":1309.466962576,"data":"===== stage b_train  (t=964s)\n"}
+,{"stream_name":"stdout","time":1309.663071341,"data":"  stream train_K16_near_s6306.npz ready (47s)\n"}
+,{"stream_name":"stdout","time":1309.663102832,"data":"===== stage b_train  (t=964s)\n"}
+,{"stream_name":"stdout","time":1372.673902321,"data":"  trained dense_mixed_K4_s6304: dev acc 1.000  13.4 ms/update  (63s)\n"}
+,{"stream_name":"stdout","time":1372.880062681,"data":"  trained dense_mixed_K4_s6304: dev acc 1.000  13.4 ms/update  (63s)\n"}
+,{"stream_name":"stdout","time":1438.415822933,"data":"  trained dense_mixed_K4_s6305: dev acc 1.000  14.1 ms/update  (66s)\n"}
+,{"stream_name":"stdout","time":1438.621172867,"data":"  trained dense_mixed_K4_s6305: dev acc 1.000  14.1 ms/update  (66s)\n"}
+,{"stream_name":"stdout","time":1503.764157737,"data":"  trained dense_mixed_K4_s6306: dev acc 1.000  14.0 ms/update  (65s)\n"}
+,{"stream_name":"stdout","time":1503.971198182,"data":"  trained dense_mixed_K4_s6306: dev acc 1.000  14.0 ms/update  (65s)\n"}
+,{"stream_name":"stdout","time":1569.517461818,"data":"  trained dense_mixed_K8_s6304: dev acc 1.000  14.1 ms/update  (66s)\n"}
+,{"stream_name":"stdout","time":1569.724616806,"data":"  trained dense_mixed_K8_s6304: dev acc 1.000  14.1 ms/update  (66s)\n"}
+,{"stream_name":"stdout","time":1635.487440829,"data":"  trained dense_mixed_K8_s6305: dev acc 1.000  14.2 ms/update  (66s)\n"}
+,{"stream_name":"stdout","time":1635.694289636,"data":"  trained dense_mixed_K8_s6305: dev acc 1.000  14.2 ms/update  (66s)\n"}
+,{"stream_name":"stdout","time":1701.421130971,"data":"  trained dense_mixed_K8_s6306: dev acc 1.000  14.2 ms/update  (66s)\n"}
+,{"stream_name":"stdout","time":1701.629322822,"data":"  trained dense_mixed_K8_s6306: dev acc 1.000  14.2 ms/update  (66s)\n"}
+,{"stream_name":"stdout","time":1767.693765746,"data":"  trained dense_mixed_K16_s6304: dev acc 1.000  14.2 ms/update  (66s)\n"}
+,{"stream_name":"stdout","time":1767.899198797,"data":"  trained dense_mixed_K16_s6304: dev acc 1.000  14.2 ms/update  (66s)\n"}
+,{"stream_name":"stdout","time":1833.879455623,"data":"  trained dense_mixed_K16_s6305: dev acc 1.000  14.2 ms/update  (66s)\n"}
+,{"stream_name":"stdout","time":1834.086161645,"data":"  trained dense_mixed_K16_s6305: dev acc 1.000  14.2 ms/update  (66s)\n"}
+,{"stream_name":"stdout","time":1900.178549347,"data":"  trained dense_mixed_K16_s6306: dev acc 1.000  14.2 ms/update  (66s)\n"}
+,{"stream_name":"stdout","time":1900.38502061,"data":"  trained dense_mixed_K16_s6306: dev acc 1.000  14.2 ms/update  (66s)\n"}
+,{"stream_name":"stdout","time":1964.60807811,"data":"  trained dense_near_K16_s6304: dev acc 1.000  13.8 ms/update  (64s)\n"}
+,{"stream_name":"stdout","time":1964.814613908,"data":"  trained dense_near_K16_s6304: dev acc 1.000  13.8 ms/update  (64s)\n"}
+,{"stream_name":"stdout","time":2028.97022317,"data":"  trained dense_near_K16_s6305: dev acc 1.000  13.8 ms/update  (64s)\n"}
+,{"stream_name":"stdout","time":2029.176844998,"data":"  trained dense_near_K16_s6305: dev acc 1.000  13.8 ms/update  (64s)\n"}
+,{"stream_name":"stdout","time":2093.289792693,"data":"  trained dense_near_K16_s6306: dev acc 1.000  13.8 ms/update  (64s)\n"}
+,{"stream_name":"stdout","time":2093.495459079,"data":"  trained dense_near_K16_s6306: dev acc 1.000  13.8 ms/update  (64s)\n"}
+,{"stream_name":"stdout","time":2167.28632041,"data":"  trained window_near_K4_s6304: dev acc 1.000  15.9 ms/update  (74s)\n"}
+,{"stream_name":"stdout","time":2167.492846912,"data":"  trained window_near_K4_s6304: dev acc 1.000  15.9 ms/update  (74s)\n"}
+,{"stream_name":"stdout","time":2241.371133764,"data":"  trained window_near_K4_s6305: dev acc 1.000  15.9 ms/update  (74s)\n"}
+,{"stream_name":"stdout","time":2241.691842535,"data":"  trained window_near_K4_s6305: dev acc 1.000  15.9 ms/update  (74s)\n"}
+,{"stream_name":"stdout","time":2315.381431919,"data":"  trained window_near_K4_s6306: dev acc 1.000  15.9 ms/update  (74s)\n"}
+,{"stream_name":"stdout","time":2315.588323554,"data":"  trained window_near_K4_s6306: dev acc 1.000  15.9 ms/update  (74s)\n"}
+,{"stream_name":"stdout","time":2389.523893423,"data":"  trained window_near_K8_s6304: dev acc 1.000  15.9 ms/update  (74s)\n"}
+,{"stream_name":"stdout","time":2389.73183584,"data":"  trained window_near_K8_s6304: dev acc 1.000  15.9 ms/update  (74s)\n"}
+,{"stream_name":"stdout","time":2463.691741758,"data":"  trained window_near_K8_s6305: dev acc 1.000  16.0 ms/update  (74s)\n"}
+,{"stream_name":"stdout","time":2463.89960904,"data":"  trained window_near_K8_s6305: dev acc 1.000  16.0 ms/update  (74s)\n"}
+,{"stream_name":"stdout","time":2537.915591344,"data":"  trained window_near_K8_s6306: dev acc 1.000  16.0 ms/update  (74s)\n"}
+,{"stream_name":"stdout","time":2538.123744252,"data":"  trained window_near_K8_s6306: dev acc 1.000  16.0 ms/update  (74s)\n"}
+,{"stream_name":"stdout","time":2612.576182251,"data":"  trained window_near_K16_s6304: dev acc 1.000  16.1 ms/update  (74s)\n"}
+,{"stream_name":"stdout","time":2612.78284573,"data":"  trained window_near_K16_s6304: dev acc 1.000  16.1 ms/update  (74s)\n"}
+,{"stream_name":"stdout","time":2687.234099411,"data":"  trained window_near_K16_s6305: dev acc 1.000  16.1 ms/update  (74s)\n"}
+,{"stream_name":"stdout","time":2687.441055022,"data":"  trained window_near_K16_s6305: dev acc 1.000  16.1 ms/update  (74s)\n"}
+,{"stream_name":"stdout","time":2761.804054442,"data":"  trained window_near_K16_s6306: dev acc 1.000  16.0 ms/update  (74s)\n"}
+,{"stream_name":"stdout","time":2762.011086324,"data":"  trained window_near_K16_s6306: dev acc 1.000  16.0 ms/update  (74s)\n"}
+,{"stream_name":"stdout","time":2837.481816574,"data":"  trained window_mixed_K16_s6304: dev acc 0.043  16.3 ms/update  (75s)\n"}
+,{"stream_name":"stdout","time":2837.687654054,"data":"  trained window_mixed_K16_s6304: dev acc 0.043  16.3 ms/update  (75s)\n"}
+,{"stream_name":"stdout","time":2913.310504668,"data":"  trained window_mixed_K16_s6305: dev acc 0.040  16.3 ms/update  (76s)\n"}
+,{"stream_name":"stdout","time":2913.518387709,"data":"  trained window_mixed_K16_s6305: dev acc 0.040  16.3 ms/update  (76s)\n"}
+,{"stream_name":"stdout","time":2989.06415438,"data":"  trained window_mixed_K16_s6306: dev acc 0.045  16.3 ms/update  (76s)\n"}
+,{"stream_name":"stdout","time":2989.270511988,"data":"  trained window_mixed_K16_s6306: dev acc 0.045  16.3 ms/update  (76s)\n"}
+,{"stream_name":"stdout","time":3168.77831557,"data":"  trained linear_mixed_K4_s6304: dev acc 0.996  38.8 ms/update  (180s)\n"}
+,{"stream_name":"stdout","time":3168.984721355,"data":"  trained linear_mixed_K4_s6304: dev acc 0.996  38.8 ms/update  (180s)\n"}
+,{"stream_name":"stdout","time":3348.449385554,"data":"  trained linear_mixed_K4_s6305: dev acc 0.991  38.8 ms/update  (179s)\n"}
+,{"stream_name":"stdout","time":3348.655447087,"data":"  trained linear_mixed_K4_s6305: dev acc 0.991  38.8 ms/update  (179s)\n"}
+,{"stream_name":"stdout","time":3528.17383524,"data":"  trained linear_mixed_K4_s6306: dev acc 0.996  38.8 ms/update  (180s)\n"}
+,{"stream_name":"stdout","time":3528.381722778,"data":"  trained linear_mixed_K4_s6306: dev acc 0.996  38.8 ms/update  (180s)\n"}
+,{"stream_name":"stdout","time":3708.637190728,"data":"  trained linear_mixed_K8_s6304: dev acc 0.996  38.9 ms/update  (180s)\n"}
+,{"stream_name":"stdout","time":3708.843634114,"data":"  trained linear_mixed_K8_s6304: dev acc 0.996  38.9 ms/update  (180s)\n"}
+,{"stream_name":"stdout","time":3889.089833918,"data":"  trained linear_mixed_K8_s6305: dev acc 0.995  38.9 ms/update  (180s)\n"}
+,{"stream_name":"stdout","time":3889.297143423,"data":"  trained linear_mixed_K8_s6305: dev acc 0.995  38.9 ms/update  (180s)\n"}
+,{"stream_name":"stdout","time":4069.585969495,"data":"  trained linear_mixed_K8_s6306: dev acc 0.967  38.9 ms/update  (180s)\n"}
+,{"stream_name":"stdout","time":4069.794860246,"data":"  trained linear_mixed_K8_s6306: dev acc 0.967  38.9 ms/update  (180s)\n"}
+,{"stream_name":"stdout","time":4250.514127538,"data":"  trained linear_mixed_K16_s6304: dev acc 0.104  39.0 ms/update  (181s)\n"}
+,{"stream_name":"stdout","time":4250.723039919,"data":"  trained linear_mixed_K16_s6304: dev acc 0.104  39.0 ms/update  (181s)\n"}
+,{"stream_name":"stdout","time":4431.310029482,"data":"  trained linear_mixed_K16_s6305: dev acc 0.996  39.0 ms/update  (181s)\n"}
+,{"stream_name":"stdout","time":4431.517993828,"data":"  trained linear_mixed_K16_s6305: dev acc 0.996  39.0 ms/update  (181s)\n"}
+,{"stream_name":"stdout","time":4612.153589292,"data":"  trained linear_mixed_K16_s6306: dev acc 0.876  39.0 ms/update  (181s)\n"}
+,{"stream_name":"stdout","time":4612.359914384,"data":"  trained linear_mixed_K16_s6306: dev acc 0.876  39.0 ms/update  (181s)\n"}
+,{"stream_name":"stdout","time":4687.524704261,"data":"  trained dilated_mixed_K4_s6304: dev acc 0.281  16.2 ms/update  (75s)\n"}
+,{"stream_name":"stdout","time":4687.73130528,"data":"  trained dilated_mixed_K4_s6304: dev acc 0.281  16.2 ms/update  (75s)\n"}
+,{"stream_name":"stdout","time":4762.750856545,"data":"  trained dilated_mixed_K4_s6305: dev acc 0.518  16.2 ms/update  (75s)\n"}
+,{"stream_name":"stdout","time":4762.957150103,"data":"  trained dilated_mixed_K4_s6305: dev acc 0.518  16.2 ms/update  (75s)\n"}
+,{"stream_name":"stdout","time":4837.955036694,"data":"  trained dilated_mixed_K4_s6306: dev acc 0.298  16.2 ms/update  (75s)\n"}
+,{"stream_name":"stdout","time":4838.162485311,"data":"  trained dilated_mixed_K4_s6306: dev acc 0.298  16.2 ms/update  (75s)\n"}
+,{"stream_name":"stdout","time":4913.635140495,"data":"  trained dilated_mixed_K16_s6304: dev acc 0.059  16.3 ms/update  (75s)\n"}
+,{"stream_name":"stdout","time":4913.842853139,"data":"  trained dilated_mixed_K16_s6304: dev acc 0.059  16.3 ms/update  (75s)\n"}
+,{"stream_name":"stdout","time":4989.27754815,"data":"  trained dilated_mixed_K16_s6305: dev acc 0.066  16.3 ms/update  (75s)\n"}
+,{"stream_name":"stdout","time":4989.484921607,"data":"  trained dilated_mixed_K16_s6305: dev acc 0.066  16.3 ms/update  (75s)\n"}
+,{"stream_name":"stdout","time":5065.027716703,"data":"  trained dilated_mixed_K16_s6306: dev acc 0.064  16.3 ms/update  (76s)\n"}
+,{"stream_name":"stdout","time":5065.028094118,"data":"all requested stages finished in 4719s\n"}
+,{"stream_name":"stdout","time":5065.236709911,"data":"  trained dilated_mixed_K16_s6306: dev acc 0.064  16.3 ms/update  (76s)\n"}
+,{"stream_name":"stdout","time":5065.236746822,"data":"all requested stages finished in 4719s\n"}
+,{"stream_name":"stdout","time":5069.689420091,"data":"exit code 0\n"}
+,{"stream_name":"stdout","time":5072.597988182,"data":"===== stage b_eval  (t=0s)\n"}
+,{"stream_name":"stdout","time":5072.800325712,"data":"===== stage b_eval  (t=0s)\n"}
+,{"stream_name":"stdout","time":5373.686222482,"data":"===== stage b_sweep  (t=301s)\n"}
+,{"stream_name":"stdout","time":5373.893329981,"data":"===== stage b_sweep  (t=301s)\n"}
+,{"stream_name":"stdout","time":5387.598720702,"data":"  sweep T=256 dense_sdpa: ok\n"}
+,{"stream_name":"stdout","time":5387.598753357,"data":"  sweep T=256 window_mask: ok\n"}
+,{"stream_name":"stdout","time":5387.598757385,"data":"  sweep T=256 dilated_mask: ok\n"}
+,{"stream_name":"stdout","time":5387.598760553,"data":"  sweep T=256 linear_cumsum: ok\n"}
+,{"stream_name":"stdout","time":5387.598763718,"data":"  sweep T=256 linear_chunked: ok\n"}
+,{"stream_name":"stdout","time":5387.598781494,"data":"  sweep T=256 b3_hybrid: ok\n"}
+,{"stream_name":"stdout","time":5387.598801032,"data":"  sweep T=1024 dense_sdpa: ok\n"}
+,{"stream_name":"stdout","time":5387.598807735,"data":"  sweep T=1024 window_mask: ok\n"}
+,{"stream_name":"stdout","time":5387.598812726,"data":"  sweep T=1024 dilated_mask: ok\n"}
+,{"stream_name":"stdout","time":5387.59881797,"data":"  sweep T=1024 linear_cumsum: ok\n"}
+,{"stream_name":"stdout","time":5387.598823153,"data":"  sweep T=1024 linear_chunked: ok\n"}
+,{"stream_name":"stdout","time":5387.598842031,"data":"  sweep T=1024 b3_hybrid: ok\n"}
+,{"stream_name":"stdout","time":5387.598845548,"data":"  sweep T=4096 dense_sdpa: ok\n"}
+,{"stream_name":"stdout","time":5387.598849048,"data":"  sweep T=4096 window_mask: ok\n"}
+,{"stream_name":"stdout","time":5387.598852378,"data":"  sweep T=4096 dilated_mask: ok\n"}
+,{"stream_name":"stdout","time":5387.598855809,"data":"  sweep T=4096 linear_cumsum: ok\n"}
+,{"stream_name":"stdout","time":5387.598859256,"data":"  sweep T=4096 linear_chunked: ok\n"}
+,{"stream_name":"stdout","time":5387.598862689,"data":"  sweep T=4096 b3_hybrid: ok\n"}
+,{"stream_name":"stdout","time":5387.59886612,"data":"  sweep T=8192 dense_sdpa: ok\n"}
+,{"stream_name":"stdout","time":5387.598871178,"data":"  sweep T=8192 window_mask: ok\n"}
+,{"stream_name":"stdout","time":5387.598874474,"data":"  sweep T=8192 dilated_mask: ok\n"}
+,{"stream_name":"stdout","time":5387.598879817,"data":"  sweep T=8192 linear_cumsum: ok\n"}
+,{"stream_name":"stdout","time":5387.598883398,"data":"  sweep T=8192 linear_chunked: ok\n"}
+,{"stream_name":"stdout","time":5387.598887567,"data":"  sweep T=8192 b3_hybrid: ok\n"}
+,{"stream_name":"stdout","time":5387.598891486,"data":"all requested stages finished in 315s\n"}
+,{"stream_name":"stdout","time":5387.801707083,"data":"  sweep T=256 dense_sdpa: ok\n"}
+,{"stream_name":"stdout","time":5387.801741338,"data":"  sweep T=256 window_mask: ok\n"}
+,{"stream_name":"stdout","time":5387.801862242,"data":"  sweep T=256 dilated_mask: ok\n"}
+,{"stream_name":"stdout","time":5387.801873056,"data":"  sweep T=256 linear_cumsum: ok\n"}
+,{"stream_name":"stdout","time":5387.801878123,"data":"  sweep T=256 linear_chunked: ok\n"}
+,{"stream_name":"stdout","time":5387.80188274,"data":"  sweep T=256 b3_hybrid: ok\n"}
+,{"stream_name":"stdout","time":5387.801887028,"data":"  sweep T=1024 dense_sdpa: ok\n"}
+,{"stream_name":"stdout","time":5387.801891014,"data":"  sweep T=1024 window_mask: ok\n"}
+,{"stream_name":"stdout","time":5387.801894327,"data":"  sweep T=1024 dilated_mask: ok\n"}
+,{"stream_name":"stdout","time":5387.801897766,"data":"  sweep T=1024 linear_cumsum: ok\n"}
+,{"stream_name":"stdout","time":5387.801901826,"data":"  sweep T=1024 linear_chunked: ok\n"}
+,{"stream_name":"stdout","time":5387.801905546,"data":"  sweep T=1024 b3_hybrid: ok\n"}
+,{"stream_name":"stdout","time":5387.801909547,"data":"  sweep T=4096 dense_sdpa: ok\n"}
+,{"stream_name":"stdout","time":5387.801913217,"data":"  sweep T=4096 window_mask: ok\n"}
+,{"stream_name":"stdout","time":5387.801916885,"data":"  sweep T=4096 dilated_mask: ok\n"}
+,{"stream_name":"stdout","time":5387.801920483,"data":"  sweep T=4096 linear_cumsum: ok\n"}
+,{"stream_name":"stdout","time":5387.802037339,"data":"  sweep T=4096 linear_chunked: ok\n"}
+,{"stream_name":"stdout","time":5387.802042329,"data":"  sweep T=4096 b3_hybrid: ok\n"}
+,{"stream_name":"stdout","time":5387.802046001,"data":"  sweep T=8192 dense_sdpa: ok\n"}
+,{"stream_name":"stdout","time":5387.802050719,"data":"  sweep T=8192 window_mask: ok\n"}
+,{"stream_name":"stdout","time":5387.802054526,"data":"  sweep T=8192 dilated_mask: ok\n"}
+,{"stream_name":"stdout","time":5387.80205843,"data":"  sweep T=8192 linear_cumsum: ok\n"}
+,{"stream_name":"stdout","time":5387.802062995,"data":"  sweep T=8192 linear_chunked: ok\n"}
+,{"stream_name":"stdout","time":5387.802067322,"data":"  sweep T=8192 b3_hybrid: ok\n"}
+,{"stream_name":"stdout","time":5387.802071526,"data":"all requested stages finished in 315s\n"}
+,{"stream_name":"stdout","time":5394.341357743,"data":"exit code 0\n"}
+,{"stream_name":"stdout","time":5397.123041749,"data":"===== stage c_prep  (t=0s)\n"}
+,{"stream_name":"stdout","time":5397.325310924,"data":"===== stage c_prep  (t=0s)\n"}
+,{"stream_name":"stdout","time":5402.583034408,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stdout","time":5402.583104299,"data":"I0000 00:00:1795720446.330746     492 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":5402.785972118,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stdout","time":5402.786013284,"data":"I0000 00:00:1795720446.330746     492 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":5435.342340045,"data":"===== stage c1  (t=38s)\n"}
+,{"stream_name":"stdout","time":5435.554845207,"data":"===== stage c1  (t=38s)\n"}
+,{"stream_name":"stdout","time":5508.106231024,"data":"  C1: {'all_finite': True, 'all_full_retention_reproduce_generate': True, 'all_argmax_agree_full_vs_split': True, 'max_abs_logit_diff_full_vs_split': 0.09375, 'max_abs_logit_diff_evicted_vs_masked': 0.1171875, 'max_scoring_rel_err': 0.00024197270977310836}\n"}
+,{"stream_name":"stdout","time":5508.110831596,"data":"===== stage c_eval  (t=111s)\n"}
+,{"stream_name":"stdout","time":5508.320190119,"data":"  C1: {'all_finite': True, 'all_full_retention_reproduce_generate': True, 'all_argmax_agree_full_vs_split': True, 'max_abs_logit_diff_full_vs_split': 0.09375, 'max_abs_logit_diff_evicted_vs_masked': 0.1171875, 'max_scoring_rel_err': 0.00024197270977310836}\n"}
+,{"stream_name":"stdout","time":5508.320220885,"data":"===== stage c_eval  (t=111s)\n"}
+,{"stream_name":"stdout","time":5555.896842953,"data":"  C eval 10/180 (43s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":5556.103402372,"data":"  C eval 10/180 (43s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":5598.850904644,"data":"  C eval 20/180 (86s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":5599.057569269,"data":"  C eval 20/180 (86s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":5642.463114471,"data":"  C eval 30/180 (130s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":5642.670047642,"data":"  C eval 30/180 (130s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":5685.574290345,"data":"  C eval 40/180 (173s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":5685.78134562,"data":"  C eval 40/180 (173s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":5728.489965978,"data":"  C eval 50/180 (216s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":5728.696476826,"data":"  C eval 50/180 (216s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":5772.716977531,"data":"  C eval 60/180 (260s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":5772.924111279,"data":"  C eval 60/180 (260s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":5816.375437226,"data":"  C eval 70/180 (304s) last: {'fp16_full': True, 'evict_sink_recent': True, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":5816.583148917,"data":"  C eval 70/180 (304s) last: {'fp16_full': True, 'evict_sink_recent': True, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":5859.599832413,"data":"  C eval 80/180 (347s) last: {'fp16_full': True, 'evict_sink_recent': True, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":5859.814224348,"data":"  C eval 80/180 (347s) last: {'fp16_full': True, 'evict_sink_recent': True, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":5903.253126178,"data":"  C eval 90/180 (391s) last: {'fp16_full': True, 'evict_sink_recent': True, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":5903.460285149,"data":"  C eval 90/180 (391s) last: {'fp16_full': True, 'evict_sink_recent': True, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":5980.888969092,"data":"  C eval 100/180 (468s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":5981.103884568,"data":"  C eval 100/180 (468s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":6058.412896651,"data":"  C eval 110/180 (546s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":6058.620288117,"data":"  C eval 110/180 (546s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":6135.142583481,"data":"  C eval 120/180 (623s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":6135.350046619,"data":"  C eval 120/180 (623s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":6212.50902254,"data":"  C eval 130/180 (700s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":6212.716467028,"data":"  C eval 130/180 (700s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":6289.623477666,"data":"  C eval 140/180 (777s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":6289.834071247,"data":"  C eval 140/180 (777s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":6366.364670399,"data":"  C eval 150/180 (854s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":6366.571916242,"data":"  C eval 150/180 (854s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":6444.061204312,"data":"  C eval 160/180 (932s) last: {'fp16_full': True, 'evict_sink_recent': True, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":6444.268161407,"data":"  C eval 160/180 (932s) last: {'fp16_full': True, 'evict_sink_recent': True, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":6521.643389108,"data":"  C eval 170/180 (1009s) last: {'fp16_full': True, 'evict_sink_recent': True, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":6521.857804857,"data":"  C eval 170/180 (1009s) last: {'fp16_full': True, 'evict_sink_recent': True, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":6598.40580362,"data":"  C eval 180/180 (1086s) last: {'fp16_full': True, 'evict_sink_recent': True, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":6598.411107524,"data":"===== stage c5_bench  (t=1201s)\n"}
+,{"stream_name":"stdout","time":6598.613365414,"data":"  C eval 180/180 (1086s) last: {'fp16_full': True, 'evict_sink_recent': True, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}\n"}
+,{"stream_name":"stdout","time":6598.613404278,"data":"===== stage c5_bench  (t=1201s)\n"}
+,{"stream_name":"stdout","time":6604.006732828,"data":"  C5 KV-2048-start-0-00 batch 1 done\n"}
+,{"stream_name":"stdout","time":6604.208839353,"data":"  C5 KV-2048-start-0-00 batch 1 done\n"}
+,{"stream_name":"stdout","time":6634.802627955,"data":"  C5 KV-2048-start-0-00 batch 8 done\n"}
+,{"stream_name":"stdout","time":6635.010008016,"data":"  C5 KV-2048-start-0-00 batch 8 done\n"}
+,{"stream_name":"stdout","time":6644.683576079,"data":"  C5 KV-4096-start-0-00 batch 1 done\n"}
+,{"stream_name":"stdout","time":6644.874342943,"data":"  C5 KV-4096-start-0-00 batch 8 done\n"}
+,{"stream_name":"stdout","time":6644.880065292,"data":"all requested stages finished in 1248s\n"}
+,{"stream_name":"stdout","time":6644.885725351,"data":"  C5 KV-4096-start-0-00 batch 1 done\n"}
+,{"stream_name":"stdout","time":6644.885747648,"data":"  C5 KV-4096-start-0-00 batch 8 done\n"}
+,{"stream_name":"stdout","time":6644.885752676,"data":"all requested stages finished in 1248s\n"}
+,{"stream_name":"stdout","time":6653.717684785,"data":"exit code 0\n"}
+,{"stream_name":"stdout","time":6655.359170513,"data":"===== stage analysis  (t=0s)\n"}
+,{"stream_name":"stdout","time":6655.561234601,"data":"===== stage analysis  (t=0s)\n"}
+,{"stream_name":"stdout","time":6670.21096532,"data":"analysis written to /kaggle/working/results/task2/tables and /kaggle/working/results/task2/figures\n"}
+,{"stream_name":"stdout","time":6670.211008723,"data":"all requested stages finished in 15s\n"}
+,{"stream_name":"stdout","time":6670.413411668,"data":"analysis written to /kaggle/working/results/task2/tables and /kaggle/working/results/task2/figures\n"}
+,{"stream_name":"stdout","time":6670.413473963,"data":"all requested stages finished in 15s\n"}
+,{"stream_name":"stdout","time":6677.592053657,"data":"exit code 0\n"}
+,{"stream_name":"stdout","time":6677.59209527,"data":"/kaggle/working/results/task2/figures:\r\n"}
+,{"stream_name":"stdout","time":6677.592100545,"data":"A1_errors.png\t\tB2_accuracy_by_K.png\t      C1_accuracy_breakdown.png\r\n"}
+,{"stream_name":"stdout","time":6677.592104838,"data":"A2_latency_memory.png\tB3_distance_load_heatmap.png  C2_codec.png\r\n"}
+,{"stream_name":"stdout","time":6677.592108616,"data":"B1_learning_curves.png\tB4_inference_sweep.png\t      C3_selection_masks.png\r\n"}
+,{"stream_name":"stdout","time":6677.592112535,"data":"\r\n"}
+,{"stream_name":"stdout","time":6677.592116208,"data":"/kaggle/working/results/task2/tables:\r\n"}
+,{"stream_name":"stdout","time":6677.592125061,"data":"partA_backends.csv\t\tpartB_mask_controls.md\r\n"}
+,{"stream_name":"stdout","time":6677.59214097,"data":"partA_backends.md\t\tpartB_offset_alignment.csv\r\n"}
+,{"stream_name":"stdout","time":6677.592145507,"data":"partA_bench.csv\t\t\tpartB_offset_alignment.md\r\n"}
+,{"stream_name":"stdout","time":6677.592149695,"data":"partA_bench.md\t\t\tpartB_reachability.csv\r\n"}
+,{"stream_name":"stdout","time":6677.592153975,"data":"partA_causality.csv\t\tpartB_reachability.md\r\n"}
+,{"stream_name":"stdout","time":6677.592157796,"data":"partA_causality.md\t\tpartB_resources.csv\r\n"}
+,{"stream_name":"stdout","time":6677.592161746,"data":"partA_edge_all_masked.csv\tpartB_resources.md\r\n"}
+,{"stream_name":"stdout","time":6677.592165892,"data":"partA_edge_all_masked.md\tpartB_runs.csv\r\n"}
+,{"stream_name":"stdout","time":6677.592169379,"data":"partA_edge_extreme.csv\t\tpartB_runs.md\r\n"}
+,{"stream_name":"stdout","time":6677.59217294,"data":"partA_edge_extreme.md\t\tpartC_bootstrap.csv\r\n"}
+,{"stream_name":"stdout","time":6677.592176314,"data":"partA_errors.csv\t\tpartC_bootstrap.md\r\n"}
+,{"stream_name":"stdout","time":6677.592179916,"data":"partA_errors.md\t\t\tpartC_breakdown.csv\r\n"}
+,{"stream_name":"stdout","time":6677.59218374,"data":"partA_intermediate_storage.csv\tpartC_breakdown.md\r\n"}
+,{"stream_name":"stdout","time":6677.592187411,"data":"partA_intermediate_storage.md\tpartC_by_cell.csv\r\n"}
+,{"stream_name":"stdout","time":6677.592190579,"data":"partA_tile_sweep.csv\t\tpartC_by_cell.md\r\n"}
+,{"stream_name":"stdout","time":6677.592194372,"data":"partA_tile_sweep.md\t\tpartC_c1_validation.csv\r\n"}
+,{"stream_name":"stdout","time":6677.592198058,"data":"partB_accuracy.csv\t\tpartC_c1_validation.md\r\n"}
+,{"stream_name":"stdout","time":6677.592201952,"data":"partB_accuracy.md\t\tpartC_codec.csv\r\n"}
+,{"stream_name":"stdout","time":6677.592205493,"data":"partB_bootstrap.csv\t\tpartC_codec.md\r\n"}
+,{"stream_name":"stdout","time":6677.592209364,"data":"partB_bootstrap.md\t\tpartC_main.csv\r\n"}
+,{"stream_name":"stdout","time":6677.592213524,"data":"partB_distance_bins.csv\t\tpartC_main.md\r\n"}
+,{"stream_name":"stdout","time":6677.592408251,"data":"partB_distance_bins.md\t\tpartC_qualitative.md\r\n"}
+,{"stream_name":"stdout","time":6677.592442451,"data":"partB_inference_sweep.csv\tpartC_systems.csv\r\n"}
+,{"stream_name":"stdout","time":6677.592458857,"data":"partB_inference_sweep.md\tpartC_systems.md\r\n"}
+,{"stream_name":"stdout","time":6677.592473786,"data":"partB_mask_controls.csv\r\n"}
+,{"stream_name":"stderr","time":6681.290322887,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":6681.290364129,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":6681.464669027,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":6681.464706849,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6682.26768669,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":6682.360762313,"data":"[NbConvertApp] Writing 44443 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":6684.891667593,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":6685.422970423,"data":"[NbConvertApp] Writing 322873 bytes to __results__.html\n"}
+]

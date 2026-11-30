@@ -1,0 +1,221 @@
+{
+ "SEED": 6304,
+ "TARGET_ID": "Qwen/Qwen2.5-1.5B-Instruct",
+ "DRAFT_ID": "Qwen/Qwen2.5-0.5B-Instruct",
+ "ATTN_IMPL": "sdpa",
+ "EOS_IDS": [
+  151645,
+  151643
+ ],
+ "TEMPERATURE": 1.0,
+ "TOP_P": 1.0,
+ "TOKENIZER_CHECK": [
+  "Example 123",
+  "Hello there",
+  "A complicated example with \ud835\udf0b",
+  "Natalia sold clips to 48 of her friends in April.",
+  "Return only the month."
+ ],
+ "TRAIN_SEEDS": [
+  6304,
+  6305
+ ],
+ "METHODS": [
+  "offpolicy",
+  "onpolicy"
+ ],
+ "QUOTA": {
+  "math": 30000,
+  "short": 10000
+ },
+ "CAP": {
+  "math": 192,
+  "short": 32
+ },
+ "TOKENS_PER_UPDATE": 256,
+ "LR": 0.0003,
+ "WEIGHT_DECAY": 0.01,
+ "CLIP": 1.0,
+ "ADAM_BETAS": [
+  0.9,
+  0.999
+ ],
+ "ADAM_EPS": 1e-08,
+ "LORA_R": 8,
+ "LORA_ALPHA": 16,
+ "LORA_DROPOUT": 0.0,
+ "LORA_TARGETS": [
+  "q_proj",
+  "k_proj",
+  "v_proj",
+  "o_proj"
+ ],
+ "CKPT_EVERY": 16,
+ "CANDIDATE_FRACTIONS": [
+  0.25,
+  0.5,
+  0.75,
+  1.0
+ ],
+ "SELECTION_RULE": "final",
+ "POOL_BATCH": {
+  "math": 16,
+  "short": 32
+ },
+ "POOL_SAMPLES": {
+  "math": 1,
+  "short": 12
+ },
+ "DEV_N": {
+  "math": 32,
+  "short": 16
+ },
+ "DEV_BINS": [
+  [
+   1,
+   16,
+   8
+  ],
+  [
+   17,
+   32,
+   8
+  ],
+  [
+   33,
+   64,
+   16
+  ]
+ ],
+ "GAMMAS": [
+  2,
+  4
+ ],
+ "REPS": 2,
+ "SPEC_CAP": 64,
+ "QUALITY_CAP": {
+  "math": 512,
+  "short": 32
+ },
+ "QUALITY_BATCH": {
+  "math": 30,
+  "short": 60
+ },
+ "FIXED64_N": 24,
+ "FIXED64_CAP": 64,
+ "BENCH_WARMUP_PROMPTS": 2,
+ "BENCH_WARMUP_CAP": 16,
+ "BANK_CAP": 192,
+ "BANK_BINS": [
+  [
+   1,
+   16,
+   8
+  ],
+  [
+   17,
+   32,
+   8
+  ],
+  [
+   33,
+   64,
+   16
+  ],
+  [
+   65,
+   192,
+   16
+  ]
+ ],
+ "POSITION_BINS": [
+  [
+   1,
+   16
+  ],
+  [
+   17,
+   32
+  ],
+  [
+   33,
+   64
+  ],
+  [
+   65,
+   192
+  ]
+ ],
+ "BANK_SEED_OFFSET": {
+  "teacher": 0,
+  "original_draft": 123,
+  "exact_spec_original_gamma4": 456,
+  "student_offpolicy_s6304": 789,
+  "student_offpolicy_s6305": 790,
+  "student_onpolicy_s6304": 791,
+  "student_onpolicy_s6305": 792
+ },
+ "BANK_SPEC_GAMMA": 4,
+ "MARKOV_N": 100000,
+ "MARKOV_LEN": 3,
+ "MARKOV_SYMBOLS": 3,
+ "MARKOV_GAMMAS": [
+  2,
+  4
+ ],
+ "MARKOV_FLOOR": 0.15,
+ "CHI2_ALPHA": 0.01,
+ "MARKOV_ENUM_LENGTHS": [
+  3,
+  5
+ ],
+ "MARKOV_DIAG_SEEDS": [
+  9001,
+  9002,
+  9003,
+  9004,
+  9005,
+  9006,
+  9007,
+  9008,
+  9009,
+  9010
+ ],
+ "REAL_EXACT_N": 1000,
+ "REAL_EXACT_PROMPTS": 3,
+ "REAL_EXACT_TOPK": 8,
+ "MERGE_CHECK_PROMPTS": 8,
+ "COST_LENGTHS": [
+  128,
+  256,
+  512
+ ],
+ "COST_WARMUP": 3,
+ "COST_REPS": 20,
+ "BOOTSTRAP_RESAMPLES": 10000,
+ "OUTPUT_LENGTH_BINS": [
+  [
+   1,
+   8
+  ],
+  [
+   9,
+   32
+  ],
+  [
+   33,
+   63
+  ],
+  [
+   64,
+   64
+  ]
+ ],
+ "n_updates": 157,
+ "candidate_updates": [
+  40,
+  79,
+  118,
+  157
+ ]
+}

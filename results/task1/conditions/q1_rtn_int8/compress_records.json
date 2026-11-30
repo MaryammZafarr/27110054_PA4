@@ -1,0 +1,2802 @@
+[
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.4424462026217952e-06,
+        "fisher_err": 0.08812274038791656,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.837508458876982e-05,
+        "fisher_err": 0.08558343350887299,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 5.898211384192109e-05,
+        "fisher_err": 1.0342881679534912,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.9589633413706906e-05,
+        "fisher_err": 0.5074228048324585,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.2664025234698784e-05,
+        "fisher_err": 0.10559022426605225,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.0419902032008395e-05,
+        "fisher_err": 0.12619851529598236,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.8899634344270453e-05,
+        "fisher_err": 0.29610300064086914,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 6314.246559143066
+        },
+        "loss_rtn": 6314.246559143066,
+        "loss_best": 6314.246559143066
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 284.6152648925781
+        },
+        "loss_rtn": 284.6152648925781,
+        "loss_best": 284.6152648925781
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 5740.4013671875
+        },
+        "loss_rtn": 5740.4013671875,
+        "loss_best": 5740.4013671875
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 325.4602355957031
+        },
+        "loss_rtn": 325.4602355957031,
+        "loss_best": 325.4602355957031
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 0,
+    "stats_time_s": 0.8667563130002236,
+    "compress_time_s": 2.4471024839995152,
+    "block_rel_err": 8.029395195544894e-05
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.5830284610274248e-05,
+        "fisher_err": 0.008539596572518349,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.4338508663058747e-05,
+        "fisher_err": 0.015528025105595589,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.8215152269694954e-05,
+        "fisher_err": 0.07380783557891846,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.586256570997648e-05,
+        "fisher_err": 0.13326528668403625,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 6.174607278808253e-06,
+        "fisher_err": 0.4721190333366394,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.8465295801870525e-05,
+        "fisher_err": 0.5025824308395386,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.587645526044071e-05,
+        "fisher_err": 124.43833923339844,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 1143.1710739135742
+        },
+        "loss_rtn": 1143.1710739135742,
+        "loss_best": 1143.1710739135742
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 157.32630920410156
+        },
+        "loss_rtn": 157.32630920410156,
+        "loss_best": 157.32630920410156
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 256161.640625
+        },
+        "loss_rtn": 256161.640625,
+        "loss_best": 256161.640625
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 167060.1875
+        },
+        "loss_rtn": 167060.1875,
+        "loss_best": 167060.1875
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 1,
+    "stats_time_s": 0.7012012470004265,
+    "compress_time_s": 2.4309199839999565,
+    "block_rel_err": 4.7436242111677404e-05
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.265704097226262e-05,
+        "fisher_err": 0.02918638102710247,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.9334658645675518e-05,
+        "fisher_err": 0.06437405943870544,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.2312702134950086e-05,
+        "fisher_err": 0.2980019152164459,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.295178248663433e-05,
+        "fisher_err": 0.06062633544206619,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 5.78819617658155e-06,
+        "fisher_err": 0.4110602140426636,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 9.310352470492944e-05,
+        "fisher_err": 0.4846728444099426,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.2405658455681987e-05,
+        "fisher_err": 51.59850311279297,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 2913.346664428711
+        },
+        "loss_rtn": 2913.346664428711,
+        "loss_best": 2913.346664428711
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 97.81521606445312
+        },
+        "loss_rtn": 97.81521606445312,
+        "loss_best": 97.81521606445312
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 144107.8984375
+        },
+        "loss_rtn": 144107.8984375,
+        "loss_best": 144107.8984375
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 96885.734375
+        },
+        "loss_rtn": 96885.734375,
+        "loss_best": 96885.734375
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 2,
+    "stats_time_s": 0.703300300000592,
+    "compress_time_s": 2.440783304999968,
+    "block_rel_err": 2.6589718089656943e-05
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.1907962945988402e-05,
+        "fisher_err": 0.04208489507436752,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.6806056009954773e-05,
+        "fisher_err": 0.07631745934486389,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 5.79243824176956e-05,
+        "fisher_err": 0.42777228355407715,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.219977952539921e-05,
+        "fisher_err": 0.07293947041034698,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 5.926889116381062e-06,
+        "fisher_err": 0.41066843271255493,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 9.237797348760068e-05,
+        "fisher_err": 0.4740976095199585,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 5.095985397929326e-05,
+        "fisher_err": 0.4491536021232605,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 3442.9340209960938
+        },
+        "loss_rtn": 3442.9340209960938,
+        "loss_best": 3442.9340209960938
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 156.1374053955078
+        },
+        "loss_rtn": 156.1374053955078,
+        "loss_best": 156.1374053955078
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 87737.625
+        },
+        "loss_rtn": 87737.625,
+        "loss_best": 87737.625
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 1106.450439453125
+        },
+        "loss_rtn": 1106.450439453125,
+        "loss_best": 1106.450439453125
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 3,
+    "stats_time_s": 0.7038131100007377,
+    "compress_time_s": 2.448156196999662,
+    "block_rel_err": 0.000139761383827337
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.5981677026720718e-05,
+        "fisher_err": 0.03849657252430916,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.1660847778548487e-05,
+        "fisher_err": 0.09533479809761047,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 5.9714948292821646e-05,
+        "fisher_err": 0.6441237926483154,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.40707010764163e-05,
+        "fisher_err": 0.06276844441890717,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 6.902738277858589e-06,
+        "fisher_err": 0.35226163268089294,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 6.951731484150514e-05,
+        "fisher_err": 0.4138343334197998,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.157298826612532e-05,
+        "fisher_err": 0.27868881821632385,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 3952.9180297851562
+        },
+        "loss_rtn": 3952.9180297851562,
+        "loss_best": 3952.9180297851562
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 170.8594207763672
+        },
+        "loss_rtn": 170.8594207763672,
+        "loss_best": 170.8594207763672
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 45785.560546875
+        },
+        "loss_rtn": 45785.560546875,
+        "loss_best": 45785.560546875
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 909.3355102539062
+        },
+        "loss_rtn": 909.3355102539062,
+        "loss_best": 909.3355102539062
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 4,
+    "stats_time_s": 0.711972837999383,
+    "compress_time_s": 2.457561560000613,
+    "block_rel_err": 0.00013134374461695308
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.475957626302261e-05,
+        "fisher_err": 0.0446060448884964,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.5515650122542866e-05,
+        "fisher_err": 0.107794389128685,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 6.953296542633325e-05,
+        "fisher_err": 0.4318775534629822,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 5.112604776513763e-05,
+        "fisher_err": 0.0977710410952568,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 5.701377176592359e-06,
+        "fisher_err": 0.378549724817276,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 7.621824624948204e-05,
+        "fisher_err": 0.4063243865966797,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.113364775548689e-05,
+        "fisher_err": 0.2503162622451782,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 4303.7896728515625
+        },
+        "loss_rtn": 4303.7896728515625,
+        "loss_best": 4303.7896728515625
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 313.0523681640625
+        },
+        "loss_rtn": 313.0523681640625,
+        "loss_best": 313.0523681640625
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 100098.71875
+        },
+        "loss_rtn": 100098.71875,
+        "loss_best": 100098.71875
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 859.0850830078125
+        },
+        "loss_rtn": 859.0850830078125,
+        "loss_best": 859.0850830078125
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 5,
+    "stats_time_s": 0.715134641000077,
+    "compress_time_s": 2.467033034000451,
+    "block_rel_err": 0.00013814149675957452
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.2398877263185568e-05,
+        "fisher_err": 0.033909521996974945,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.4014518203330226e-05,
+        "fisher_err": 0.09854211658239365,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 8.237371366703883e-05,
+        "fisher_err": 0.5109192728996277,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.6430679756449535e-05,
+        "fisher_err": 0.05501808971166611,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.2391147720336448e-05,
+        "fisher_err": 0.18096217513084412,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.930562499794178e-05,
+        "fisher_err": 0.2553424835205078,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.4063163184328005e-05,
+        "fisher_err": 0.21503396332263947,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 5173.4541015625
+        },
+        "loss_rtn": 5173.4541015625,
+        "loss_best": 5173.4541015625
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 190.38272094726562
+        },
+        "loss_rtn": 190.38272094726562,
+        "loss_best": 190.38272094726562
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 19942.6787109375
+        },
+        "loss_rtn": 19942.6787109375,
+        "loss_best": 19942.6787109375
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 773.7802124023438
+        },
+        "loss_rtn": 773.7802124023438,
+        "loss_best": 773.7802124023438
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 6,
+    "stats_time_s": 0.7154352329998801,
+    "compress_time_s": 2.486977788999866,
+    "block_rel_err": 0.00011226764843559465
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.5861754693323746e-05,
+        "fisher_err": 0.03522013872861862,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.8164193534175865e-05,
+        "fisher_err": 0.05048629269003868,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 5.819213038193993e-05,
+        "fisher_err": 0.16881118714809418,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.0090228139888495e-05,
+        "fisher_err": 0.07960213720798492,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.475493536418071e-05,
+        "fisher_err": 0.18007811903953552,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.794304913957603e-05,
+        "fisher_err": 0.248114675283432,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.474425102467649e-05,
+        "fisher_err": 0.21465827524662018,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 2971.476287841797
+        },
+        "loss_rtn": 2971.476287841797,
+        "loss_best": 2971.476287841797
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 279.0490417480469
+        },
+        "loss_rtn": 279.0490417480469,
+        "loss_best": 279.0490417480469
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 17552.818359375
+        },
+        "loss_rtn": 17552.818359375,
+        "loss_best": 17552.818359375
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 764.4366455078125
+        },
+        "loss_rtn": 764.4366455078125,
+        "loss_best": 764.4366455078125
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 7,
+    "stats_time_s": 0.7167790069997864,
+    "compress_time_s": 2.495648559000074,
+    "block_rel_err": 0.00011241892543728202
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.177643520757556e-05,
+        "fisher_err": 0.04372089356184006,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.9922877982025966e-05,
+        "fisher_err": 0.10826386511325836,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 5.247600711300038e-05,
+        "fisher_err": 0.3720455765724182,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.4245134631637484e-05,
+        "fisher_err": 0.07590261101722717,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.312501171923941e-05,
+        "fisher_err": 0.1560049057006836,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.839886605623178e-05,
+        "fisher_err": 0.23434102535247803,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.236750853830017e-05,
+        "fisher_err": 0.1925498992204666,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 4645.874267578125
+        },
+        "loss_rtn": 4645.874267578125,
+        "loss_best": 4645.874267578125
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 279.1052551269531
+        },
+        "loss_rtn": 279.1052551269531,
+        "loss_best": 279.1052551269531
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 17513.85546875
+        },
+        "loss_rtn": 17513.85546875,
+        "loss_best": 17513.85546875
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 682.9998779296875
+        },
+        "loss_rtn": 682.9998779296875,
+        "loss_best": 682.9998779296875
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 8,
+    "stats_time_s": 0.7260464689998116,
+    "compress_time_s": 2.4996089989999746,
+    "block_rel_err": 0.00010839523042636086
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.525769352563657e-05,
+        "fisher_err": 0.055436573922634125,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.1009493138990365e-05,
+        "fisher_err": 0.12414121627807617,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.706264735432342e-05,
+        "fisher_err": 0.25102800130844116,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.330193769419566e-05,
+        "fisher_err": 0.06928574293851852,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.4838597962807398e-05,
+        "fisher_err": 0.13730499148368835,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.537513086688705e-05,
+        "fisher_err": 0.19478274881839752,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.307112638140097e-05,
+        "fisher_err": 0.1614934206008911,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 4016.610809326172
+        },
+        "loss_rtn": 4016.610809326172,
+        "loss_best": 4016.610809326172
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 261.4092102050781
+        },
+        "loss_rtn": 261.4092102050781,
+        "loss_best": 261.4092102050781
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 15826.849609375
+        },
+        "loss_rtn": 15826.849609375,
+        "loss_best": 15826.849609375
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 624.64111328125
+        },
+        "loss_rtn": 624.64111328125,
+        "loss_best": 624.64111328125
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 9,
+    "stats_time_s": 0.7248535629996695,
+    "compress_time_s": 2.5274376020006457,
+    "block_rel_err": 0.00012072292146133134
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.8941007258254103e-05,
+        "fisher_err": 0.040497541427612305,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.6996256817947142e-05,
+        "fisher_err": 0.07023300230503082,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.820567846763879e-05,
+        "fisher_err": 0.4970809817314148,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 5.5182386859087273e-05,
+        "fisher_err": 0.1149967834353447,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.3980167750560213e-05,
+        "fisher_err": 0.12897345423698425,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.52673775725998e-05,
+        "fisher_err": 0.20615747570991516,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.375143205630593e-05,
+        "fisher_err": 0.1546330451965332,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 3552.7472534179688
+        },
+        "loss_rtn": 3552.7472534179688,
+        "loss_best": 3552.7472534179688
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 428.22906494140625
+        },
+        "loss_rtn": 428.22906494140625,
+        "loss_best": 428.22906494140625
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 15770.8310546875
+        },
+        "loss_rtn": 15770.8310546875,
+        "loss_best": 15770.8310546875
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 588.3919677734375
+        },
+        "loss_rtn": 588.3919677734375,
+        "loss_best": 588.3919677734375
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 10,
+    "stats_time_s": 0.7213198290000946,
+    "compress_time_s": 2.5246617369994055,
+    "block_rel_err": 0.0001216518030107678
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.278813528595492e-05,
+        "fisher_err": 0.051562778651714325,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.812340815376956e-05,
+        "fisher_err": 0.10555087774991989,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 5.0448212277842686e-05,
+        "fisher_err": 0.257456511259079,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.563100083032623e-05,
+        "fisher_err": 0.1346280872821808,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.1260618521191645e-05,
+        "fisher_err": 0.1318598985671997,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.5973327360115945e-05,
+        "fisher_err": 0.20466655492782593,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.34058677253779e-05,
+        "fisher_err": 0.14975425601005554,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 4077.99658203125
+        },
+        "loss_rtn": 4077.99658203125,
+        "loss_best": 4077.99658203125
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 517.010498046875
+        },
+        "loss_rtn": 517.010498046875,
+        "loss_best": 517.010498046875
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 16434.32958984375
+        },
+        "loss_rtn": 16434.32958984375,
+        "loss_best": 16434.32958984375
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 541.2974853515625
+        },
+        "loss_rtn": 541.2974853515625,
+        "loss_best": 541.2974853515625
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 11,
+    "stats_time_s": 0.7253672890001326,
+    "compress_time_s": 2.5263840369998434,
+    "block_rel_err": 0.00012247471532160403
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.441980516072363e-05,
+        "fisher_err": 0.04437929764389992,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.4167542505892925e-05,
+        "fisher_err": 0.09045989066362381,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.74694136553444e-05,
+        "fisher_err": 0.18180325627326965,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 5.3498035413213074e-05,
+        "fisher_err": 0.08278904855251312,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.3913546354160644e-05,
+        "fisher_err": 0.1144319400191307,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.563741458696313e-05,
+        "fisher_err": 0.20217981934547424,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.65253072232008e-05,
+        "fisher_err": 0.1420598030090332,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 4182.2369384765625
+        },
+        "loss_rtn": 4182.2369384765625,
+        "loss_best": 4182.2369384765625
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 317.4975891113281
+        },
+        "loss_rtn": 317.4975891113281,
+        "loss_best": 317.4975891113281
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 14701.43994140625
+        },
+        "loss_rtn": 14701.43994140625,
+        "loss_best": 14701.43994140625
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 526.1227416992188
+        },
+        "loss_rtn": 526.1227416992188,
+        "loss_best": 526.1227416992188
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 12,
+    "stats_time_s": 0.7252019970001129,
+    "compress_time_s": 2.5214163770006053,
+    "block_rel_err": 0.00013324049262984945
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.083869523834437e-05,
+        "fisher_err": 0.03494448959827423,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.6898144167498685e-05,
+        "fisher_err": 0.057374343276023865,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.850768189295195e-05,
+        "fisher_err": 0.12130871415138245,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.6929639463778585e-05,
+        "fisher_err": 0.1024927943944931,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.5056441043270752e-05,
+        "fisher_err": 0.10371870547533035,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.351224924903363e-05,
+        "fisher_err": 0.1491706222295761,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.515204298309982e-05,
+        "fisher_err": 0.1096092164516449,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 3084.1983337402344
+        },
+        "loss_rtn": 3084.1983337402344,
+        "loss_best": 3084.1983337402344
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 410.4837341308594
+        },
+        "loss_rtn": 410.4837341308594,
+        "loss_best": 410.4837341308594
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 13049.357421875
+        },
+        "loss_rtn": 13049.357421875,
+        "loss_best": 13049.357421875
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 420.86248779296875
+        },
+        "loss_rtn": 420.86248779296875,
+        "loss_best": 420.86248779296875
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 13,
+    "stats_time_s": 0.7243641430004573,
+    "compress_time_s": 2.519906692999939,
+    "block_rel_err": 0.00011317332059856444
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.0038841689238325e-05,
+        "fisher_err": 0.0426030233502388,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.2690916011924855e-05,
+        "fisher_err": 0.12464025616645813,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 5.4243722843239084e-05,
+        "fisher_err": 0.438381552696228,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 6.039778600097634e-05,
+        "fisher_err": 0.06349959969520569,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.5207293472485617e-05,
+        "fisher_err": 0.0872127115726471,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.649816037272103e-05,
+        "fisher_err": 0.15794599056243896,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.388876575627364e-05,
+        "fisher_err": 0.11832483857870102,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 5835.2921142578125
+        },
+        "loss_rtn": 5835.2921142578125,
+        "loss_best": 5835.2921142578125
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 253.46697998046875
+        },
+        "loss_rtn": 253.46697998046875,
+        "loss_best": 253.46697998046875
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 13465.29150390625
+        },
+        "loss_rtn": 13465.29150390625,
+        "loss_best": 13465.29150390625
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 457.27349853515625
+        },
+        "loss_rtn": 457.27349853515625,
+        "loss_best": 457.27349853515625
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 14,
+    "stats_time_s": 0.7219839059998776,
+    "compress_time_s": 2.5011595989999478,
+    "block_rel_err": 0.00013316104278658577
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 6.977644261496607e-06,
+        "fisher_err": 0.03219345957040787,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.8585204088594764e-05,
+        "fisher_err": 0.07739859819412231,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 5.6667919125175104e-05,
+        "fisher_err": 0.2808910012245178,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 6.360247061820701e-05,
+        "fisher_err": 0.13294532895088196,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.5134725799725857e-05,
+        "fisher_err": 0.10136350989341736,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.6731998736504465e-05,
+        "fisher_err": 0.17445865273475647,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.564918733900413e-05,
+        "fisher_err": 0.1262441724538803,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 4681.500396728516
+        },
+        "loss_rtn": 4681.500396728516,
+        "loss_best": 4681.500396728516
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 469.4281005859375
+        },
+        "loss_rtn": 469.4281005859375,
+        "loss_best": 469.4281005859375
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 13548.2705078125
+        },
+        "loss_rtn": 13548.2705078125,
+        "loss_best": 13548.2705078125
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 452.3940734863281
+        },
+        "loss_rtn": 452.3940734863281,
+        "loss_best": 452.3940734863281
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 15,
+    "stats_time_s": 0.7174201600000742,
+    "compress_time_s": 2.494201919999796,
+    "block_rel_err": 0.00015130926735418293
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.882721284753643e-05,
+        "fisher_err": 0.06433285772800446,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.001271423068829e-05,
+        "fisher_err": 0.07704000920057297,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 5.0672755605774e-05,
+        "fisher_err": 0.12484763562679291,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 6.58969656797126e-05,
+        "fisher_err": 0.1101345345377922,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.687345138634555e-05,
+        "fisher_err": 0.11179807782173157,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 5.116487591294572e-05,
+        "fisher_err": 0.20097950100898743,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.7614408938679844e-05,
+        "fisher_err": 0.1320190727710724,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 4591.174407958984
+        },
+        "loss_rtn": 4591.174407958984,
+        "loss_best": 4591.174407958984
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 445.718505859375
+        },
+        "loss_rtn": 445.718505859375,
+        "loss_best": 445.718505859375
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 15915.76318359375
+        },
+        "loss_rtn": 15915.76318359375,
+        "loss_best": 15915.76318359375
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 533.8319091796875
+        },
+        "loss_rtn": 533.8319091796875,
+        "loss_best": 533.8319091796875
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 16,
+    "stats_time_s": 0.7178445130002729,
+    "compress_time_s": 2.4795808119997673,
+    "block_rel_err": 0.00014731843953390145
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.337405723868869e-05,
+        "fisher_err": 0.030396737158298492,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.9137007257086225e-05,
+        "fisher_err": 0.06058521568775177,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 5.222714025876485e-05,
+        "fisher_err": 0.331001341342926,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.3498668674146757e-05,
+        "fisher_err": 0.07971106469631195,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.6471125491079874e-05,
+        "fisher_err": 0.1337883174419403,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 5.083897485747002e-05,
+        "fisher_err": 0.245346337556839,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.844165621558204e-05,
+        "fisher_err": 0.16313819587230682,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 4065.6901245117188
+        },
+        "loss_rtn": 4065.6901245117188,
+        "loss_best": 4065.6901245117188
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 341.83819580078125
+        },
+        "loss_rtn": 341.83819580078125,
+        "loss_best": 341.83819580078125
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 17887.365234375
+        },
+        "loss_rtn": 17887.365234375,
+        "loss_best": 17887.365234375
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 765.126708984375
+        },
+        "loss_rtn": 765.126708984375,
+        "loss_best": 765.126708984375
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 17,
+    "stats_time_s": 0.7192555290002929,
+    "compress_time_s": 2.4792165950002527,
+    "block_rel_err": 0.00013600375055678287
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.807074608630501e-05,
+        "fisher_err": 0.04635126143693924,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.236325053672772e-05,
+        "fisher_err": 0.0699935108423233,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.6207722334656864e-05,
+        "fisher_err": 0.18912804126739502,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 5.270475594443269e-05,
+        "fisher_err": 0.12607671320438385,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.7860769730759785e-05,
+        "fisher_err": 0.15828117728233337,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.7600326070096344e-05,
+        "fisher_err": 0.26714789867401123,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.0509603422833607e-05,
+        "fisher_err": 0.18394657969474792,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 4152.3817138671875
+        },
+        "loss_rtn": 4152.3817138671875,
+        "loss_best": 4152.3817138671875
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 610.8367919921875
+        },
+        "loss_rtn": 610.8367919921875,
+        "loss_best": 610.8367919921875
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 19466.0400390625
+        },
+        "loss_rtn": 19466.0400390625,
+        "loss_best": 19466.0400390625
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 992.7490844726562
+        },
+        "loss_rtn": 992.7490844726562,
+        "loss_best": 992.7490844726562
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 18,
+    "stats_time_s": 0.7152171449997695,
+    "compress_time_s": 2.4789452360000723,
+    "block_rel_err": 0.0001301153790819689
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.157120201853104e-05,
+        "fisher_err": 0.03608499467372894,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.120529825333506e-05,
+        "fisher_err": 0.09212540835142136,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 7.730183278908953e-05,
+        "fisher_err": 1.066230297088623,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 5.532618160941638e-05,
+        "fisher_err": 0.11022478342056274,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.602713564352598e-05,
+        "fisher_err": 0.21848516166210175,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.798619920620695e-05,
+        "fisher_err": 0.3931735157966614,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.949225720134564e-05,
+        "fisher_err": 0.28777965903282166,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 5682.999328613281
+        },
+        "loss_rtn": 5682.999328613281,
+        "loss_best": 5682.999328613281
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 594.267822265625
+        },
+        "loss_rtn": 594.267822265625,
+        "loss_best": 594.267822265625
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 23407.0244140625
+        },
+        "loss_rtn": 23407.0244140625,
+        "loss_best": 23407.0244140625
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 1855.27685546875
+        },
+        "loss_rtn": 1855.27685546875,
+        "loss_best": 1855.27685546875
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 19,
+    "stats_time_s": 0.714328294000552,
+    "compress_time_s": 2.465833291999843,
+    "block_rel_err": 0.00014107584181204705
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 5.12505866936408e-05,
+        "fisher_err": 0.056581050157547,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.98614397959318e-05,
+        "fisher_err": 0.08335022628307343,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 7.577791984658688e-05,
+        "fisher_err": 0.4125522971153259,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.645732406061143e-05,
+        "fisher_err": 0.15073826909065247,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.6902851712075062e-05,
+        "fisher_err": 0.1771615445613861,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.4404547224985436e-05,
+        "fisher_err": 0.2689971923828125,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.838001430267468e-05,
+        "fisher_err": 0.2265574187040329,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 6273.31689453125
+        },
+        "loss_rtn": 6273.31689453125,
+        "loss_best": 6273.31689453125
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 1003.089599609375
+        },
+        "loss_rtn": 1003.089599609375,
+        "loss_best": 1003.089599609375
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 23694.2333984375
+        },
+        "loss_rtn": 23694.2333984375,
+        "loss_best": 23694.2333984375
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 1727.0089111328125
+        },
+        "loss_rtn": 1727.0089111328125,
+        "loss_best": 1727.0089111328125
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 20,
+    "stats_time_s": 0.7120933629994397,
+    "compress_time_s": 2.463542141000289,
+    "block_rel_err": 0.000124919916772938
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.7866880777291954e-05,
+        "fisher_err": 0.07406900078058243,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.2521273422171362e-05,
+        "fisher_err": 0.0849776566028595,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 8.006768621271476e-05,
+        "fisher_err": 0.20813517272472382,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.815974221448414e-05,
+        "fisher_err": 0.13059170544147491,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.522433649370214e-05,
+        "fisher_err": 0.23272937536239624,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.2451592889847234e-05,
+        "fisher_err": 0.3425333499908447,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.8627473259111866e-05,
+        "fisher_err": 0.2994030714035034,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 6161.69091796875
+        },
+        "loss_rtn": 6161.69091796875,
+        "loss_best": 6161.69091796875
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 1050.8935546875
+        },
+        "loss_rtn": 1050.8935546875,
+        "loss_best": 1050.8935546875
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 33964.658203125
+        },
+        "loss_rtn": 33964.658203125,
+        "loss_best": 33964.658203125
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 3066.33544921875
+        },
+        "loss_rtn": 3066.33544921875,
+        "loss_best": 3066.33544921875
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 21,
+    "stats_time_s": 0.7103287350000755,
+    "compress_time_s": 2.463470900000175,
+    "block_rel_err": 8.7111776865423e-05
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 5.1686303777387366e-05,
+        "fisher_err": 0.03396099805831909,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.509608202672098e-05,
+        "fisher_err": 0.06036611646413803,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 8.135350799420848e-05,
+        "fisher_err": 0.34929412603378296,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.8969446904957294e-05,
+        "fisher_err": 0.05786122381687164,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.4986372661951464e-05,
+        "fisher_err": 0.2518015503883362,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.36391492257826e-05,
+        "fisher_err": 0.37237128615379333,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.521707549225539e-05,
+        "fisher_err": 0.31957072019577026,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 6253.7855224609375
+        },
+        "loss_rtn": 6253.7855224609375,
+        "loss_best": 6253.7855224609375
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 602.8809814453125
+        },
+        "loss_rtn": 602.8809814453125,
+        "loss_best": 602.8809814453125
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 42780.73046875
+        },
+        "loss_rtn": 42780.73046875,
+        "loss_best": 42780.73046875
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 4109.1904296875
+        },
+        "loss_rtn": 4109.1904296875,
+        "loss_best": 4109.1904296875
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 22,
+    "stats_time_s": 0.712336848000632,
+    "compress_time_s": 2.460031386999617,
+    "block_rel_err": 9.355092016157351e-05
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 6.512677646242082e-05,
+        "fisher_err": 0.06084794923663139,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.8713880965369754e-05,
+        "fisher_err": 0.10431522130966187,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 9.361122647533193e-05,
+        "fisher_err": 0.7317585945129395,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.499949161778204e-05,
+        "fisher_err": 0.08540348708629608,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.398062795487931e-05,
+        "fisher_err": 0.21930205821990967,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.4847791286883876e-05,
+        "fisher_err": 0.32656794786453247,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.285744242020883e-05,
+        "fisher_err": 0.30136838555336,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 9328.487426757812
+        },
+        "loss_rtn": 9328.487426757812,
+        "loss_best": 9328.487426757812
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 1142.49853515625
+        },
+        "loss_rtn": 1142.49853515625,
+        "loss_best": 1142.49853515625
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 45325.291015625
+        },
+        "loss_rtn": 45325.291015625,
+        "loss_best": 45325.291015625
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 4949.6630859375
+        },
+        "loss_rtn": 4949.6630859375,
+        "loss_best": 4949.6630859375
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 23,
+    "stats_time_s": 0.7097308450001947,
+    "compress_time_s": 2.4567199060002167,
+    "block_rel_err": 8.647403288735054e-05
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 5.7137793191941455e-05,
+        "fisher_err": 0.03953148424625397,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.7439697078079917e-05,
+        "fisher_err": 0.061941344290971756,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 6.469625077443197e-05,
+        "fisher_err": 0.3623550534248352,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.315925278002396e-05,
+        "fisher_err": 0.08163200318813324,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.5418700058944523e-05,
+        "fisher_err": 0.22473643720149994,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 4.2232859414070845e-05,
+        "fisher_err": 0.2989951968193054,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.27757079503499e-05,
+        "fisher_err": 0.294840931892395,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 8454.471923828125
+        },
+        "loss_rtn": 8454.471923828125,
+        "loss_best": 8454.471923828125
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 1387.0234375
+        },
+        "loss_rtn": 1387.0234375,
+        "loss_best": 1387.0234375
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 47212.408203125
+        },
+        "loss_rtn": 47212.408203125,
+        "loss_best": 47212.408203125
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 6352.7509765625
+        },
+        "loss_rtn": 6352.7509765625,
+        "loss_best": 6352.7509765625
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 24,
+    "stats_time_s": 0.7116528300002756,
+    "compress_time_s": 2.456381504000092,
+    "block_rel_err": 8.361719190726227e-05
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 8.239403541665524e-05,
+        "fisher_err": 0.06509387493133545,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.7949450668529607e-05,
+        "fisher_err": 0.06758818030357361,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.699942317325622e-05,
+        "fisher_err": 0.2825629711151123,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.718013092817273e-05,
+        "fisher_err": 0.09078025072813034,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.855412483564578e-05,
+        "fisher_err": 0.24724827706813812,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.9582111639901996e-05,
+        "fisher_err": 0.33239179849624634,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.415553874219768e-05,
+        "fisher_err": 0.30831098556518555,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 8833.513793945312
+        },
+        "loss_rtn": 8833.513793945312,
+        "loss_best": 8833.513793945312
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 2004.01953125
+        },
+        "loss_rtn": 2004.01953125,
+        "loss_best": 2004.01953125
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 46613.4609375
+        },
+        "loss_rtn": 46613.4609375,
+        "loss_best": 46613.4609375
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 8068.78125
+        },
+        "loss_rtn": 8068.78125,
+        "loss_best": 8068.78125
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 25,
+    "stats_time_s": 0.7084051579995503,
+    "compress_time_s": 2.4572724170002402,
+    "block_rel_err": 8.02682002351822e-05
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 6.070596646168269e-05,
+        "fisher_err": 0.07343905419111252,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.1968342227628455e-05,
+        "fisher_err": 0.09130344539880753,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.6092525988351554e-05,
+        "fisher_err": 0.17011713981628418,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.143693018297199e-05,
+        "fisher_err": 0.09595125913619995,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.093578405037988e-05,
+        "fisher_err": 0.2758118510246277,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.603387813200243e-05,
+        "fisher_err": 0.4138197898864746,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.580138450663071e-05,
+        "fisher_err": 9.168500900268555,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 8855.014587402344
+        },
+        "loss_rtn": 8855.014587402344,
+        "loss_best": 8855.014587402344
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 2673.34228515625
+        },
+        "loss_rtn": 2673.34228515625,
+        "loss_best": 2673.34228515625
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 48061.1328125
+        },
+        "loss_rtn": 48061.1328125,
+        "loss_best": 48061.1328125
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 269296.5625
+        },
+        "loss_rtn": 269296.5625,
+        "loss_best": 269296.5625
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 26,
+    "stats_time_s": 0.7092858609994437,
+    "compress_time_s": 2.4619499660002475,
+    "block_rel_err": 2.4849224819636105e-05
+  },
+  {
+    "proj": {
+      "q_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 5.7149001804646105e-05,
+        "fisher_err": 0.06879206001758575,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "k_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.735061752900947e-05,
+        "fisher_err": 0.054536398500204086,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "v_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.5787379601970315e-05,
+        "fisher_err": 0.023586120456457138,
+        "bytes_formula": 402432,
+        "bytes_packed": 402432
+      },
+      "o_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.2883041310706176e-05,
+        "fisher_err": 0.15232430398464203,
+        "bytes_formula": 2414592,
+        "bytes_packed": 2414592
+      },
+      "gate_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 1.560048622195609e-05,
+        "fisher_err": 0.9805172681808472,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "up_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 3.263842882006429e-05,
+        "fisher_err": 1.6158641576766968,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      },
+      "down_proj": {
+        "bits": 8,
+        "alpha": 0.0,
+        "rel_out_err": 2.011730794038158e-05,
+        "fisher_err": 4.24296236038208,
+        "bytes_formula": 14085120,
+        "bytes_packed": 14085120
+      }
+    },
+    "groups": {
+      "qkv": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 8400.484558105469
+        },
+        "loss_rtn": 8400.484558105469,
+        "loss_best": 8400.484558105469
+      },
+      "o": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 5835.7802734375
+        },
+        "loss_rtn": 5835.7802734375,
+        "loss_best": 5835.7802734375
+      },
+      "gateup": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 91076.08984375
+        },
+        "loss_rtn": 91076.08984375,
+        "loss_best": 91076.08984375
+      },
+      "down": {
+        "alpha": 0.0,
+        "loss_by_alpha": {
+          "0.0": 74757.984375
+        },
+        "loss_rtn": 74757.984375,
+        "loss_best": 74757.984375
+      }
+    },
+    "fold_check_max_abs": 0.0,
+    "fold_check_rel": 0.0,
+    "layer": 27,
+    "stats_time_s": 0.7123360160003358,
+    "compress_time_s": 2.4615141439999206,
+    "block_rel_err": 3.785456433394356e-05
+  }
+]

@@ -1,0 +1,274 @@
+===== stage a_check  (t=0s)
+/usr/local/lib/python3.13/dist-packages/torch/autograd/graph.py:869: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:335.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: Memory efficient kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:986.)
+  return F.scaled_dot_product_attention(q, k, v, **kw)
+/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: Memory Efficient attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:552.)
+  return F.scaled_dot_product_attention(q, k, v, **kw)
+/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: Flash attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:988.)
+  return F.scaled_dot_product_attention(q, k, v, **kw)
+/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: Flash attention only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:342.)
+  return F.scaled_dot_product_attention(q, k, v, **kw)
+/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: cuDNN attention kernel not used because: (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:990.)
+  return F.scaled_dot_product_attention(q, k, v, **kw)
+/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: cuDNN attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:706.)
+  return F.scaled_dot_product_attention(q, k, v, **kw)
+/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: Flash attention has been runtime disabled. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:540.)
+  return F.scaled_dot_product_attention(q, k, v, **kw)
+/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: Expected query, key and value to all be of dtype: {Half}. Got Query dtype: float, Key dtype: float, and Value dtype: float instead. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/sdp_utils_cpp.h:91.)
+  return F.scaled_dot_product_attention(q, k, v, **kw)
+/usr/local/lib/python3.13/dist-packages/torch/profiler/profiler.py:224: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+/kaggle/working/ATML_PA4/task2_attention/attention.py:114: UserWarning: cuDNN MHA only supports gpu architectures in the range [sm80, sm121]. Attempting to run on a sm 7.5 gpu. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/cuda/sdp_utils.cpp:647.)
+  return F.scaled_dot_product_attention(q, k, v, **kw)
+  correctness L=256 float32 done
+  correctness L=256 float16 done
+  correctness L=512 float32 done
+  correctness L=512 float16 done
+  correctness L=1024 float32 done
+  correctness L=1024 float16 done
+  correctness L=2048 float32 done
+  correctness L=2048 float16 done
+  correctness L=4096 float32 done
+  correctness L=4096 float16 done
+  correctness L=8192 float32 done
+  correctness L=8192 float16 done
+===== stage a_bench  (t=36s)
+  bench 256|float32|dense: fwd=ok fwdbwd=ok
+  bench 256|float32|tiled: fwd=ok fwdbwd=ok
+  bench 256|float32|sdpa_default: fwd=ok fwdbwd=ok
+  bench 256|float32|sdpa_math: fwd=ok fwdbwd=ok
+  bench 256|float32|sdpa_efficient: fwd=ok fwdbwd=ok
+  bench 256|float32|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.
+  bench 256|float32|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.
+  bench 256|float16|dense: fwd=ok fwdbwd=ok
+  bench 256|float16|tiled: fwd=ok fwdbwd=ok
+  bench 256|float16|sdpa_default: fwd=ok fwdbwd=ok
+  bench 256|float16|sdpa_math: fwd=ok fwdbwd=ok
+  bench 256|float16|sdpa_efficient: fwd=ok fwdbwd=ok
+  bench 256|float16|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.
+  bench 256|float16|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.
+  bench 512|float32|dense: fwd=ok fwdbwd=ok
+  bench 512|float32|tiled: fwd=ok fwdbwd=ok
+  bench 512|float32|sdpa_default: fwd=ok fwdbwd=ok
+  bench 512|float32|sdpa_math: fwd=ok fwdbwd=ok
+  bench 512|float32|sdpa_efficient: fwd=ok fwdbwd=ok
+  bench 512|float32|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.
+  bench 512|float32|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.
+  bench 512|float16|dense: fwd=ok fwdbwd=ok
+  bench 512|float16|tiled: fwd=ok fwdbwd=ok
+  bench 512|float16|sdpa_default: fwd=ok fwdbwd=ok
+  bench 512|float16|sdpa_math: fwd=ok fwdbwd=ok
+  bench 512|float16|sdpa_efficient: fwd=ok fwdbwd=ok
+  bench 512|float16|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.
+  bench 512|float16|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.
+  bench 1024|float32|dense: fwd=ok fwdbwd=ok
+  bench 1024|float32|tiled: fwd=ok fwdbwd=ok
+  bench 1024|float32|sdpa_default: fwd=ok fwdbwd=ok
+  bench 1024|float32|sdpa_math: fwd=ok fwdbwd=ok
+  bench 1024|float32|sdpa_efficient: fwd=ok fwdbwd=ok
+  bench 1024|float32|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.
+  bench 1024|float32|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.
+  bench 1024|float16|dense: fwd=ok fwdbwd=ok
+  bench 1024|float16|tiled: fwd=ok fwdbwd=ok
+  bench 1024|float16|sdpa_default: fwd=ok fwdbwd=ok
+  bench 1024|float16|sdpa_math: fwd=ok fwdbwd=ok
+  bench 1024|float16|sdpa_efficient: fwd=ok fwdbwd=ok
+  bench 1024|float16|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.
+  bench 1024|float16|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.
+  bench 2048|float32|dense: fwd=ok fwdbwd=ok
+  bench 2048|float32|tiled: fwd=ok fwdbwd=ok
+  bench 2048|float32|sdpa_default: fwd=ok fwdbwd=ok
+  bench 2048|float32|sdpa_math: fwd=ok fwdbwd=ok
+  bench 2048|float32|sdpa_efficient: fwd=ok fwdbwd=ok
+  bench 2048|float32|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.
+  bench 2048|float32|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.
+  bench 2048|float16|dense: fwd=ok fwdbwd=ok
+  bench 2048|float16|tiled: fwd=ok fwdbwd=ok
+  bench 2048|float16|sdpa_default: fwd=ok fwdbwd=ok
+  bench 2048|float16|sdpa_math: fwd=ok fwdbwd=ok
+  bench 2048|float16|sdpa_efficient: fwd=ok fwdbwd=ok
+  bench 2048|float16|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.
+  bench 2048|float16|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.
+  bench 4096|float32|dense: fwd=ok fwdbwd=ok
+  bench 4096|float32|tiled: fwd=ok fwdbwd=ok
+  bench 4096|float32|sdpa_default: fwd=ok fwdbwd=ok
+  bench 4096|float32|sdpa_math: fwd=ok fwdbwd=ok
+  bench 4096|float32|sdpa_efficient: fwd=ok fwdbwd=ok
+  bench 4096|float32|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.
+  bench 4096|float32|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.
+  bench 4096|float16|dense: fwd=ok fwdbwd=ok
+  bench 4096|float16|tiled: fwd=ok fwdbwd=ok
+  bench 4096|float16|sdpa_default: fwd=ok fwdbwd=ok
+  bench 4096|float16|sdpa_math: fwd=ok fwdbwd=ok
+  bench 4096|float16|sdpa_efficient: fwd=ok fwdbwd=ok
+  bench 4096|float16|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.
+  bench 4096|float16|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.
+  bench 8192|float32|dense: fwd=ok fwdbwd=ok
+  bench 8192|float32|tiled: fwd=ok fwdbwd=ok
+  bench 8192|float32|sdpa_default: fwd=ok fwdbwd=ok
+  bench 8192|float32|sdpa_math: fwd=ok fwdbwd=ok
+  bench 8192|float32|sdpa_efficient: fwd=ok fwdbwd=ok
+  bench 8192|float32|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.
+  bench 8192|float32|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.
+  bench 8192|float16|dense: fwd=ok fwdbwd=ok
+  bench 8192|float16|tiled: fwd=ok fwdbwd=ok
+  bench 8192|float16|sdpa_default: fwd=ok fwdbwd=ok
+  bench 8192|float16|sdpa_math: fwd=ok fwdbwd=ok
+  bench 8192|float16|sdpa_efficient: fwd=ok fwdbwd=ok
+  bench 8192|float16|sdpa_flash: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.
+  bench 8192|float16|sdpa_cudnn: fwd=unsupported: No available kernel. Aborting execution. fwdbwd=unsupported: No available kernel. Aborting execution.
+all requested stages finished in 243s
+===== stage b_data  (t=0s)
+  stream train_K4_mixed_s6304.npz ready (41s)
+  stream train_K4_mixed_s6305.npz ready (41s)
+  stream train_K4_mixed_s6306.npz ready (40s)
+  stream train_K4_near_s6304.npz ready (24s)
+  stream train_K4_near_s6305.npz ready (24s)
+  stream train_K4_near_s6306.npz ready (23s)
+  stream train_K8_mixed_s6304.npz ready (64s)
+  stream train_K8_mixed_s6305.npz ready (65s)
+  stream train_K8_mixed_s6306.npz ready (64s)
+  stream train_K8_near_s6304.npz ready (32s)
+  stream train_K8_near_s6305.npz ready (32s)
+  stream train_K8_near_s6306.npz ready (32s)
+  stream train_K16_mixed_s6304.npz ready (110s)
+  stream train_K16_mixed_s6305.npz ready (110s)
+  stream train_K16_mixed_s6306.npz ready (109s)
+  stream train_K16_near_s6304.npz ready (47s)
+  stream train_K16_near_s6305.npz ready (46s)
+  stream train_K16_near_s6306.npz ready (47s)
+===== stage b_train  (t=964s)
+  trained dense_mixed_K4_s6304: dev acc 1.000  13.4 ms/update  (63s)
+  trained dense_mixed_K4_s6305: dev acc 1.000  14.1 ms/update  (66s)
+  trained dense_mixed_K4_s6306: dev acc 1.000  14.0 ms/update  (65s)
+  trained dense_mixed_K8_s6304: dev acc 1.000  14.1 ms/update  (66s)
+  trained dense_mixed_K8_s6305: dev acc 1.000  14.2 ms/update  (66s)
+  trained dense_mixed_K8_s6306: dev acc 1.000  14.2 ms/update  (66s)
+  trained dense_mixed_K16_s6304: dev acc 1.000  14.2 ms/update  (66s)
+  trained dense_mixed_K16_s6305: dev acc 1.000  14.2 ms/update  (66s)
+  trained dense_mixed_K16_s6306: dev acc 1.000  14.2 ms/update  (66s)
+  trained dense_near_K16_s6304: dev acc 1.000  13.8 ms/update  (64s)
+  trained dense_near_K16_s6305: dev acc 1.000  13.8 ms/update  (64s)
+  trained dense_near_K16_s6306: dev acc 1.000  13.8 ms/update  (64s)
+  trained window_near_K4_s6304: dev acc 1.000  15.9 ms/update  (74s)
+  trained window_near_K4_s6305: dev acc 1.000  15.9 ms/update  (74s)
+  trained window_near_K4_s6306: dev acc 1.000  15.9 ms/update  (74s)
+  trained window_near_K8_s6304: dev acc 1.000  15.9 ms/update  (74s)
+  trained window_near_K8_s6305: dev acc 1.000  16.0 ms/update  (74s)
+  trained window_near_K8_s6306: dev acc 1.000  16.0 ms/update  (74s)
+  trained window_near_K16_s6304: dev acc 1.000  16.1 ms/update  (74s)
+  trained window_near_K16_s6305: dev acc 1.000  16.1 ms/update  (74s)
+  trained window_near_K16_s6306: dev acc 1.000  16.0 ms/update  (74s)
+  trained window_mixed_K16_s6304: dev acc 0.043  16.3 ms/update  (75s)
+  trained window_mixed_K16_s6305: dev acc 0.040  16.3 ms/update  (76s)
+  trained window_mixed_K16_s6306: dev acc 0.045  16.3 ms/update  (76s)
+  trained linear_mixed_K4_s6304: dev acc 0.996  38.8 ms/update  (180s)
+  trained linear_mixed_K4_s6305: dev acc 0.991  38.8 ms/update  (179s)
+  trained linear_mixed_K4_s6306: dev acc 0.996  38.8 ms/update  (180s)
+  trained linear_mixed_K8_s6304: dev acc 0.996  38.9 ms/update  (180s)
+  trained linear_mixed_K8_s6305: dev acc 0.995  38.9 ms/update  (180s)
+  trained linear_mixed_K8_s6306: dev acc 0.967  38.9 ms/update  (180s)
+  trained linear_mixed_K16_s6304: dev acc 0.104  39.0 ms/update  (181s)
+  trained linear_mixed_K16_s6305: dev acc 0.996  39.0 ms/update  (181s)
+  trained linear_mixed_K16_s6306: dev acc 0.876  39.0 ms/update  (181s)
+  trained dilated_mixed_K4_s6304: dev acc 0.281  16.2 ms/update  (75s)
+  trained dilated_mixed_K4_s6305: dev acc 0.518  16.2 ms/update  (75s)
+  trained dilated_mixed_K4_s6306: dev acc 0.298  16.2 ms/update  (75s)
+  trained dilated_mixed_K16_s6304: dev acc 0.059  16.3 ms/update  (75s)
+  trained dilated_mixed_K16_s6305: dev acc 0.066  16.3 ms/update  (75s)
+  trained dilated_mixed_K16_s6306: dev acc 0.064  16.3 ms/update  (76s)
+all requested stages finished in 4719s
+===== stage b_eval  (t=0s)
+===== stage b_sweep  (t=301s)
+  sweep T=256 dense_sdpa: ok
+  sweep T=256 window_mask: ok
+  sweep T=256 dilated_mask: ok
+  sweep T=256 linear_cumsum: ok
+  sweep T=256 linear_chunked: ok
+  sweep T=256 b3_hybrid: ok
+  sweep T=1024 dense_sdpa: ok
+  sweep T=1024 window_mask: ok
+  sweep T=1024 dilated_mask: ok
+  sweep T=1024 linear_cumsum: ok
+  sweep T=1024 linear_chunked: ok
+  sweep T=1024 b3_hybrid: ok
+  sweep T=4096 dense_sdpa: ok
+  sweep T=4096 window_mask: ok
+  sweep T=4096 dilated_mask: ok
+  sweep T=4096 linear_cumsum: ok
+  sweep T=4096 linear_chunked: ok
+  sweep T=4096 b3_hybrid: ok
+  sweep T=8192 dense_sdpa: ok
+  sweep T=8192 window_mask: ok
+  sweep T=8192 dilated_mask: ok
+  sweep T=8192 linear_cumsum: ok
+  sweep T=8192 linear_chunked: ok
+  sweep T=8192 b3_hybrid: ok
+all requested stages finished in 315s
+===== stage c_prep  (t=0s)
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795720446.330746     492 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+===== stage c1  (t=38s)
+  C1: {'all_finite': True, 'all_full_retention_reproduce_generate': True, 'all_argmax_agree_full_vs_split': True, 'max_abs_logit_diff_full_vs_split': 0.09375, 'max_abs_logit_diff_evicted_vs_masked': 0.1171875, 'max_scoring_rel_err': 0.00024197270977310836}
+===== stage c_eval  (t=111s)
+  C eval 10/180 (43s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}
+  C eval 20/180 (86s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}
+  C eval 30/180 (130s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}
+  C eval 40/180 (173s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}
+  C eval 50/180 (216s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}
+  C eval 60/180 (260s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}
+  C eval 70/180 (304s) last: {'fp16_full': True, 'evict_sink_recent': True, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}
+  C eval 80/180 (347s) last: {'fp16_full': True, 'evict_sink_recent': True, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}
+  C eval 90/180 (391s) last: {'fp16_full': True, 'evict_sink_recent': True, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}
+  C eval 100/180 (468s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}
+  C eval 110/180 (546s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}
+  C eval 120/180 (623s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}
+  C eval 130/180 (700s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}
+  C eval 140/180 (777s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}
+  C eval 150/180 (854s) last: {'fp16_full': True, 'evict_sink_recent': False, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}
+  C eval 160/180 (932s) last: {'fp16_full': True, 'evict_sink_recent': True, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}
+  C eval 170/180 (1009s) last: {'fp16_full': True, 'evict_sink_recent': True, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}
+  C eval 180/180 (1086s) last: {'fp16_full': True, 'evict_sink_recent': True, 'evict_question': True, 'int4_tokenwise': False, 'int4_kivi': True, 'hybrid_int2': True}
+===== stage c5_bench  (t=1201s)
+  C5 KV-2048-start-0-00 batch 1 done
+  C5 KV-2048-start-0-00 batch 8 done
+  C5 KV-4096-start-0-00 batch 1 done
+  C5 KV-4096-start-0-00 batch 8 done
+all requested stages finished in 1248s
+===== stage analysis  (t=0s)
+analysis written to /kaggle/working/results/task2/tables and /kaggle/working/results/task2/figures
+all requested stages finished in 15s
+===== stage c5_bench  (t=0s)
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795760355.659865     106 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+  C5 KV-4096-start-0-00 batch 8 done
+===== stage c_outlier  (t=84s)
+  outlier diagnostic KV-2048-start-0-00 done
+  outlier diagnostic KV-2048-start-2-00 done
+  outlier diagnostic KV-2048-start-8-00 done
+  outlier diagnostic KV-2048-middle-0-00 done
+  outlier diagnostic KV-2048-middle-2-00 done
+  outlier diagnostic KV-2048-middle-8-00 done
+  outlier diagnostic KV-2048-end-0-00 done
+  outlier diagnostic KV-2048-end-2-00 done
+  outlier diagnostic KV-2048-end-8-00 done
+  outlier diagnostic KV-4096-start-0-00 done
+  outlier diagnostic KV-4096-start-2-00 done
+  outlier diagnostic KV-4096-start-8-00 done
+  outlier diagnostic KV-4096-middle-0-00 done
+  outlier diagnostic KV-4096-middle-2-00 done
+  outlier diagnostic KV-4096-middle-8-00 done
+  outlier diagnostic KV-4096-end-0-00 done
+  outlier diagnostic KV-4096-end-2-00 done
+  outlier diagnostic KV-4096-end-8-00 done
+===== stage b3_select  (t=140s)
+  trained b3_hybrid_l1w16_mixed_K16_s6304: dev acc 0.065  36.0 ms/update  (167s)
+  trained b3_hybrid_l2w16_mixed_K16_s6304: dev acc 0.061  30.1 ms/update  (139s)
+===== stage b3_train  (t=552s)
+  trained b3_hybrid_l1w16_mixed_K16_s6305: dev acc 0.058  36.0 ms/update  (167s)
+  trained b3_hybrid_l1w16_mixed_K16_s6306: dev acc 0.062  36.0 ms/update  (167s)
+all requested stages finished in 1109s
+===== stage analysis  (t=0s)
+analysis written to /kaggle/working/results/task2/tables and /kaggle/working/results/task2/figures
+all requested stages finished in 18s

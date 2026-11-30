@@ -1,0 +1,8 @@
+check,p_value,rejected,all_lengths_equal_cap,one_token_rounds,acceptance,full_accept_rounds,rounds,n_categories,eos_terminated
+gamma=1,0.6061848217988853,False,,,,,,,
+gamma=3,0.3302128054835087,False,,,,,,,
+gamma=5,0.15071721194006082,False,,,,,,,
+"cap=2,gamma=4 (final-token truncation)",0.8936206168657168,False,True,,,,,,
+"cap=4,gamma=2 (one-token rounds)",0.5007358618217941,False,,12499,,,,,
+"draft == target (fully accepted rounds, bonus path)",0.43221598263310773,False,,,1.0,20000,20000,,
+"EOS symbol (sequences stop at EOS, cap 4)",0.15427981994411338,False,,,,,,121,0.48235

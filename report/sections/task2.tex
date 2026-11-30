@@ -1,0 +1,56 @@
+\section{Task 2: Exact attention, restricted attention and KV-cache memory}
+\label{sec:t2}
+\paragraph{Setup.}
+Part~A compares explicit dense attention, our tiled online-softmax version and PyTorch SDPA on random tensors with $L$ from 256 to 8,192 (\TbAReps timed repetitions). Part~B trains two-layer models (\TbParams parameters) on multi-query associative recall (MQAR) \citep{arora2024zoology} for 4,500 updates with three seeds. Only the attention type changes between models. Part~C compresses the FP16 KV cache of Qwen2.5-1.5B-Instruct on 180 retrieval prompts with 2,048 and 4,096 token contexts. Every policy gets the same byte budget, equal to the size of the INT4 channel-K/token-V cache (\TcBudgetMB\,MB against \TcFullMB\,MB in FP16), and the question is answered from the compressed cache (Appendix~\ref{app:t2}).
+
+\paragraph{Exact attention kernels agree but only memory-efficient SDPA is cheap on the T4}
+All three attention methods use causal attention and produce nearly identical outputs and gradients at $L{=}8192$. Errors remain at rounding level: at most \TbErrDenseH and \TbErrDqDenseH in FP16, and \TbErrDqSdpaF in FP32 (Fig.~\ref{fig:a_t2attn}). On the T4, SDPA \citep{pytorch_sdpa} cannot use FlashAttention or cuDNN and falls back to its memory-efficient kernel (Table~\ref{tab:a_backends}) which needs \TbFbSdpaHEight\,ms and \TbFbMemSdpaHEight\,MiB for a forward and backward pass at $L{=}8192$ against \TbFbDenseHEight\,ms and \TbFbMemDenseHEight\,MiB for explicit dense attention. Our tiled version needs only \TbFwdMemTiledHEight\,MiB in the forward pass, but it is \TbTiledOverSdpaFb times slower than SDPA because it loops in Python and its autograd backward stores every tile (\TbFbMemTiledHEight\,MiB). Saving memory in training needs a fused backward that recomputes tiles, as in FlashAttention \citep{dao2022flashattention}.
+
+\begin{table}[h]
+\centering\scriptsize
+\caption{MQAR test accuracy at the trained $K$ (1,024 sequences per setting, mean\,$\pm$\,sd over 3 seeds and each seed's value). Chance is $1/64$ over labels and $1/K$ over the values in the sequence. The last columns compare theoretical cost at $T{=}256$ with measured training cost (window and dilated run as masked dense SDPA).}
+\label{tab:t2mqar}
+\adjustbox{max width=\textwidth}{\input{tables/t2_mqar}}
+\end{table}
+
+\paragraph{The window fails beyond its reach, but restricted models also fail to learn}
+Dense attention solves every setting (Table~\ref{tab:t2mqar}). A window of $W{=}64$ trained on near queries is at chance on far ones (\TbAccWinNearFar) as expected, because two layers can only look \TbSpanWin tokens back. Applying the same window to the trained dense model at test time gives the same result (\TbIsoMix vs.\ \TbAccWinNearMixed), so here the limit is reach. The window trained on mixed queries is more surprising: it also fails on the near queries it can reach (\TbAccWinMixNear, about $1/K$), and its loss never even falls to the $\ln 16$ plateau (Fig.~\ref{fig:t2mqar}b), a failure to learn rather than of reach. Local+dilated attention fails in the same way (\TbAccDilMixed at $K{=}16$) although it can reach every position (Table~\ref{tab:a_mqar_extra}). No global tokens were used. Linear attention solves $K{=}4$ and 8, but at $K{=}16$ its three seeds end at \TbTestLinA, \TbTestLinB and \TbTestLinC. The training curves show why. All three seeds first get stuck at a loss of $\ln 16{=}$\TbLnSixteen, where the model picks one of the 16 values in the context without linking it to its key. Two seeds later escape suddenly, near updates \TbEscapeLinB and \TbEscapeLinC, and once they do, accuracy no longer depends on distance (Fig.~\ref{fig:t2mqar}c). This agrees with Zoology \citep{arora2024zoology} that fixed-state models find recall harder as the number of pairs grows. However, one seed reaches \TbTestLinB with the same \TbStateLin-byte state \citep{katharopoulos2020transformers}, so optimisation matters here as much as capacity. The savings on paper do not show up either: the window computes \TbPairsWin of the \TbPairsDense softmax pairs but is slower per update (\TbMsUpdWin vs.\ \TbMsUpdDense\,ms).
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{figures/t2_mqar.pdf}
+\caption{MQAR results for every seed. (a)~Development accuracy on $K{=}16$ mixed queries. (b)~Training loss: linear seeds escape the $\ln 16$ plateau at different times, B3 seeds never do, and the mixed data window never reaches it. (c)~Test accuracy by distance and number of pairs (seed mean, training $K$ in each row name).}
+\label{fig:t2mqar}
+\end{figure}
+
+\paragraph{Pre-registered hybrid failed all five predictions}
+The plateau suggested a fix: if linear heads are slow to link a key to its value, a few exact softmax heads over a short window might supply that link. Before training it, five predictions and a rule for failure were written down (Table~\ref{tab:a_b3}). In each block, $h_\text{loc}$ heads use softmax over the last 16 tokens and the rest stay linear with the same number of parameters and a slightly smaller state than the linear model (\TbStateHyb vs.\ \TbStateLin bytes per layer). Development data chose $h_\text{loc}{=}1$. All three seeds stayed at $1/K$ (\TbBthreeMin--\TbBthreeMax) so none of the five predictions held (\TbBthreePass/5) and the hybrid is \TbBsHybLin\,pp [\TbBsHybLinLo, \TbBsHybLinHi] worse than linear attention. To keep the state equal, the hybrid had to give up one of its four linear heads and the plateau remained. This suggests that the bottleneck is the shared state or the optimisation, not the key-to-value step.
+
+\begin{table}[h]
+\centering\scriptsize
+\caption{KV-cache compression at the same INT4 byte budget (180 prompts, greedy). NLL is for the reference answer. KL compares each policy with FP16 at the first token and over the answer; evidence is the share of gold evidence kept in FP16; bytes is the packed share of FP16; the last columns are key and value reconstruction errors. Bottom: paired bootstrap differences over prompts.}
+\label{tab:t2kv}
+\adjustbox{max width=\textwidth}{\input{tables/t2_kv}}
+\end{table}
+
+\paragraph{Keeping key channels intact matters more than the number of bytes}
+The FP16 reference passes every cache check (Table~\ref{tab:a_c1}) and answers all \TcN prompts correctly so every error in Table~\ref{tab:t2kv} comes from compression. With the same number of bytes, quantizing keys per channel, as in KIVI \citep{liu2024kivi}, keeps \TcCorrectKivi/\TcN answers correct, while quantizing them per token keeps \TcCorrectTok/\TcN. A diagnostic run afterwards shows why (Fig.~\ref{fig:t2kv}b,c). After RoPE, a few key channels are much larger than the rest with a maximum \TcKTopMedMedian times the median channel against \TcVTopMedMedian for values. A per-token group has to stretch its scale to fit the outlier, so the small channels lose their precision, the key error grows \TcKErrRatio times and the model outputs filler words (Table~\ref{tab:a_kvqual}). This is the same pattern that motivated KIVI.
+For eviction, keeping the attention sink and the most recent tokens scores \TcAccSink\%, which is exactly the prompts whose evidence sits at the end (Fig.~\ref{fig:t2kv}a). It fails elsewhere, for example with a wrong code (Table~\ref{tab:a_kvqual}). Question-aware eviction matches FP16 (\TcAccQuest\%, keeping \TcEvidQuest\% of the evidence) and is \TcBsAccQuestSink\,pp [\TcBsAccQuestSinkLo, \TcBsAccQuestSinkHi] better than sink plus recent. However, this is an optimistic upper bound because the real question is already in the cache when it is compressed. For questions that arrive later, sink and recent or H2O \citep{zhang2023h2o} is the fair comparison. Our scorer is also a simplified SnapKV \citep{li2024snapkv} with one ranking for all heads and layers, and layer-wise budgets as in PyramidKV \citep{cai2024pyramidkv} were not tested. The FP16+INT2 hybrid scores \TcAccHyb\%, not significantly different from question-aware eviction (\TcBsAccHybQuest\,pp [\TcBsAccHybQuestLo, \TcBsAccHybQuestHi]). Where accuracies tie, answer NLL still separates the methods: channel-wise INT4 matches question-aware eviction on accuracy but has a higher NLL (\TcBsNLLKiviQuest [\TcBsNLLKiviQuestLo, \TcBsNLLKiviQuestHi]).
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{figures/t2_kv.pdf}
+\caption{(a)~Exact match by context length, evidence position and number of distractors at the same INT4 budget. (b,c)~Diagnostic on the first prompt of each of the 18 cells, chosen before running. The key outlier channels make token-wise INT4 key error much larger than channel-wise.}
+\label{fig:t2kv}
+\end{figure}
+
+\paragraph{Cost and limits.}
+The packed savings do not reach GPU memory. Eviction happens after a full FP16 prefill, so the prefill peak (\TcPrefillPeakFour\,MiB at 4,096 tokens) is unchanged. Quantized entries are turned back into FP16 before attention, so channel-wise INT4 packs \TcPackedKiviFour\,MB but holds \TcWorkKiviFour\,MB and peaks at \TcPeakKiviFour\,MiB, like FP16 (\TcPeakFullFour\,MiB; Table~\ref{tab:t2sys}). Compression also adds time: scoring takes \TcScoreQuestFour\,ms, packing \TcCompressKiviFour\,ms, and an unpack-then-decode step is \TcSlowKiviFourOne--\TcSlowKiviFourEight times slower than an FP16 step.
+
+\begin{table}[h]
+\centering\scriptsize
+\caption{Top: systems cost of each policy over the 90 prompts with 4,096-token contexts (working cache: FP16 data held on the GPU). Bottom: codec benchmark (10 warmed repetitions), unpack plus decode step against an FP16 step. $^\ddagger$Copied batch-1 prefill after the direct batch-8 prefill ran out of memory. Other layouts: Table~\ref{tab:a_codec}.}
+\label{tab:t2sys}
+\input{tables/t2_sys}\\[2pt]
+\adjustbox{max width=\textwidth}{\input{tables/t2_codec}}
+\end{table}

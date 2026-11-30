@@ -1,0 +1,27 @@
+{
+ "wall_s": {
+  "teacher_generation_math": 274.0449664529997,
+  "teacher_generation_short": 193.4883671839998
+ },
+ "total_wall_s": 467.5333336369995,
+ "responses": 4100,
+ "tokens": {
+  "math": 91031,
+  "short": 53655
+ },
+ "eos_terminated": 2836,
+ "batch": {
+  "math": 16,
+  "short": 32
+ },
+ "shared_by": [
+  "offpolicy_s6304",
+  "offpolicy_s6305"
+ ],
+ "samples_per_prompt": {
+  "math": 1,
+  "short": 12
+ },
+ "distinct_sequences_short": 2316,
+ "note": "POOL_SAMPLES distinct teacher draws per pool prompt (seed = stable_seed(pool, id, k)); per-row seeded sampling in left-padded batches; the v-th off-policy visit of a prompt uses sample v mod K"
+}

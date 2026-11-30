@@ -1,0 +1,50 @@
+\section{Task 3: Draft distillation and exact speculative decoding}
+\label{sec:t3}
+\paragraph{Setup.}
+The Qwen2.5-0.5B-Instruct draft is distilled towards the Qwen2.5-1.5B-Instruct target with a LoRA adapter \citep{hu2022lora} ($r{=}8$, \TcAdapterParams parameters) and a forward-KL loss \citep{agarwal2024gkd,zhou2024distillspec}. Off-policy and on-policy distillation differ only in their training text: off-policy uses a fixed pool of teacher answers, while on-policy samples fresh answers from the current draft. Every run sees exactly \TcScoredMath maths and \TcScoredShort short-form teacher-scored tokens, each method uses seeds 6304 and 6305, and the final checkpoint is used. Speculative decoding is tested on 120 prompts (60 GSM8K problems, 30 familiar and 30 new extraction templates) at temperature 1, with $\gamma{=}2$ or 4 proposed tokens, a 64-token cap and two repetitions (Appendix~\ref{app:t3}).
+
+\begin{table}[h]
+\centering\scriptsize
+\caption{Top: sampler checks on a 3 symbol Markov model, comparing length-3 sequence counts with exact probabilities (\TcChiN sequences; smallest expected count \TcChiMinExp). The fixed-seed test was planned in advance and is reported as it came out. Enumeration is exact. Bottom: cost of each distillation run (seconds) for the same number of teacher scored tokens; the teacher pool is shared by both off-policy runs.}
+\label{tab:t3checks}
+\input{tables/t3_sampler}\\[2pt]
+\adjustbox{max width=\textwidth}{\input{tables/t3_distill}}
+\end{table}
+
+\paragraph{The sampler is exact even though one planned test rejected it}
+On a small Markov model where every probability is known, the planned fixed-seed $\chi^2$ test passes at $\gamma{=}2$ ($p{=}$\TcChiPCorTwo) but rejects the correct sampler at $\gamma{=}4$ ($p{=}$\TcChiPCorFour; Table~\ref{tab:t3checks}). However, at length 3 the cap allows only two proposals in the first round, so both settings take the same steps and differ only in their random numbers. Exact enumeration of every branch is more convincing as it matches the target probabilities to \TcEnumFourThree at length 3 and \TcEnumFourFive at length 5, while a broken sampler (residual replaced by $p$) is off by \TcEnumNegFourThree. Other $\gamma$ values, the bonus token, EOS and the length cap are never rejected either (smallest $p{=}$\TcEdgeMinP). Afterwards, \TcExtraSeeds further seeds gave no rejection (pooled $p{=}$\TcPooledP; Fig.~\ref{fig:a_markov}), so the planned rejection looks like chance. On the real models, rolling the cache back changes the logits by at most \TcRollMax, and samples from the target alone and from speculative decoding look the same (sign-flip $p{=}$\TcConsEntExs), while the original draft's samples differ ($p{=}$\TcConsEntOdr).
+
+\begin{table}[h]
+\centering\scriptsize
+\caption{How closely each draft matches the target (TV, forward and reverse KL) on the shared prefix banks, using the same prefixes for every draft ("own" = the student's own answers). Right: standalone accuracy with the fixed extractor (temperature 1, 2 repetitions; \TcQNOrigMath maths and \TcQNFam extraction answers). Bottom: paired bootstrap differences over prompts; negative values favour the first draft.}
+\label{tab:t3align}
+\adjustbox{max width=\textwidth}{\input{tables/t3_align}}\\[2pt]
+\adjustbox{max width=\textwidth}{\input{tables/t3_align_ci}}
+\end{table}
+
+\paragraph{Distillation only helps on familiar templates and on-policy never beats off-policy}
+Off-policy distillation moves the draft only slightly towards the target. On the teacher's answers, it lowers TV from \TcAlTvTeaOrigS to \TcAlTvTeaOffAS and \TcAlTvTeaOffBS (\TcAbTvOffOrigTeaS [\TcAbTvOffOrigTeaSLo, \TcAbTvOffOrigTeaSHi]), while the on-policy change is not significant (Table~\ref{tab:t3align}). Almost all of this gain comes from the start of familiar-template answers, where TV falls from \TcBdTvFamAOrig to \TcBdTvFamAOff. There is little change on maths and none on new templates or late positions, where the on-policy drafts are even slightly worse than the original (Fig.~\ref{fig:t3cost}a, Fig.~\ref{fig:a_t3align}). So the draft only improves on text like its training data, the problem that online speculative decoding addresses \citep{liu2024online}.
+The off-policy drafts are closer to the target on every shared bank (\TcAbTvOffOnTeaS [\TcAbTvOffOnTeaSLo, \TcAbTvOffOnTeaSHi] on the teacher bank), and even on the on-policy drafts' own answers (\TcXeOnA [\TcXeOnALo, \TcXeOnAHi]), with a gap larger than the difference between seeds (Table~\ref{tab:a_align_seeds}). This goes against what GKD and DistillSpec lead us to expect \citep{agarwal2024gkd,zhou2024distillspec}. Possible but untested reasons are the short training (\TcUpdOffA updates), short answers (about \TcLenShortOffA tokens) that leave little room for mistakes to build up, a draft that already starts close to the target (expected acceptance \TcAlEaTeaOrigS), and forward KL. Bank-predicted acceptance matches the measured value on maths (\TcExpOrigMath vs.\ \TcMeasOrigMathFour) but is too high on new templates (\TcExpOffAShift vs.\ \TcMeasOffAShiftFour; Table~\ref{tab:a_workload}).
+
+\begin{table}[h]
+\centering\scriptsize
+\caption{Speculative decoding (120 prompts, 2 reps, 64-token cap). $\alpha$: accepted/examined proposals. $\hat S_\gamma$: predicted from step costs; measured $S_\gamma$: per-token speedup over same-block target-only decoding, with 95\% CI (decode-only excludes prefill). Break-even: $\hat S_\gamma{=}1$. Peak memory: \TcSpecPeakOrigTwo--\TcSpecPeakOffBFour\,MiB (target: \TcTgtPeak).}
+\label{tab:t3spec}
+\adjustbox{max width=\textwidth}{\input{tables/t3_spec}}
+\end{table}
+
+\paragraph{No draft speeds up decoding on the T4}
+Speedup is measured per token against a target-only run timed in the same block. We switched to this definition after the second Kaggle run, because the two modes can stop at different lengths (\TcEosMin--\TcEosMax\% of outputs end with EOS and the rest hit the cap), which makes a wall-time ratio unfair, and the drafts had been timed in different sessions. Every draft is slower than plain decoding, with speedups of \TcSMinTwo--\TcSMaxTwo at $\gamma{=}2$ and \TcSMinFour--\TcSMaxFour at $\gamma{=}4$, all with CIs below 1 (Table~\ref{tab:t3spec}). The cost model of \citet{leviathan2023fast} explains why. At batch size 1, both models are limited by latency rather than computation, so although the draft has a third of the target's parameters, one draft step costs \TcCostA of a target step, and checking the proposals costs about one target step ($v_4{=}$\TcVFourA). Breaking even would need an acceptance above \TcBreakTwo at $\gamma{=}2$ or \TcBreakFour at $\gamma{=}4$, higher than every measured value (\TcAlphaMinTwo--\TcAlphaMaxFour; Fig.~\ref{fig:t3cost}c), and the draft's proposals alone take \TcDraftShareMinTwo--\TcDraftShareMaxFour\% of the time (Fig.~\ref{fig:t3cost}b). Even with every proposal accepted, the model allows at most \TcSPerfTwo times at $\gamma{=}2$ and \TcSPerfFour times at $\gamma{=}4$, so there is little room to gain. No draft is significantly faster than another (on$-$off, $\gamma{=}2$: \TcDSOnOffATwo [\TcDSOnOffATwoLo, \TcDSOnOffATwoHi]).
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{figures/t3_cost.pdf}
+\caption{(a)~TV change vs.\ the original draft (teacher bank; lower is better). (b)~Time per output token by part (240 runs/bar; black: target-only). (c)~Speedup (95\% CI) vs.\ the cost model; dotted: break-even.}
+\label{fig:t3cost}
+\end{figure}
+
+\paragraph{The distilled drafts get worse at maths on their own}
+Every distilled draft is worse at maths: GSM8K accuracy falls from \TcQOrigMath\% to \TcQOnAMath--\TcQOffBMath\%, but only the on-policy 6304 drop is significant (\TcQbOnAMath\,pp [\TcQbOnAMathLo, \TcQbOnAMathHi]). Familiar-template accuracy rises by \TcQbOffAFam to \TcQbOffBFam\,pp, so being closer to the target does not make the draft a better model. Extraction scores are low even for the target (\TcQTgtFam\%), although a lenient post-hoc check finds the answer in \TcQGoldTgtFam\% of its outputs (Tables~\ref{tab:a_quality},~\ref{tab:a_t3qual}).
+
+\paragraph{Cost and limits.}
+Equal teacher tokens do not mean equal work. On-policy training loses one update per seed due to FP16 overflow and takes \TcOnOffWall times as long as off-policy, mostly from sampling the student, and still \TcOnOffTotal times as long when the shared teacher pool is counted (Fig.~\ref{fig:a_distill}). Since every draft is slower than plain decoding, distillation never pays for itself, and even against the original draft the best case needs \TcBreakReqOffBFour requests and rests on a speedup difference whose CI includes zero (Table~\ref{tab:a_amort}). The LoRA weights must also be merged (unmerged step \TcUnmergedStep\,ms vs.\ \TcMergedStep\,ms), which changes the logits by at most \TcMergeMaxAll and keeps at least \TcMergeAgreeMin\% of greedy tokens the same.

@@ -1,0 +1,230 @@
+[
+ {
+  "row": 0,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_offset_alignment.csv",
+     "m": {
+      "config": "dilated_mixed_K4"
+     },
+     "c": "valdist_mod4=0 (dist>=64)"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.401"
+ },
+ {
+  "row": 0,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_offset_alignment.csv",
+     "m": {
+      "config": "dilated_mixed_K4"
+     },
+     "c": "valdist_mod4=1 (dist>=64)"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.415"
+ },
+ {
+  "row": 0,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_offset_alignment.csv",
+     "m": {
+      "config": "dilated_mixed_K4"
+     },
+     "c": "valdist_mod4=2 (dist>=64)"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.265"
+ },
+ {
+  "row": 0,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_offset_alignment.csv",
+     "m": {
+      "config": "dilated_mixed_K4"
+     },
+     "c": "valdist_mod4=3 (dist>=64)"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.357"
+ },
+ {
+  "row": 1,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_offset_alignment.csv",
+     "m": {
+      "config": "dilated_mixed_K16"
+     },
+     "c": "valdist_mod4=0 (dist>=64)"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.063"
+ },
+ {
+  "row": 1,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_offset_alignment.csv",
+     "m": {
+      "config": "dilated_mixed_K16"
+     },
+     "c": "valdist_mod4=1 (dist>=64)"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.061"
+ },
+ {
+  "row": 1,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_offset_alignment.csv",
+     "m": {
+      "config": "dilated_mixed_K16"
+     },
+     "c": "valdist_mod4=2 (dist>=64)"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.061"
+ },
+ {
+  "row": 1,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_offset_alignment.csv",
+     "m": {
+      "config": "dilated_mixed_K16"
+     },
+     "c": "valdist_mod4=3 (dist>=64)"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.063"
+ },
+ {
+  "row": 2,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_offset_alignment.csv",
+     "m": {
+      "config": "dense_mixed_K16"
+     },
+     "c": "valdist_mod4=0 (dist>=64)"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.000"
+ },
+ {
+  "row": 2,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_offset_alignment.csv",
+     "m": {
+      "config": "dense_mixed_K16"
+     },
+     "c": "valdist_mod4=1 (dist>=64)"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.000"
+ },
+ {
+  "row": 2,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_offset_alignment.csv",
+     "m": {
+      "config": "dense_mixed_K16"
+     },
+     "c": "valdist_mod4=2 (dist>=64)"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.000"
+ },
+ {
+  "row": 2,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partB_offset_alignment.csv",
+     "m": {
+      "config": "dense_mixed_K16"
+     },
+     "c": "valdist_mod4=3 (dist>=64)"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.000"
+ }
+]

@@ -1,0 +1,691 @@
+[
+ {
+  "row": 0,
+  "col": 1,
+  "tmpl": "{0} [{1},{2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "offpolicy - onpolicy",
+      "metric": "tv"
+     },
+     "c": "estimate"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "offpolicy - onpolicy",
+      "metric": "tv"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "offpolicy - onpolicy",
+      "metric": "tv"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.005 [\\ensuremath{-}0.007,\\ensuremath{-}0.004]"
+ },
+ {
+  "row": 0,
+  "col": 2,
+  "tmpl": "{0} [{1},{2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "65-192",
+      "workload": "all",
+      "comparison": "offpolicy - onpolicy",
+      "metric": "tv"
+     },
+     "c": "estimate"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "65-192",
+      "workload": "all",
+      "comparison": "offpolicy - onpolicy",
+      "metric": "tv"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "65-192",
+      "workload": "all",
+      "comparison": "offpolicy - onpolicy",
+      "metric": "tv"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.007 [\\ensuremath{-}0.009,\\ensuremath{-}0.005]"
+ },
+ {
+  "row": 0,
+  "col": 3,
+  "tmpl": "{0} [{1},{2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "original_draft",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "offpolicy - onpolicy",
+      "metric": "tv"
+     },
+     "c": "estimate"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "original_draft",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "offpolicy - onpolicy",
+      "metric": "tv"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "original_draft",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "offpolicy - onpolicy",
+      "metric": "tv"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.004 [\\ensuremath{-}0.006,\\ensuremath{-}0.003]"
+ },
+ {
+  "row": 0,
+  "col": 4,
+  "tmpl": "{0} [{1},{2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "exact_spec_original_gamma4",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "offpolicy - onpolicy",
+      "metric": "tv"
+     },
+     "c": "estimate"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "exact_spec_original_gamma4",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "offpolicy - onpolicy",
+      "metric": "tv"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "exact_spec_original_gamma4",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "offpolicy - onpolicy",
+      "metric": "tv"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.004 [\\ensuremath{-}0.005,\\ensuremath{-}0.003]"
+ },
+ {
+  "row": 0,
+  "col": 5,
+  "tmpl": "{0} [{1},{2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "offpolicy - onpolicy",
+      "metric": "rkl"
+     },
+     "c": "estimate"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "offpolicy - onpolicy",
+      "metric": "rkl"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "offpolicy - onpolicy",
+      "metric": "rkl"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.024 [\\ensuremath{-}0.031,\\ensuremath{-}0.017]"
+ },
+ {
+  "row": 1,
+  "col": 1,
+  "tmpl": "{0} [{1},{2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "offpolicy - original",
+      "metric": "tv"
+     },
+     "c": "estimate"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "offpolicy - original",
+      "metric": "tv"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "offpolicy - original",
+      "metric": "tv"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.010 [\\ensuremath{-}0.016,\\ensuremath{-}0.005]"
+ },
+ {
+  "row": 1,
+  "col": 2,
+  "tmpl": "{0} [{1},{2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "65-192",
+      "workload": "all",
+      "comparison": "offpolicy - original",
+      "metric": "tv"
+     },
+     "c": "estimate"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "65-192",
+      "workload": "all",
+      "comparison": "offpolicy - original",
+      "metric": "tv"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "65-192",
+      "workload": "all",
+      "comparison": "offpolicy - original",
+      "metric": "tv"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "+0.002 [+0.000,+0.005]"
+ },
+ {
+  "row": 1,
+  "col": 3,
+  "tmpl": "{0} [{1},{2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "original_draft",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "offpolicy - original",
+      "metric": "tv"
+     },
+     "c": "estimate"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "original_draft",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "offpolicy - original",
+      "metric": "tv"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "original_draft",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "offpolicy - original",
+      "metric": "tv"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.011 [\\ensuremath{-}0.016,\\ensuremath{-}0.007]"
+ },
+ {
+  "row": 1,
+  "col": 4,
+  "tmpl": "{0} [{1},{2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "exact_spec_original_gamma4",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "offpolicy - original",
+      "metric": "tv"
+     },
+     "c": "estimate"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "exact_spec_original_gamma4",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "offpolicy - original",
+      "metric": "tv"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "exact_spec_original_gamma4",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "offpolicy - original",
+      "metric": "tv"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.011 [\\ensuremath{-}0.016,\\ensuremath{-}0.006]"
+ },
+ {
+  "row": 2,
+  "col": 1,
+  "tmpl": "{0} [{1},{2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "onpolicy - original",
+      "metric": "tv"
+     },
+     "c": "estimate"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "onpolicy - original",
+      "metric": "tv"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "onpolicy - original",
+      "metric": "tv"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.005 [\\ensuremath{-}0.011,+0.000]"
+ },
+ {
+  "row": 2,
+  "col": 2,
+  "tmpl": "{0} [{1},{2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "65-192",
+      "workload": "all",
+      "comparison": "onpolicy - original",
+      "metric": "tv"
+     },
+     "c": "estimate"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "65-192",
+      "workload": "all",
+      "comparison": "onpolicy - original",
+      "metric": "tv"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "65-192",
+      "workload": "all",
+      "comparison": "onpolicy - original",
+      "metric": "tv"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "+0.009 [+0.006,+0.012]"
+ },
+ {
+  "row": 2,
+  "col": 3,
+  "tmpl": "{0} [{1},{2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "original_draft",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "onpolicy - original",
+      "metric": "tv"
+     },
+     "c": "estimate"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "original_draft",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "onpolicy - original",
+      "metric": "tv"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "original_draft",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "onpolicy - original",
+      "metric": "tv"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.007 [\\ensuremath{-}0.012,\\ensuremath{-}0.003]"
+ },
+ {
+  "row": 2,
+  "col": 4,
+  "tmpl": "{0} [{1},{2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "exact_spec_original_gamma4",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "onpolicy - original",
+      "metric": "tv"
+     },
+     "c": "estimate"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "exact_spec_original_gamma4",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "onpolicy - original",
+      "metric": "tv"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "s3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_bootstrap.csv",
+     "m": {
+      "bank": "exact_spec_original_gamma4",
+      "positions": "1-64",
+      "workload": "all",
+      "comparison": "onpolicy - original",
+      "metric": "tv"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.007 [\\ensuremath{-}0.013,\\ensuremath{-}0.002]"
+ }
+]

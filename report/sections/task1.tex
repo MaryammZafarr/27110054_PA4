@@ -1,0 +1,54 @@
+\section{Task 1: Pruning and quantizing Qwen2.5-1.5B}
+\label{sec:t1}
+\paragraph{Setup.}
+Every condition starts from a fresh FP16 copy of Qwen2.5-1.5B and compresses the same \TaEligMatrices projections (\TaEligParams weights), using 128 C4 calibration sequences. P3 and Q3 settings are selected on 32 separate development sequences. Perplexity is measured on $N{=}$\TaN tokens of WikiText-2 and C4 in separate 512 token windows. HellaSwag is evaluated using acc\_norm. All quantizers use asymmetric round-to-nearest (RTN) with groups of 128. Q2 adds an AWQ-style scale search, and Q3 picks 2, 3, 4 or 8 bits per projection within Q2's exact byte budget (Appendix~\ref{app:t1}).
+
+\begin{table}[h]
+\centering\scriptsize
+\caption{All Task~1 conditions are compared with FP16. Bits/w reports packed size per eligible weight, including metadata (50\% sparsity costs 9 bits: 1 mask bit plus 16 bits per non-zero weight). acc\_n is HellaSwag acc\_norm (\%); the 512 column uses the same examples for every row. $\Delta$ is the paired change from FP16 ($^\dagger$: 2,000 examples, otherwise 512). $^\ast$INT2 is a probe. Model sizes in MB are reported in Fig.~\ref{fig:t1trade}, Table~\ref{tab:a_res}.}
+\label{tab:t1}
+\input{tables/t1_summary}
+\end{table}
+
+\paragraph{Wanda beats magnitude pruning because of activation outliers not because it removes different weights}
+At 50\% sparsity, Wanda reaches a WikiText-2 perplexity of \TaWikiPPLWanH while magnitude pruning reaches \TaWikiPPLMagH, and Wanda is also \TaBsHsWanHMagH\,pp [\TaBsHsLoWanHMagH, \TaBsHsHiWanHMagH] better on HellaSwag (Tables~\ref{tab:t1},~\ref{tab:t1ci}). This is surprising because the two methods remove very similar weights (Jaccard overlap \TaJacH; Fig.~\ref{fig:a_t1extra}), so the difference must lie in the few weights both disagree on. Some input channels are far larger than the rest, up to \TaActDownMax times the median channel at the \texttt{down\_proj} input of block~\TaActDownMaxLayer. A small weight can still have a large effect when multiplied by one of these inputs, but magnitude pruning ignores this and removes it. As a result, its median calibration output error is \TaIsoRatioH times Wanda's, and is higher across all \TaEligMatrices matrices. This supports the main idea of Wanda \citep{sun2024wanda} that a weight's importance depends on its input as well as its own size. At 75\% both methods collapse (perplexity \TaWikiPPLWanT and \TaWikiPPLMagT) and their masks overlap even more (\TaJacT) probably because both are forced to remove weights that matter.
+
+\begin{table}[h]
+\centering\scriptsize
+\caption{Paired differences (candidate $-$ reference), 95\% bootstrap CIs over windows or examples ($n$).}
+\label{tab:t1ci}
+\adjustbox{max width=\textwidth}{\input{tables/t1_ci}}
+\end{table}
+
+\paragraph{Layer-wise sparsity rescues 75\% pruning but at 50\% it only improves perplexity}
+P3 gives each block its own sparsity between 0.10 and 0.85, with the same total number of zeros as P2. This helps most where uniform pruning struggles. At 75\% sparsity, P3 reduces perplexity by \TaBsWikiPtTWanT and improves HellaSwag by \TaBsHsPtTWanT\,pp [\TaBsHsLoPtTWanT, \TaBsHsHiPtTWanT], although perplexity remains high at \TaWikiPPLPtT. At 50\%, P3 lowers perplexity on both datasets but does not improve HellaSwag (\TaBsHsPtHWanH\,pp [\TaBsHsLoPtHWanH, \TaBsHsHiPtHWanH]). The NLL reduction of \TaBsWikiNLLPtHWanH nats across all tokens is too small to change the ranking of the four endings. The gains also hold on held-out data (Table~\ref{tab:t1ci}). At 75\%, however, the selected $\lambda$ reaches the edge of the search grid (\TaLambdaMax), suggesting that a wider search may yield better results.
+
+To find sensitive blocks, each block was pruned on its own and the rise in NLL was recorded, following the block-influence idea of \citet{men2025shortgpt}. Block~\TaIsoArgmaxH is most sensitive at 50\% sparsity, while block~\TaIsoArgmaxT is most sensitive at 75\% (Fig.~\ref{fig:t1alloc}a). P3 assigns these blocks the lowest sparsity (\TaPtHMin\% and \TaPtTMin\%, respectively)  while allowing sparsity to reach \TaPtTMax\% in the middle blocks at 75\% (Fig.~\ref{fig:t1alloc}b). Individual block tests do not capture interactions. At 50\%, the sum of the individual increases matches the joint increase (\TaIsoSumH vs.\ \TaJointH). At 75\%, the joint increase is \TaJointRatioT times their sum showing how errors accumulate across blocks, as targeted by block reconstruction \citep{li2021brecq}. Development data selected the Fisher-weighted error \citep{molchanov2019importance} at 50\% and the block NLL test at 75\%, with the OWL ratio \citep{yin2024owl} close behind (Table~\ref{tab:a_p3grid}). This is consistent with OWL's finding that uneven sparsity becomes more important at higher sparsity levels.
+
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{figures/t1_tradeoff.pdf}
+\caption{Quality vs.\ packed size (dotted: FP16): (a)~WikiText-2 perplexity, (b)~HellaSwag acc\_norm.}
+\label{fig:t1trade}
+\end{figure}
+
+\paragraph{2:4 structure costs far more than its sparsity suggests}
+At the same 50\% sparsity, the 2:4 pattern raises perplexity by \TaBsWikiNmWanH and lowers HellaSwag by \TaBsHsNmWanH\,pp [\TaBsHsLoNmWanH, \TaBsHsHiNmWanH] compared with unstructured Wanda. The pattern must remove two of every four neighbouring inputs even where the important weights sit together. Even so, 2:4 Wanda is still far better than unstructured magnitude pruning (perplexity \TaWikiPPLNm vs.\ \TaWikiPPLMagH), so choosing the right weights matters more than the pattern. SparseGPT \citep{frantar2023sparsegpt} or recovery training \citep{ma2023llmpruner} were not tested.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{figures/t1_alloc.pdf}
+\caption{Sensitivity on calibration data and the chosen settings. (a)~P3 sensitivity per block, scaled to 0--1. (b)~Block sparsities chosen on development data (allowed range shaded). (c)~Q3 sensitivity of each projection under AWQ INT3. (d)~Bits chosen at the INT3 budget (INT4: Fig.~\ref{fig:a_t1extra}).}
+\label{fig:t1alloc}
+\end{figure}
+
+\paragraph{AWQ helps most at 3 bits, and mixed precision adds a little more}
+AWQ-style scaling \citep{lin2024awq} reduces perplexity relative to plain RTN by \TaBsWikiAwqFourRtnFour at INT4 and \TaBsWikiAwqThreeRtnThree at INT3. However, HellaSwag improves only at INT3 (\TaBsHsAwqThreeRtnThree\,pp [\TaBsHsLoAwqThreeRtnThree, \TaBsHsHiAwqThreeRtnThree]). This is expected as INT4 already has small rounding steps, leaving less error for scaling to correct. Plain RTN performs best in only \TaAlphaZeroFour\% of groups, consistent with AWQ's finding that a few channels with large activations account for much of the quantization error. These are also the channels that help Wanda. A fixed prompt illustrates both effects: given ``The capital of France is'', 50\% Wanda and INT3 AWQ still produce ``Paris'', while 50\% magnitude pruning and INT3 RTN lose the fact (Tables~\ref{tab:a_t1qual},~\ref{tab:a_t1cont}). The implementation does not include AWQ's clipping search or fast kernels (Appendix~\ref{app:t1}).
+
+Mixed precision (Q3) provides a further modest improvement. At exactly Q2's packed budget, it reduces perplexity by \TaBsWikiQtFourAwqFour [\TaBsWikiLoQtFourAwqFour, \TaBsWikiHiQtFourAwqFour] at INT4 and by \TaBsWikiQtThreeAwqThree at INT3, without changing HellaSwag. As in HAWQ-V2 \citep{dong2020hawqv2}, bits are allocated where they reduce the most error per byte. Qwen2.5 shares its key and value heads across query heads, which makes these projections small, so assigning them nearly 8 bits (\TaQtFourK and \TaQtFourV on average) adds little to the total storage while the larger \texttt{gate} projection receives only \TaQtFourGate bits. SpQR \citep{dettmers2024spqr} and GPTQ \citep{frantar2023gptq}, which handle outliers and rounding error in other ways, were not tested.
+
+\paragraph{Cost and limits.}
+For the same storage, quantization beats pruning. Pruning has to store its mask, so 50\% sparsity still costs 9 bits per weight: 50\% Wanda needs \TaMBWanH\,MB and is worse than INT4 AWQ at \TaMBAwqFour\,MB, and even 75\% sparsity (\TaMBWanT\,MB) needs more than INT3 (\TaMBAwqThree\,MB). Compression itself is cheap (\TaCompRtnFour--\TaCompAwqEight\,s per model, plus \TaPtSelTime\,s and \TaQtSelTime\,s to choose the P3 and Q3 settings), but these are only savings on paper, because every condition still runs as dense FP16. Weight memory stays at \TaWeightMiB\,MiB, latency stays within a few percent of FP16, and quantized decoding is slightly slower (ratio \TaRatioDecAwqFour; Table~\ref{tab:a_res}). The higher Q2 evaluation peak (\TaPeakAwqFour vs.\ \TaPeakRtnFour\,MiB) is not caused by AWQ: two logit tensors used to check the folding were never freed (about \TaQtwoPeakExcess\,MiB).
+
+

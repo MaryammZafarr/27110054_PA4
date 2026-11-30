@@ -1,0 +1,1047 @@
+[
+ {
+  "row": 0,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "fp16"
+     },
+     "c": "packed_or_sparse_MB"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "3087"
+ },
+ {
+  "row": 0,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "fp16"
+     },
+     "c": "theoretical_storage_ratio"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.000"
+ },
+ {
+  "row": 0,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "fp16"
+     },
+     "c": "prefill_512_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "115.2"
+ },
+ {
+  "row": 0,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "fp16"
+     },
+     "c": "prefill_2048_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "735.8"
+ },
+ {
+  "row": 0,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "fp16"
+     },
+     "c": "decode64_ms_per_token"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "34.62"
+ },
+ {
+  "row": 0,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "fp16"
+     },
+     "c": "measured_decode_ratio"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.000"
+ },
+ {
+  "row": 0,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "fp16"
+     },
+     "c": "eval_peak_allocated_MiB"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "4,190"
+ },
+ {
+  "row": 1,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "p2_wanda_s50"
+     },
+     "c": "packed_or_sparse_MB"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "1941"
+ },
+ {
+  "row": 1,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "p2_wanda_s50"
+     },
+     "c": "theoretical_storage_ratio"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.629"
+ },
+ {
+  "row": 1,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "p2_wanda_s50"
+     },
+     "c": "prefill_512_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "113.9"
+ },
+ {
+  "row": 1,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "p2_wanda_s50"
+     },
+     "c": "prefill_2048_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "734.3"
+ },
+ {
+  "row": 1,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "p2_wanda_s50"
+     },
+     "c": "decode64_ms_per_token"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "35.72"
+ },
+ {
+  "row": 1,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "p2_wanda_s50"
+     },
+     "c": "measured_decode_ratio"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.032"
+ },
+ {
+  "row": 1,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "p2_wanda_s50"
+     },
+     "c": "eval_peak_allocated_MiB"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "4,190"
+ },
+ {
+  "row": 1,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "p2_wanda_s50"
+     },
+     "c": "compress_total_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "106"
+ },
+ {
+  "row": 2,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "p3_s50"
+     },
+     "c": "packed_or_sparse_MB"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "1941"
+ },
+ {
+  "row": 2,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "p3_s50"
+     },
+     "c": "theoretical_storage_ratio"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.629"
+ },
+ {
+  "row": 2,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "p3_s50"
+     },
+     "c": "prefill_512_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "114.3"
+ },
+ {
+  "row": 2,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "p3_s50"
+     },
+     "c": "prefill_2048_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "731.8"
+ },
+ {
+  "row": 2,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "p3_s50"
+     },
+     "c": "decode64_ms_per_token"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "35.99"
+ },
+ {
+  "row": 2,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "p3_s50"
+     },
+     "c": "measured_decode_ratio"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.040"
+ },
+ {
+  "row": 2,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "p3_s50"
+     },
+     "c": "eval_peak_allocated_MiB"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "4,190"
+ },
+ {
+  "row": 2,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "p3_s50"
+     },
+     "c": "compress_total_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "106"
+ },
+ {
+  "row": 3,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "p2_wanda_2of4"
+     },
+     "c": "packed_or_sparse_MB"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "1941"
+ },
+ {
+  "row": 3,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "p2_wanda_2of4"
+     },
+     "c": "theoretical_storage_ratio"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.629"
+ },
+ {
+  "row": 3,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "p2_wanda_2of4"
+     },
+     "c": "prefill_512_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "113.9"
+ },
+ {
+  "row": 3,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "p2_wanda_2of4"
+     },
+     "c": "prefill_2048_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "731.9"
+ },
+ {
+  "row": 3,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "p2_wanda_2of4"
+     },
+     "c": "decode64_ms_per_token"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "36.39"
+ },
+ {
+  "row": 3,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "p2_wanda_2of4"
+     },
+     "c": "measured_decode_ratio"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.051"
+ },
+ {
+  "row": 3,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "p2_wanda_2of4"
+     },
+     "c": "eval_peak_allocated_MiB"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "4,148"
+ },
+ {
+  "row": 3,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "p2_wanda_2of4"
+     },
+     "c": "compress_total_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "113"
+ },
+ {
+  "row": 4,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "q1_rtn_int4"
+     },
+     "c": "packed_or_sparse_MB"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "1148"
+ },
+ {
+  "row": 4,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "q1_rtn_int4"
+     },
+     "c": "theoretical_storage_ratio"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.372"
+ },
+ {
+  "row": 4,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "q1_rtn_int4"
+     },
+     "c": "prefill_512_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "116.1"
+ },
+ {
+  "row": 4,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "q1_rtn_int4"
+     },
+     "c": "prefill_2048_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "740.4"
+ },
+ {
+  "row": 4,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "q1_rtn_int4"
+     },
+     "c": "decode64_ms_per_token"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "37.64"
+ },
+ {
+  "row": 4,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "q1_rtn_int4"
+     },
+     "c": "measured_decode_ratio"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.087"
+ },
+ {
+  "row": 4,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "q1_rtn_int4"
+     },
+     "c": "eval_peak_allocated_MiB"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "4,190"
+ },
+ {
+  "row": 4,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "q1_rtn_int4"
+     },
+     "c": "compress_total_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "98"
+ },
+ {
+  "row": 5,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "q2_awq_int4"
+     },
+     "c": "packed_or_sparse_MB"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "1148"
+ },
+ {
+  "row": 5,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "q2_awq_int4"
+     },
+     "c": "theoretical_storage_ratio"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.372"
+ },
+ {
+  "row": 5,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "q2_awq_int4"
+     },
+     "c": "prefill_512_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "116.6"
+ },
+ {
+  "row": 5,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "q2_awq_int4"
+     },
+     "c": "prefill_2048_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "740.7"
+ },
+ {
+  "row": 5,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "q2_awq_int4"
+     },
+     "c": "decode64_ms_per_token"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "37.74"
+ },
+ {
+  "row": 5,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "q2_awq_int4"
+     },
+     "c": "measured_decode_ratio"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.090"
+ },
+ {
+  "row": 5,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "q2_awq_int4"
+     },
+     "c": "eval_peak_allocated_MiB"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "6,566"
+ },
+ {
+  "row": 5,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "q2_awq_int4"
+     },
+     "c": "compress_total_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "131"
+ },
+ {
+  "row": 6,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "q3_int4budget"
+     },
+     "c": "packed_or_sparse_MB"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "1148"
+ },
+ {
+  "row": 6,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "q3_int4budget"
+     },
+     "c": "theoretical_storage_ratio"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.372"
+ },
+ {
+  "row": 6,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "q3_int4budget"
+     },
+     "c": "prefill_512_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "115.3"
+ },
+ {
+  "row": 6,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "q3_int4budget"
+     },
+     "c": "prefill_2048_ms"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "741.0"
+ },
+ {
+  "row": 6,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "q3_int4budget"
+     },
+     "c": "decode64_ms_per_token"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "35.92"
+ },
+ {
+  "row": 6,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "q3_int4budget"
+     },
+     "c": "measured_decode_ratio"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.038"
+ },
+ {
+  "row": 6,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "q3_int4budget"
+     },
+     "c": "eval_peak_allocated_MiB"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "4,190"
+ },
+ {
+  "row": 6,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task1/tables/resources.csv",
+     "m": {
+      "condition": "q3_int4budget"
+     },
+     "c": "compress_total_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "131"
+ }
+]

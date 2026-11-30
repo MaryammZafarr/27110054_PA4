@@ -1,0 +1,121 @@
+{
+ "rule": "final",
+ "definition": "fixed rule: the final checkpoint (update 157) of every method/seed; the token-weighted development forward KL(p_T || q) of the saved intermediate checkpoints is logged as a diagnostic only and selects nothing",
+ "dev_bank": "data/dev_bank.jsonl.gz (training-pool prompts only)",
+ "candidates": [
+  40,
+  79,
+  118,
+  157
+ ],
+ "runs": {
+  "offpolicy_s6304": {
+   "candidates": [
+    {
+     "update": 40,
+     "dev_fkl": 0.1377125233202972,
+     "dev_positions": 1115
+    },
+    {
+     "update": 79,
+     "dev_fkl": 0.13415801943835257,
+     "dev_positions": 1115
+    },
+    {
+     "update": 118,
+     "dev_fkl": 0.13161523014707951,
+     "dev_positions": 1115
+    },
+    {
+     "update": 157,
+     "dev_fkl": 0.12786406991677568,
+     "dev_positions": 1115
+    }
+   ],
+   "chosen_update": 157,
+   "chosen_dev_fkl": 0.12786406991677568,
+   "dev_fkl_diagnostic_only": true
+  },
+  "offpolicy_s6305": {
+   "candidates": [
+    {
+     "update": 40,
+     "dev_fkl": 0.13498038115739955,
+     "dev_positions": 1115
+    },
+    {
+     "update": 79,
+     "dev_fkl": 0.1350355899049128,
+     "dev_positions": 1115
+    },
+    {
+     "update": 118,
+     "dev_fkl": 0.12439969374668772,
+     "dev_positions": 1115
+    },
+    {
+     "update": 157,
+     "dev_fkl": 0.12343149161709664,
+     "dev_positions": 1115
+    }
+   ],
+   "chosen_update": 157,
+   "chosen_dev_fkl": 0.12343149161709664,
+   "dev_fkl_diagnostic_only": true
+  },
+  "onpolicy_s6304": {
+   "candidates": [
+    {
+     "update": 40,
+     "dev_fkl": 0.14959899526206366,
+     "dev_positions": 1115
+    },
+    {
+     "update": 79,
+     "dev_fkl": 0.13916287711057226,
+     "dev_positions": 1115
+    },
+    {
+     "update": 118,
+     "dev_fkl": 0.13826619345452554,
+     "dev_positions": 1115
+    },
+    {
+     "update": 157,
+     "dev_fkl": 0.1370994785224242,
+     "dev_positions": 1115
+    }
+   ],
+   "chosen_update": 157,
+   "chosen_dev_fkl": 0.1370994785224242,
+   "dev_fkl_diagnostic_only": true
+  },
+  "onpolicy_s6305": {
+   "candidates": [
+    {
+     "update": 40,
+     "dev_fkl": 0.13945413295329953,
+     "dev_positions": 1115
+    },
+    {
+     "update": 79,
+     "dev_fkl": 0.13430474852859106,
+     "dev_positions": 1115
+    },
+    {
+     "update": 118,
+     "dev_fkl": 0.13076835320051342,
+     "dev_positions": 1115
+    },
+    {
+     "update": 157,
+     "dev_fkl": 0.13117641396695257,
+     "dev_positions": 1115
+    }
+   ],
+   "chosen_update": 157,
+   "chosen_dev_fkl": 0.13117641396695257,
+   "dev_fkl_diagnostic_only": true
+  }
+ }
+}

@@ -1,0 +1,10 @@
+\section{Introduction}
+\label{sec:intro}
+\label{sec:setup}
+After training, most of a language model's cost lies in running it. Each token reads all the weights, attends over a growing context and also needs a forward pass. Pruning and quantization shrink the weights \citep{sun2024wanda,lin2024awq}, sparse, linear and compressed attention limit what is kept from the context \citep{beltagy2020longformer,katharopoulos2020transformers,liu2024kivi}, and speculative decoding replaces slow target model steps with cheaper drafter steps \citep{leviathan2023fast}. The usual assumption is that fewer weights, bits, attended positions or target passes make a model cheaper with little loss in quality. This assumption is tested on one GPU:
+\begin{enumerate}[leftmargin=1.5em,itemsep=0pt,topsep=2pt]
+\item \textbf{Compression:} Qwen2.5-1.5B is pruned and quantized with uniform and layer-wise settings.
+\item \textbf{Attention and memory:} exact kernels, restricted attention on recall, and KV-cache compression.
+\item \textbf{Speculative decoding:} a 0.5B draft is distilled and its real speedup is measured.
+\end{enumerate}
+All experiments ran on a single Kaggle Tesla T4 (sm75) in FP16 with PyTorch~2.11 and Transformers~4.57.1. Seed 6304 and fixed model and data revisions were used, and calibration, development and test data were kept separate. Packed storage and predicted speedups are reported separately from allocated memory and measured speedups. Confidence intervals are paired bootstrap 95\% intervals based on 10,000 resamples.

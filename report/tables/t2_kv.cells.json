@@ -1,0 +1,1095 @@
+[
+ {
+  "row": 0,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "fp16_full"
+     },
+     "c": "accuracy"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "100.0"
+ },
+ {
+  "row": 0,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "fp16_full"
+     },
+     "c": "answer_nll"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.0010"
+ },
+ {
+  "row": 0,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "fp16_full"
+     },
+     "c": "kl_first_token"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.0000"
+ },
+ {
+  "row": 0,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "fp16_full"
+     },
+     "c": "kl_teacher_forced"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.0000"
+ },
+ {
+  "row": 0,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "fp16_full"
+     },
+     "c": "frac_of_fp16_mean"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "100.0"
+ },
+ {
+  "row": 1,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "evict_sink_recent"
+     },
+     "c": "accuracy"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "33.3"
+ },
+ {
+  "row": 1,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "evict_sink_recent"
+     },
+     "c": "answer_nll"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "1.83"
+ },
+ {
+  "row": 1,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "evict_sink_recent"
+     },
+     "c": "kl_first_token"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "2.10"
+ },
+ {
+  "row": 1,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "evict_sink_recent"
+     },
+     "c": "kl_teacher_forced"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "1.83"
+ },
+ {
+  "row": 1,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "evict_sink_recent"
+     },
+     "c": "evidence_retained"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "33.3"
+ },
+ {
+  "row": 1,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "evict_sink_recent"
+     },
+     "c": "frac_of_fp16_mean"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "28.7"
+ },
+ {
+  "row": 2,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "evict_question"
+     },
+     "c": "accuracy"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "100.0"
+ },
+ {
+  "row": 2,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "evict_question"
+     },
+     "c": "answer_nll"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.0008"
+ },
+ {
+  "row": 2,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "evict_question"
+     },
+     "c": "kl_first_token"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.0021"
+ },
+ {
+  "row": 2,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "evict_question"
+     },
+     "c": "kl_teacher_forced"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.0004"
+ },
+ {
+  "row": 2,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "evict_question"
+     },
+     "c": "evidence_retained"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "100.0"
+ },
+ {
+  "row": 2,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "evict_question"
+     },
+     "c": "frac_of_fp16_mean"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "28.7"
+ },
+ {
+  "row": 3,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "int4_tokenwise"
+     },
+     "c": "accuracy"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "0.0"
+ },
+ {
+  "row": 3,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "int4_tokenwise"
+     },
+     "c": "answer_nll"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "4.41"
+ },
+ {
+  "row": 3,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "int4_tokenwise"
+     },
+     "c": "kl_first_token"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "5.59"
+ },
+ {
+  "row": 3,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "int4_tokenwise"
+     },
+     "c": "kl_teacher_forced"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "4.41"
+ },
+ {
+  "row": 3,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "int4_tokenwise"
+     },
+     "c": "frac_of_fp16_mean"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "28.7"
+ },
+ {
+  "row": 3,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "int4_tokenwise"
+     },
+     "c": "recon_err_k"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.130"
+ },
+ {
+  "row": 3,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "int4_tokenwise"
+     },
+     "c": "recon_err_v"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.106"
+ },
+ {
+  "row": 4,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "int4_kivi"
+     },
+     "c": "accuracy"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "100.0"
+ },
+ {
+  "row": 4,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "int4_kivi"
+     },
+     "c": "answer_nll"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.0016"
+ },
+ {
+  "row": 4,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "int4_kivi"
+     },
+     "c": "kl_first_token"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.0024"
+ },
+ {
+  "row": 4,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "int4_kivi"
+     },
+     "c": "kl_teacher_forced"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.0005"
+ },
+ {
+  "row": 4,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "int4_kivi"
+     },
+     "c": "frac_of_fp16_mean"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "28.7"
+ },
+ {
+  "row": 4,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "int4_kivi"
+     },
+     "c": "recon_err_k"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.040"
+ },
+ {
+  "row": 4,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "int4_kivi"
+     },
+     "c": "recon_err_v"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.106"
+ },
+ {
+  "row": 5,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "hybrid_int2"
+     },
+     "c": "accuracy"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "98.9"
+ },
+ {
+  "row": 5,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "hybrid_int2"
+     },
+     "c": "answer_nll"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.0058"
+ },
+ {
+  "row": 5,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "hybrid_int2"
+     },
+     "c": "kl_first_token"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.0152"
+ },
+ {
+  "row": 5,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "hybrid_int2"
+     },
+     "c": "kl_teacher_forced"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.0043"
+ },
+ {
+  "row": 5,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "hybrid_int2"
+     },
+     "c": "evidence_retained"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "100.0"
+ },
+ {
+  "row": 5,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "hybrid_int2"
+     },
+     "c": "frac_of_fp16_mean"
+    },
+    "fmt": "pp1"
+   }
+  ],
+  "text": "27.8"
+ },
+ {
+  "row": 5,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "hybrid_int2"
+     },
+     "c": "recon_err_k"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.186"
+ },
+ {
+  "row": 5,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_main.csv",
+     "m": {
+      "policy": "hybrid_int2"
+     },
+     "c": "recon_err_v"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.493"
+ },
+ {
+  "row": 6,
+  "col": 1,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_bootstrap.csv",
+     "m": {
+      "comparison": "evict_question - evict_sink_recent",
+      "metric": "accuracy (pp)"
+     },
+     "c": "diff"
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_bootstrap.csv",
+     "m": {
+      "comparison": "evict_question - evict_sink_recent",
+      "metric": "accuracy (pp)"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_bootstrap.csv",
+     "m": {
+      "comparison": "evict_question - evict_sink_recent",
+      "metric": "accuracy (pp)"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "s1"
+   }
+  ],
+  "text": "+66.7 [+59.4, +73.3]"
+ },
+ {
+  "row": 6,
+  "col": 2,
+  "tmpl": "\\multicolumn{{3}}{{l}}{{$\\Delta$NLL {0} [{1}, {2}]}}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_bootstrap.csv",
+     "m": {
+      "comparison": "evict_question - evict_sink_recent",
+      "metric": "answer NLL"
+     },
+     "c": "diff"
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_bootstrap.csv",
+     "m": {
+      "comparison": "evict_question - evict_sink_recent",
+      "metric": "answer NLL"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_bootstrap.csv",
+     "m": {
+      "comparison": "evict_question - evict_sink_recent",
+      "metric": "answer NLL"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "s2"
+   }
+  ],
+  "text": "\\multicolumn{3}{l}{$\\Delta$NLL \\ensuremath{-}1.83 [\\ensuremath{-}2.02, \\ensuremath{-}1.63]}"
+ },
+ {
+  "row": 7,
+  "col": 1,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_bootstrap.csv",
+     "m": {
+      "comparison": "int4_kivi - int4_tokenwise",
+      "metric": "accuracy (pp)"
+     },
+     "c": "diff"
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_bootstrap.csv",
+     "m": {
+      "comparison": "int4_kivi - int4_tokenwise",
+      "metric": "accuracy (pp)"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_bootstrap.csv",
+     "m": {
+      "comparison": "int4_kivi - int4_tokenwise",
+      "metric": "accuracy (pp)"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "s1"
+   }
+  ],
+  "text": "+100.0 [+100.0, +100.0]"
+ },
+ {
+  "row": 7,
+  "col": 2,
+  "tmpl": "\\multicolumn{{3}}{{l}}{{$\\Delta$NLL {0} [{1}, {2}]}}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_bootstrap.csv",
+     "m": {
+      "comparison": "int4_kivi - int4_tokenwise",
+      "metric": "answer NLL"
+     },
+     "c": "diff"
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_bootstrap.csv",
+     "m": {
+      "comparison": "int4_kivi - int4_tokenwise",
+      "metric": "answer NLL"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "s2"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_bootstrap.csv",
+     "m": {
+      "comparison": "int4_kivi - int4_tokenwise",
+      "metric": "answer NLL"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "s2"
+   }
+  ],
+  "text": "\\multicolumn{3}{l}{$\\Delta$NLL \\ensuremath{-}4.41 [\\ensuremath{-}4.54, \\ensuremath{-}4.28]}"
+ },
+ {
+  "row": 8,
+  "col": 1,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_bootstrap.csv",
+     "m": {
+      "comparison": "hybrid_int2 - evict_question",
+      "metric": "accuracy (pp)"
+     },
+     "c": "diff"
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_bootstrap.csv",
+     "m": {
+      "comparison": "hybrid_int2 - evict_question",
+      "metric": "accuracy (pp)"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_bootstrap.csv",
+     "m": {
+      "comparison": "hybrid_int2 - evict_question",
+      "metric": "accuracy (pp)"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "s1"
+   }
+  ],
+  "text": "\\ensuremath{-}1.1 [\\ensuremath{-}2.8, +0.0]"
+ },
+ {
+  "row": 8,
+  "col": 2,
+  "tmpl": "\\multicolumn{{3}}{{l}}{{$\\Delta$NLL {0} [{1}, {2}]}}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_bootstrap.csv",
+     "m": {
+      "comparison": "hybrid_int2 - evict_question",
+      "metric": "answer NLL"
+     },
+     "c": "diff"
+    },
+    "fmt": "s4"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_bootstrap.csv",
+     "m": {
+      "comparison": "hybrid_int2 - evict_question",
+      "metric": "answer NLL"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "s4"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_bootstrap.csv",
+     "m": {
+      "comparison": "hybrid_int2 - evict_question",
+      "metric": "answer NLL"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "s4"
+   }
+  ],
+  "text": "\\multicolumn{3}{l}{$\\Delta$NLL +0.0049 [+0.0017, +0.0091]}"
+ },
+ {
+  "row": 9,
+  "col": 1,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_bootstrap.csv",
+     "m": {
+      "comparison": "int4_kivi - evict_question",
+      "metric": "accuracy (pp)"
+     },
+     "c": "diff"
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_bootstrap.csv",
+     "m": {
+      "comparison": "int4_kivi - evict_question",
+      "metric": "accuracy (pp)"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "s1"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_bootstrap.csv",
+     "m": {
+      "comparison": "int4_kivi - evict_question",
+      "metric": "accuracy (pp)"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "s1"
+   }
+  ],
+  "text": "+0.0 [+0.0, +0.0]"
+ },
+ {
+  "row": 9,
+  "col": 2,
+  "tmpl": "\\multicolumn{{3}}{{l}}{{$\\Delta$NLL {0} [{1}, {2}]}}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_bootstrap.csv",
+     "m": {
+      "comparison": "int4_kivi - evict_question",
+      "metric": "answer NLL"
+     },
+     "c": "diff"
+    },
+    "fmt": "s4"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_bootstrap.csv",
+     "m": {
+      "comparison": "int4_kivi - evict_question",
+      "metric": "answer NLL"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "s4"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task2/tables/partC_bootstrap.csv",
+     "m": {
+      "comparison": "int4_kivi - evict_question",
+      "metric": "answer NLL"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "s4"
+   }
+  ],
+  "text": "\\multicolumn{3}{l}{$\\Delta$NLL +0.0008 [+0.0004, +0.0012]}"
+ }
+]

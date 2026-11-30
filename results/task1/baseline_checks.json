@@ -1,0 +1,51 @@
+{
+  "eligible": {
+    "n_eligible_matrices": 196,
+    "shapes": {
+      "q_proj": [
+        1536,
+        1536
+      ],
+      "k_proj": [
+        256,
+        1536
+      ],
+      "v_proj": [
+        256,
+        1536
+      ],
+      "o_proj": [
+        1536,
+        1536
+      ],
+      "gate_proj": [
+        8960,
+        1536
+      ],
+      "up_proj": [
+        8960,
+        1536
+      ],
+      "down_proj": [
+        1536,
+        8960
+      ]
+    }
+  },
+  "accounting": {
+    "unique_params": 1543714304,
+    "eligible_params": 1310195712,
+    "non_eligible_params": 233518592,
+    "tied_embeddings": true,
+    "tied_detected_by_named_parameters": true,
+    "embedding_params": 233373696,
+    "fp16_bytes_total": 3087428608,
+    "fp16_bytes_eligible": 2620391424,
+    "fp16_bytes_non_eligible": 467037184
+  },
+  "sparse_kernel_probe": {
+    "supported": false,
+    "reason": "RuntimeError: CUDA error: architecture mismatch when calling `cusparseLtInit(&handle)`"
+  },
+  "restore_checksum_ok": true
+}

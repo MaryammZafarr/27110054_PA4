@@ -1,0 +1,25 @@
+T,op,status,mean_ms,std_ms,peak_allocated_MiB,mask_tensor_bytes,prefix_tensor_bytes_theoretical,impl
+256,dense_sdpa,ok,0.277157399978023,0.01725100850522325,16.376953125,0,0,SDPA is_causal (no mask tensor)
+256,window_mask,ok,0.40222400029961136,0.012008945097116839,16.626953125,262144,0,"SDPA with dense bool (H,T,T) mask - not a sparse kernel"
+256,dilated_mask,ok,0.3927577002286853,0.01941112566841863,16.626953125,262144,0,"SDPA with dense bool (H,T,T) mask - not a sparse kernel"
+256,linear_cumsum,ok,1.4350936001392256,0.014577935948335428,112.376953125,0,33554432,"cumsum prefix tensor (B,H,T,d,d_v) materialised"
+256,linear_chunked,ok,1.898540500224044,0.03604098444155428,19.279296875,0,0,"chunked (64) exact causal linear attention, carried d x d_v state"
+256,b3_hybrid,ok,0.8912680000321416,0.0161174135731735,64.001953125,131072,16777216,local heads: SDPA dense bool mask; linear heads: cumsum prefix tensor
+1024,dense_sdpa,ok,1.3158288999875367,0.02968363079579047,33.376953125,0,0,SDPA is_causal (no mask tensor)
+1024,window_mask,ok,2.4878235998585296,0.1672660612298626,49.376953125,4194304,0,"SDPA with dense bool (H,T,T) mask - not a sparse kernel"
+1024,dilated_mask,ok,2.471961200080841,0.057537846172112175,49.376953125,4194304,0,"SDPA with dense bool (H,T,T) mask - not a sparse kernel"
+1024,linear_cumsum,ok,4.8404906999167,0.03752571835879228,417.376953125,0,134217728,"cumsum prefix tensor (B,H,T,d,d_v) materialised"
+1024,linear_chunked,ok,7.061714099745586,0.3488633090171131,42.279296875,0,0,"chunked (64) exact causal linear attention, carried d x d_v state"
+1024,b3_hybrid,ok,4.007414999978209,0.10029457574405987,225.376953125,2097152,67108864,local heads: SDPA dense bool mask; linear heads: cumsum prefix tensor
+4096,dense_sdpa,ok,20.5538610001895,0.40426598390419505,105.376953125,0,0,SDPA is_causal (no mask tensor)
+4096,window_mask,ok,44.01824359993043,0.4020294666076404,409.376953125,67108864,0,"SDPA with dense bool (H,T,T) mask - not a sparse kernel"
+4096,dilated_mask,ok,44.21134529993651,0.30819329558194275,409.376953125,67108864,0,"SDPA with dense bool (H,T,T) mask - not a sparse kernel"
+4096,linear_cumsum,ok,19.664930700128025,0.053441544835558664,1641.376953125,0,536870912,"cumsum prefix tensor (B,H,T,d,d_v) materialised"
+4096,linear_chunked,ok,24.225816600119288,0.26997704443616444,138.279296875,0,0,"chunked (64) exact causal linear attention, carried d x d_v state"
+4096,b3_hybrid,ok,33.007890899989434,0.43201311227694733,897.376953125,33554432,268435456,local heads: SDPA dense bool mask; linear heads: cumsum prefix tensor
+8192,dense_sdpa,ok,75.91482170000745,0.36506612907974484,201.376953125,0,0,SDPA is_causal (no mask tensor)
+8192,window_mask,ok,179.54147239997837,0.6254505991392709,1449.376953125,268435456,0,"SDPA with dense bool (H,T,T) mask - not a sparse kernel"
+8192,dilated_mask,ok,179.7823525998865,0.49466941946410886,1449.376953125,268435456,0,"SDPA with dense bool (H,T,T) mask - not a sparse kernel"
+8192,linear_cumsum,ok,39.50414230002934,0.16185143908370805,3273.376953125,0,1073741824,"cumsum prefix tensor (B,H,T,d,d_v) materialised"
+8192,linear_chunked,ok,49.12180150031418,1.4629788689209478,266.279296875,0,0,"chunked (64) exact causal linear attention, carried d x d_v state"
+8192,b3_hybrid,ok,110.48519279993343,0.8868114479637852,1849.376953125,134217728,536870912,local heads: SDPA dense bool mask; linear heads: cumsum prefix tensor

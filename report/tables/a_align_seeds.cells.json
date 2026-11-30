@@ -1,0 +1,1052 @@
+[
+ {
+  "row": 0,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "1-64",
+      "method": "offpolicy"
+     },
+     "c": "tv_s6304"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1247"
+ },
+ {
+  "row": 0,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "1-64",
+      "method": "offpolicy"
+     },
+     "c": "tv_s6305"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1230"
+ },
+ {
+  "row": 0,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "1-64",
+      "method": "offpolicy"
+     },
+     "c": "tv_seed_range"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.0018"
+ },
+ {
+  "row": 0,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "1-64",
+      "method": "offpolicy"
+     },
+     "c": "fkl_s6304"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1694"
+ },
+ {
+  "row": 0,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "1-64",
+      "method": "offpolicy"
+     },
+     "c": "fkl_s6305"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1736"
+ },
+ {
+  "row": 1,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "1-64",
+      "method": "onpolicy"
+     },
+     "c": "tv_s6304"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1281"
+ },
+ {
+  "row": 1,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "1-64",
+      "method": "onpolicy"
+     },
+     "c": "tv_s6305"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1300"
+ },
+ {
+  "row": 1,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "1-64",
+      "method": "onpolicy"
+     },
+     "c": "tv_seed_range"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.0020"
+ },
+ {
+  "row": 1,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "1-64",
+      "method": "onpolicy"
+     },
+     "c": "fkl_s6304"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1748"
+ },
+ {
+  "row": 1,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "teacher",
+      "positions": "1-64",
+      "method": "onpolicy"
+     },
+     "c": "fkl_s6305"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1765"
+ },
+ {
+  "row": 2,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "original_draft",
+      "positions": "1-64",
+      "method": "offpolicy"
+     },
+     "c": "tv_s6304"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1319"
+ },
+ {
+  "row": 2,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "original_draft",
+      "positions": "1-64",
+      "method": "offpolicy"
+     },
+     "c": "tv_s6305"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1338"
+ },
+ {
+  "row": 2,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "original_draft",
+      "positions": "1-64",
+      "method": "offpolicy"
+     },
+     "c": "tv_seed_range"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.0019"
+ },
+ {
+  "row": 2,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "original_draft",
+      "positions": "1-64",
+      "method": "offpolicy"
+     },
+     "c": "fkl_s6304"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1968"
+ },
+ {
+  "row": 2,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "original_draft",
+      "positions": "1-64",
+      "method": "offpolicy"
+     },
+     "c": "fkl_s6305"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.2049"
+ },
+ {
+  "row": 3,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "original_draft",
+      "positions": "1-64",
+      "method": "onpolicy"
+     },
+     "c": "tv_s6304"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1364"
+ },
+ {
+  "row": 3,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "original_draft",
+      "positions": "1-64",
+      "method": "onpolicy"
+     },
+     "c": "tv_s6305"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1381"
+ },
+ {
+  "row": 3,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "original_draft",
+      "positions": "1-64",
+      "method": "onpolicy"
+     },
+     "c": "tv_seed_range"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.0017"
+ },
+ {
+  "row": 3,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "original_draft",
+      "positions": "1-64",
+      "method": "onpolicy"
+     },
+     "c": "fkl_s6304"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1984"
+ },
+ {
+  "row": 3,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "original_draft",
+      "positions": "1-64",
+      "method": "onpolicy"
+     },
+     "c": "fkl_s6305"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.2003"
+ },
+ {
+  "row": 4,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "exact_spec_original_gamma4",
+      "positions": "1-64",
+      "method": "offpolicy"
+     },
+     "c": "tv_s6304"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1169"
+ },
+ {
+  "row": 4,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "exact_spec_original_gamma4",
+      "positions": "1-64",
+      "method": "offpolicy"
+     },
+     "c": "tv_s6305"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1165"
+ },
+ {
+  "row": 4,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "exact_spec_original_gamma4",
+      "positions": "1-64",
+      "method": "offpolicy"
+     },
+     "c": "tv_seed_range"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.0004"
+ },
+ {
+  "row": 4,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "exact_spec_original_gamma4",
+      "positions": "1-64",
+      "method": "offpolicy"
+     },
+     "c": "fkl_s6304"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1564"
+ },
+ {
+  "row": 4,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "exact_spec_original_gamma4",
+      "positions": "1-64",
+      "method": "offpolicy"
+     },
+     "c": "fkl_s6305"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1623"
+ },
+ {
+  "row": 5,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "exact_spec_original_gamma4",
+      "positions": "1-64",
+      "method": "onpolicy"
+     },
+     "c": "tv_s6304"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1201"
+ },
+ {
+  "row": 5,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "exact_spec_original_gamma4",
+      "positions": "1-64",
+      "method": "onpolicy"
+     },
+     "c": "tv_s6305"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1213"
+ },
+ {
+  "row": 5,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "exact_spec_original_gamma4",
+      "positions": "1-64",
+      "method": "onpolicy"
+     },
+     "c": "tv_seed_range"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.0012"
+ },
+ {
+  "row": 5,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "exact_spec_original_gamma4",
+      "positions": "1-64",
+      "method": "onpolicy"
+     },
+     "c": "fkl_s6304"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1589"
+ },
+ {
+  "row": 5,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "exact_spec_original_gamma4",
+      "positions": "1-64",
+      "method": "onpolicy"
+     },
+     "c": "fkl_s6305"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1597"
+ },
+ {
+  "row": 6,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "student_offpolicy_s6304",
+      "positions": "1-64",
+      "method": "offpolicy"
+     },
+     "c": "tv_s6304"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1302"
+ },
+ {
+  "row": 6,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "student_offpolicy_s6304",
+      "positions": "1-64",
+      "method": "offpolicy"
+     },
+     "c": "tv_s6305"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1297"
+ },
+ {
+  "row": 6,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "student_offpolicy_s6304",
+      "positions": "1-64",
+      "method": "offpolicy"
+     },
+     "c": "tv_seed_range"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.0005"
+ },
+ {
+  "row": 6,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "student_offpolicy_s6304",
+      "positions": "1-64",
+      "method": "offpolicy"
+     },
+     "c": "fkl_s6304"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1894"
+ },
+ {
+  "row": 6,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "student_offpolicy_s6304",
+      "positions": "1-64",
+      "method": "offpolicy"
+     },
+     "c": "fkl_s6305"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1939"
+ },
+ {
+  "row": 7,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "student_offpolicy_s6304",
+      "positions": "1-64",
+      "method": "onpolicy"
+     },
+     "c": "tv_s6304"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1328"
+ },
+ {
+  "row": 7,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "student_offpolicy_s6304",
+      "positions": "1-64",
+      "method": "onpolicy"
+     },
+     "c": "tv_s6305"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1345"
+ },
+ {
+  "row": 7,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "student_offpolicy_s6304",
+      "positions": "1-64",
+      "method": "onpolicy"
+     },
+     "c": "tv_seed_range"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.0017"
+ },
+ {
+  "row": 7,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "student_offpolicy_s6304",
+      "positions": "1-64",
+      "method": "onpolicy"
+     },
+     "c": "fkl_s6304"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1881"
+ },
+ {
+  "row": 7,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "student_offpolicy_s6304",
+      "positions": "1-64",
+      "method": "onpolicy"
+     },
+     "c": "fkl_s6305"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1897"
+ },
+ {
+  "row": 8,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "student_offpolicy_s6305",
+      "positions": "1-64",
+      "method": "offpolicy"
+     },
+     "c": "tv_s6304"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1178"
+ },
+ {
+  "row": 8,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "student_offpolicy_s6305",
+      "positions": "1-64",
+      "method": "offpolicy"
+     },
+     "c": "tv_s6305"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1175"
+ },
+ {
+  "row": 8,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "student_offpolicy_s6305",
+      "positions": "1-64",
+      "method": "offpolicy"
+     },
+     "c": "tv_seed_range"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.0003"
+ },
+ {
+  "row": 8,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "student_offpolicy_s6305",
+      "positions": "1-64",
+      "method": "offpolicy"
+     },
+     "c": "fkl_s6304"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1590"
+ },
+ {
+  "row": 8,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "student_offpolicy_s6305",
+      "positions": "1-64",
+      "method": "offpolicy"
+     },
+     "c": "fkl_s6305"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1647"
+ },
+ {
+  "row": 9,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "student_offpolicy_s6305",
+      "positions": "1-64",
+      "method": "onpolicy"
+     },
+     "c": "tv_s6304"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1213"
+ },
+ {
+  "row": 9,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "student_offpolicy_s6305",
+      "positions": "1-64",
+      "method": "onpolicy"
+     },
+     "c": "tv_s6305"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1223"
+ },
+ {
+  "row": 9,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "student_offpolicy_s6305",
+      "positions": "1-64",
+      "method": "onpolicy"
+     },
+     "c": "tv_seed_range"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.0010"
+ },
+ {
+  "row": 9,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "student_offpolicy_s6305",
+      "positions": "1-64",
+      "method": "onpolicy"
+     },
+     "c": "fkl_s6304"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1630"
+ },
+ {
+  "row": 9,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/align_seeds.csv",
+     "m": {
+      "bank": "student_offpolicy_s6305",
+      "positions": "1-64",
+      "method": "onpolicy"
+     },
+     "c": "fkl_s6305"
+    },
+    "fmt": "f4"
+   }
+  ],
+  "text": "0.1615"
+ }
+]

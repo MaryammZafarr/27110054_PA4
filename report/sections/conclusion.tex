@@ -1,0 +1,3 @@
+\section{Conclusion}
+\label{sec:conclusion}
+On quality, the methods worked as described in their papers, while the trained models were limited by optimization. However, none of the savings translated into faster inference. The T4 lacks sparse, flash and fused low-bit kernels and at batch size 1, a 0.5B draft is almost as slow as the 1.5B target.

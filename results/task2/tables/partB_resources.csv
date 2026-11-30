@@ -1,0 +1,7 @@
+arch,softmax_pairs_per_layer_T256,dense_causal_pairs_per_layer,max_candidates_per_query_per_head,state_values_per_layer,state_bytes_per_layer_fp32,state,measured_ms_per_update,measured_train_peak_MiB,params
+dense,131584,131584,"[256, 256, 256, 256]",65536,262144,full KV cache of 256 tokens,14.019355325666632,696.0108235677084,462592
+window,57472,131584,"[64, 64, 64, 64]",16384,65536,KV ring buffer of 64 tokens,16.06059117929653,696.25146484375,462592
+dilated,45376,131584,"[64, 64, 64, 64]",40576,162304,2 local heads x 64 tokens + 2 dilated heads x last 253 tokens (offsets reach 252),16.245454504814578,694.30419921875,462592
+linear,0,131584,"[256, 256, 256, 256]",4224,16896,4 heads x (S: 32x32 + z: 32),38.90933139923478,3636.58935546875,462592
+hybrid_l1w16,3976,131584,"[16, 256, 256, 256]",4192,16768,1 local heads x 16-token KV buffer + 3 linear states,35.997788616370464,5821.155598958333,462592
+hybrid_l2w16,7952,131584,"[16, 16, 256, 256]",4160,16640,2 local heads x 16-token KV buffer + 2 linear states,30.135651290666576,5045.197265625,462592

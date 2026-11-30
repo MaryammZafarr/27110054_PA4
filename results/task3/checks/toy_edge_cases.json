@@ -1,0 +1,118 @@
+{
+ "n_per_check": 20000,
+ "checks": [
+  {
+   "check": "gamma=1",
+   "p_value": 0.6061848217988853,
+   "rejected": false,
+   "counters": {
+    "proposed": 28025,
+    "examined": 28025,
+    "accepted": 17901,
+    "rounds": 42099,
+    "bonus": 31975,
+    "residual_samples": 10124,
+    "one_token_rounds": 14074,
+    "full_accept_rounds": 17901
+   }
+  },
+  {
+   "check": "gamma=3",
+   "p_value": 0.3302128054835087,
+   "rejected": false,
+   "counters": {
+    "proposed": 48040,
+    "examined": 40000,
+    "accepted": 26193,
+    "rounds": 33807,
+    "bonus": 20000,
+    "residual_samples": 13807,
+    "one_token_rounds": 5767,
+    "full_accept_rounds": 14233
+   }
+  },
+  {
+   "check": "gamma=5",
+   "p_value": 0.15071721194006082,
+   "rejected": false,
+   "counters": {
+    "proposed": 47950,
+    "examined": 40000,
+    "accepted": 26400,
+    "rounds": 33600,
+    "bonus": 20000,
+    "residual_samples": 13600,
+    "one_token_rounds": 5650,
+    "full_accept_rounds": 14350
+   }
+  },
+  {
+   "check": "cap=2,gamma=4 (final-token truncation)",
+   "p_value": 0.8936206168657168,
+   "rejected": false,
+   "all_lengths_equal_cap": true,
+   "counters": {
+    "proposed": 20000,
+    "examined": 20000,
+    "accepted": 12081,
+    "rounds": 27919,
+    "bonus": 20000,
+    "residual_samples": 7919,
+    "one_token_rounds": 7919,
+    "full_accept_rounds": 12081
+   }
+  },
+  {
+   "check": "cap=4,gamma=2 (one-token rounds)",
+   "p_value": 0.5007358618217941,
+   "rejected": false,
+   "one_token_rounds": 12499,
+   "counters": {
+    "proposed": 61752,
+    "examined": 51535,
+    "accepted": 33790,
+    "rounds": 46210,
+    "bonus": 28465,
+    "residual_samples": 17745,
+    "one_token_rounds": 12499,
+    "full_accept_rounds": 15966
+   }
+  },
+  {
+   "check": "draft == target (fully accepted rounds, bonus path)",
+   "p_value": 0.43221598263310773,
+   "rejected": false,
+   "acceptance": 1.0,
+   "full_accept_rounds": 20000,
+   "rounds": 20000,
+   "counters": {
+    "proposed": 40000,
+    "examined": 40000,
+    "accepted": 40000,
+    "rounds": 20000,
+    "bonus": 20000,
+    "residual_samples": 0,
+    "one_token_rounds": 0,
+    "full_accept_rounds": 20000
+   }
+  },
+  {
+   "check": "EOS symbol (sequences stop at EOS, cap 4)",
+   "p_value": 0.15427981994411338,
+   "rejected": false,
+   "n_categories": 121,
+   "eos_terminated": 0.48235,
+   "counters": {
+    "proposed": 69909,
+    "examined": 52272,
+    "accepted": 29001,
+    "rounds": 42558,
+    "bonus": 13286,
+    "residual_samples": 23271,
+    "one_token_rounds": 5722,
+    "full_accept_rounds": 13565
+   }
+  }
+ ],
+ "pass": true
+}

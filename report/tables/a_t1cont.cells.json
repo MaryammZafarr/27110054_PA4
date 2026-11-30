@@ -1,0 +1,142 @@
+[
+ {
+  "row": 0,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/conditions/fp16/summary.json",
+     "p": [
+      "continuations",
+      0,
+      "continuation"
+     ]
+    },
+    "fmt": "tex120"
+   }
+  ],
+  "text": "Paris. The capital of France is also the capital of the European Union. The capital of France is also the capital of the..."
+ },
+ {
+  "row": 1,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/conditions/p1_mag_s50/summary.json",
+     "p": [
+      "continuations",
+      0,
+      "continuation"
+     ]
+    },
+    "fmt": "tex120"
+   }
+  ],
+  "text": "a little more than a year in the making of a new one-armed political one-man-act. The new one-man-act will be a little m..."
+ },
+ {
+  "row": 2,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/conditions/p2_wanda_s50/summary.json",
+     "p": [
+      "continuations",
+      0,
+      "continuation"
+     ]
+    },
+    "fmt": "tex120"
+   }
+  ],
+  "text": "Paris. The capital of Germany is Berlin. The capital of Italy is Rome. The capital of Spain is Madrid. The capital of Po..."
+ },
+ {
+  "row": 3,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/conditions/p2_wanda_2of4/summary.json",
+     "p": [
+      "continuations",
+      0,
+      "continuation"
+     ]
+    },
+    "fmt": "tex120"
+   }
+  ],
+  "text": "located in the city of Paris. The capital of France is located in the city of Paris. The capital of France is located in..."
+ },
+ {
+  "row": 4,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/conditions/p3_s75/summary.json",
+     "p": [
+      "continuations",
+      0,
+      "continuation"
+     ]
+    },
+    "fmt": "tex120"
+   }
+  ],
+  "text": "a very important part of the French language. The French language is a very important part of the French language. The F..."
+ },
+ {
+  "row": 5,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/conditions/q1_rtn_int3/summary.json",
+     "p": [
+      "continuations",
+      0,
+      "continuation"
+     ]
+    },
+    "fmt": "tex120"
+   }
+  ],
+  "text": "148.5. The average of the 30000000000000000000"
+ },
+ {
+  "row": 6,
+  "col": 1,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "json",
+     "f": "results/task1/conditions/q2_awq_int3/summary.json",
+     "p": [
+      "continuations",
+      0,
+      "continuation"
+     ]
+    },
+    "fmt": "tex120"
+   }
+  ],
+  "text": "Paris, and the capital of France is Paris. The capital of France is Paris, and the capital of France is Paris, and so on..."
+ }
+]

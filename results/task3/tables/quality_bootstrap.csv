@@ -1,0 +1,13 @@
+workload,comparison,metric,estimate,ci95_lo,ci95_hi,prompts
+math,offpolicy_s6304 - original,accuracy,-0.058333333333333334,-0.125,0.008333333333333333,60
+math,offpolicy_s6305 - original,accuracy,-0.05,-0.11666666666666667,0.025,60
+math,onpolicy_s6304 - original,accuracy,-0.09166666666666666,-0.175,-0.008333333333333333,60
+math,onpolicy_s6305 - original,accuracy,-0.058333333333333334,-0.11666666666666667,0.0,60
+familiar,offpolicy_s6304 - original,accuracy,0.03333333333333333,0.0,0.08333333333333333,30
+familiar,offpolicy_s6305 - original,accuracy,0.05,0.0,0.1,30
+familiar,onpolicy_s6304 - original,accuracy,0.03333333333333333,0.0,0.08333333333333333,30
+familiar,onpolicy_s6305 - original,accuracy,0.05,0.0,0.1,30
+shifted,offpolicy_s6304 - original,accuracy,-0.1,-0.2,0.0,30
+shifted,offpolicy_s6305 - original,accuracy,-0.016666666666666666,-0.11666666666666667,0.08333333333333333,30
+shifted,onpolicy_s6304 - original,accuracy,-0.016666666666666666,-0.11666666666666667,0.08333333333333333,30
+shifted,onpolicy_s6305 - original,accuracy,-0.016666666666666666,-0.11666666666666667,0.08333333333333333,30

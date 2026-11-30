@@ -1,0 +1,36 @@
+{
+ "p3_s50 vs p2_wanda_s50": {
+  "p3_eligible_nonzeros": 655097856,
+  "p2_eligible_nonzeros": 655097856,
+  "difference": 0
+ },
+ "p3_s75 vs p2_wanda_s75": {
+  "p3_eligible_nonzeros": 327548928,
+  "p2_eligible_nonzeros": 327548928,
+  "difference": 0
+ },
+ "q3_int4budget vs q2_awq_int4": {
+  "q3_total_bytes": 1147675264,
+  "budget_total_bytes": 1147724800,
+  "q3_measured_packed_eligible": 680638080,
+  "within_budget": true,
+  "q3_bits_histogram": {
+   "2": 0,
+   "3": 11,
+   "4": 128,
+   "8": 57
+  }
+ },
+ "q3_int3budget vs q2_awq_int3": {
+  "q3_total_bytes": 982571776,
+  "budget_total_bytes": 982670848,
+  "q3_measured_packed_eligible": 515534592,
+  "within_budget": true,
+  "q3_bits_histogram": {
+   "2": 10,
+   "3": 117,
+   "4": 59,
+   "8": 10
+  }
+ }
+}

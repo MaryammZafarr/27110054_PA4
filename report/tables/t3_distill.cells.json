@@ -1,0 +1,734 @@
+[
+ {
+  "row": 0,
+  "col": 1,
+  "tmpl": "{0} ({1})",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_runs.csv",
+     "m": {
+      "run": "offpolicy_s6304"
+     },
+     "c": "updates"
+    },
+    "fmt": "int"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_runs.csv",
+     "m": {
+      "run": "offpolicy_s6304"
+     },
+     "c": "skipped"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "157 (0)"
+ },
+ {
+  "row": 0,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_runs.csv",
+     "m": {
+      "run": "offpolicy_s6304"
+     },
+     "c": "presentations"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "850"
+ },
+ {
+  "row": 0,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_cost.csv",
+     "m": {
+      "run": "offpolicy_s6304"
+     },
+     "c": "teacher_pool_generation_s (shared, full)"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "468"
+ },
+ {
+  "row": 0,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_cost.csv",
+     "m": {
+      "run": "offpolicy_s6304"
+     },
+     "c": "student_rollout_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "0"
+ },
+ {
+  "row": 0,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_cost.csv",
+     "m": {
+      "run": "offpolicy_s6304"
+     },
+     "c": "teacher_scoring_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "40"
+ },
+ {
+  "row": 0,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_cost.csv",
+     "m": {
+      "run": "offpolicy_s6304"
+     },
+     "c": "student_fwd_bwd_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "129"
+ },
+ {
+  "row": 0,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_cost.csv",
+     "m": {
+      "run": "offpolicy_s6304"
+     },
+     "c": "run_wall_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "173"
+ },
+ {
+  "row": 0,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_cost.csv",
+     "m": {
+      "run": "offpolicy_s6304"
+     },
+     "c": "total_s (wall + pool + merge)"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "641"
+ },
+ {
+  "row": 0,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/checkpoint_selection.csv",
+     "m": {
+      "run": "offpolicy_s6304",
+      "update": "157"
+     },
+     "c": "dev_fkl"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.128"
+ },
+ {
+  "row": 1,
+  "col": 1,
+  "tmpl": "{0} ({1})",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_runs.csv",
+     "m": {
+      "run": "offpolicy_s6305"
+     },
+     "c": "updates"
+    },
+    "fmt": "int"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_runs.csv",
+     "m": {
+      "run": "offpolicy_s6305"
+     },
+     "c": "skipped"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "157 (0)"
+ },
+ {
+  "row": 1,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_runs.csv",
+     "m": {
+      "run": "offpolicy_s6305"
+     },
+     "c": "presentations"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "852"
+ },
+ {
+  "row": 1,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_cost.csv",
+     "m": {
+      "run": "offpolicy_s6305"
+     },
+     "c": "teacher_pool_generation_s (shared, full)"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "468"
+ },
+ {
+  "row": 1,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_cost.csv",
+     "m": {
+      "run": "offpolicy_s6305"
+     },
+     "c": "student_rollout_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "0"
+ },
+ {
+  "row": 1,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_cost.csv",
+     "m": {
+      "run": "offpolicy_s6305"
+     },
+     "c": "teacher_scoring_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "39"
+ },
+ {
+  "row": 1,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_cost.csv",
+     "m": {
+      "run": "offpolicy_s6305"
+     },
+     "c": "student_fwd_bwd_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "129"
+ },
+ {
+  "row": 1,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_cost.csv",
+     "m": {
+      "run": "offpolicy_s6305"
+     },
+     "c": "run_wall_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "172"
+ },
+ {
+  "row": 1,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_cost.csv",
+     "m": {
+      "run": "offpolicy_s6305"
+     },
+     "c": "total_s (wall + pool + merge)"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "640"
+ },
+ {
+  "row": 1,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/checkpoint_selection.csv",
+     "m": {
+      "run": "offpolicy_s6305",
+      "update": "157"
+     },
+     "c": "dev_fkl"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.123"
+ },
+ {
+  "row": 2,
+  "col": 1,
+  "tmpl": "{0} ({1})",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_runs.csv",
+     "m": {
+      "run": "onpolicy_s6304"
+     },
+     "c": "updates"
+    },
+    "fmt": "int"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_runs.csv",
+     "m": {
+      "run": "onpolicy_s6304"
+     },
+     "c": "skipped"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "157 (1)"
+ },
+ {
+  "row": 2,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_runs.csv",
+     "m": {
+      "run": "onpolicy_s6304"
+     },
+     "c": "presentations"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "808"
+ },
+ {
+  "row": 2,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_cost.csv",
+     "m": {
+      "run": "onpolicy_s6304"
+     },
+     "c": "teacher_pool_generation_s (shared, full)"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "0"
+ },
+ {
+  "row": 2,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_cost.csv",
+     "m": {
+      "run": "onpolicy_s6304"
+     },
+     "c": "student_rollout_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "2018"
+ },
+ {
+  "row": 2,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_cost.csv",
+     "m": {
+      "run": "onpolicy_s6304"
+     },
+     "c": "teacher_scoring_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "42"
+ },
+ {
+  "row": 2,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_cost.csv",
+     "m": {
+      "run": "onpolicy_s6304"
+     },
+     "c": "student_fwd_bwd_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "124"
+ },
+ {
+  "row": 2,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_cost.csv",
+     "m": {
+      "run": "onpolicy_s6304"
+     },
+     "c": "run_wall_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "2189"
+ },
+ {
+  "row": 2,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_cost.csv",
+     "m": {
+      "run": "onpolicy_s6304"
+     },
+     "c": "total_s (wall + pool + merge)"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "2189"
+ },
+ {
+  "row": 2,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/checkpoint_selection.csv",
+     "m": {
+      "run": "onpolicy_s6304",
+      "update": "157"
+     },
+     "c": "dev_fkl"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.137"
+ },
+ {
+  "row": 3,
+  "col": 1,
+  "tmpl": "{0} ({1})",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_runs.csv",
+     "m": {
+      "run": "onpolicy_s6305"
+     },
+     "c": "updates"
+    },
+    "fmt": "int"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_runs.csv",
+     "m": {
+      "run": "onpolicy_s6305"
+     },
+     "c": "skipped"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "157 (1)"
+ },
+ {
+  "row": 3,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_runs.csv",
+     "m": {
+      "run": "onpolicy_s6305"
+     },
+     "c": "presentations"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "831"
+ },
+ {
+  "row": 3,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_cost.csv",
+     "m": {
+      "run": "onpolicy_s6305"
+     },
+     "c": "teacher_pool_generation_s (shared, full)"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "0"
+ },
+ {
+  "row": 3,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_cost.csv",
+     "m": {
+      "run": "onpolicy_s6305"
+     },
+     "c": "student_rollout_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "2047"
+ },
+ {
+  "row": 3,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_cost.csv",
+     "m": {
+      "run": "onpolicy_s6305"
+     },
+     "c": "teacher_scoring_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "44"
+ },
+ {
+  "row": 3,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_cost.csv",
+     "m": {
+      "run": "onpolicy_s6305"
+     },
+     "c": "student_fwd_bwd_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "128"
+ },
+ {
+  "row": 3,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_cost.csv",
+     "m": {
+      "run": "onpolicy_s6305"
+     },
+     "c": "run_wall_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "2224"
+ },
+ {
+  "row": 3,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/distill_cost.csv",
+     "m": {
+      "run": "onpolicy_s6305"
+     },
+     "c": "total_s (wall + pool + merge)"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "2224"
+ },
+ {
+  "row": 3,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/checkpoint_selection.csv",
+     "m": {
+      "run": "onpolicy_s6305",
+      "update": "157"
+     },
+     "c": "dev_fkl"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.131"
+ }
+]

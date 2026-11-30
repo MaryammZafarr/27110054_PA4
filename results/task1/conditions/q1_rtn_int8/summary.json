@@ -1,0 +1,228 @@
+{
+  "condition": "q1_rtn_int8",
+  "wikitext2": {
+    "N_scored_tokens": 50000,
+    "mean_nll": 2.7778651937866212,
+    "ppl": 16.08464666622407,
+    "all_finite": true
+  },
+  "c4_validation": {
+    "N_scored_tokens": 50000,
+    "mean_nll": 2.705897336578369,
+    "ppl": 14.96774176840286,
+    "all_finite": true
+  },
+  "hellaswag": {
+    "n_examples": 512,
+    "acc": 0.462890625,
+    "acc_norm": 0.58203125,
+    "task_version": "lm-eval-harness `hellaswag` v1.0 formatting (activity_label: ctx_a ctx_b.capitalize()), zero-shot",
+    "diag512_acc": 0.462890625,
+    "diag512_acc_norm": 0.58203125
+  },
+  "calibration_c4_nll": 2.6164521685785043,
+  "development_c4_nll": 2.5271226244663305,
+  "storage": {
+    "kind": "groupwise_int_packed",
+    "group_size": 128,
+    "eligible_bytes": 1340903424,
+    "eligible_bytes_measured_by_packing": 1340903424,
+    "non_eligible_fp16_bytes": 467037184,
+    "total_bytes": 1807940608,
+    "nominal_bits_per_eligible_weight": 8.0,
+    "effective_bits_per_eligible_weight": 8.1875,
+    "bits_histogram": {
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "8": 196
+    },
+    "note": "packed integer codes + FP16 scales + b-bit zero-points; executed as de-quantized FP16"
+  },
+  "compression": {
+    "total_time_s": 100.0165739439999,
+    "stats_time_s": 20.17376518200217,
+    "compress_time_s": 69.373418176001,
+    "peak_allocated_MiB": 4695.6611328125,
+    "method": "q1_rtn",
+    "bits": 8,
+    "alpha_grid": [
+      0.0
+    ]
+  },
+  "eval_peak_allocated_MiB": 4148.41748046875,
+  "weight_memory_MiB": 2944.4013671875,
+  "eligible_nonzeros": 1298545910,
+  "eligible_nonzero_fraction": 0.9911083497730147,
+  "eval_time_s": 73.0564169499994,
+  "latency": {
+    "unit": "milliseconds",
+    "batch_size": 1,
+    "warmup": 2,
+    "reps": 5,
+    "prefill_512": {
+      "mean_ms": 115.76439880009275,
+      "std_ms": 0.875196334024532,
+      "median_ms": 115.62726300053328,
+      "min_ms": 114.74259300030099,
+      "reps": 5,
+      "all_ms": [
+        114.74259300030099,
+        117.2809989993766,
+        115.62726300053328,
+        115.13672999990376,
+        116.03440900034911
+      ],
+      "peak_allocated_MiB": 3118.53076171875,
+      "peak_reserved_MiB": 9182.0
+    },
+    "prefill_2048": {
+      "mean_ms": 743.3104480003749,
+      "std_ms": 1.2454588185642075,
+      "median_ms": 743.0858140005512,
+      "min_ms": 741.8310599996403,
+      "reps": 5,
+      "all_ms": [
+        745.266989000811,
+        744.0943680003329,
+        743.0858140005512,
+        741.8310599996403,
+        742.2740090005391
+      ],
+      "peak_allocated_MiB": 3610.41748046875,
+      "peak_reserved_MiB": 9234.0
+    },
+    "decode_64": {
+      "mean_ms": 2390.402786800041,
+      "std_ms": 37.101062903055364,
+      "median_ms": 2368.352827000308,
+      "min_ms": 2355.8638829999836,
+      "reps": 5,
+      "all_ms": [
+        2411.732340000526,
+        2355.8638829999836,
+        2368.352827000308,
+        2362.608062999243,
+        2453.4568210001453
+      ],
+      "ms_per_token": 37.350043543750644,
+      "peak_allocated_MiB": 3134.5712890625
+    }
+  },
+  "continuations": [
+    {
+      "prompt": "The capital of France is",
+      "continuation": " Paris. The capital of France is also the capital of the European Union. The capital of France is also the capital of the European Union. The capital of France",
+      "token_ids": [
+        12095,
+        13,
+        576,
+        6722,
+        315,
+        9625,
+        374,
+        1083,
+        279,
+        6722,
+        315,
+        279,
+        7513,
+        9145,
+        13,
+        576,
+        6722,
+        315,
+        9625,
+        374,
+        1083,
+        279,
+        6722,
+        315,
+        279,
+        7513,
+        9145,
+        13,
+        576,
+        6722,
+        315,
+        9625
+      ]
+    },
+    {
+      "prompt": "In machine learning, overfitting happens when",
+      "continuation": " a model learns the training data too well, to the point where it performs poorly on new, unseen data. This is because the model has become too specialized to",
+      "token_ids": [
+        264,
+        1614,
+        46210,
+        279,
+        4862,
+        821,
+        2238,
+        1632,
+        11,
+        311,
+        279,
+        1459,
+        1380,
+        432,
+        26674,
+        30455,
+        389,
+        501,
+        11,
+        63133,
+        821,
+        13,
+        1096,
+        374,
+        1576,
+        279,
+        1614,
+        702,
+        3635,
+        2238,
+        27076,
+        311
+      ]
+    },
+    {
+      "prompt": "def fibonacci(n):",
+      "continuation": " # n is the number of terms\n    a = 0\n    b = 1\n    if n < 0:\n        print(\"Incorrect input",
+      "token_ids": [
+        671,
+        308,
+        374,
+        279,
+        1372,
+        315,
+        3793,
+        198,
+        262,
+        264,
+        284,
+        220,
+        15,
+        198,
+        262,
+        293,
+        284,
+        220,
+        16,
+        198,
+        262,
+        421,
+        308,
+        366,
+        220,
+        15,
+        510,
+        286,
+        1173,
+        445,
+        40468,
+        1946
+      ]
+    }
+  ]
+}

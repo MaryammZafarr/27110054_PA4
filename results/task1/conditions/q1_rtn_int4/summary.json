@@ -1,0 +1,228 @@
+{
+  "condition": "q1_rtn_int4",
+  "wikitext2": {
+    "N_scored_tokens": 50000,
+    "mean_nll": 2.938977490692139,
+    "ppl": 18.89651456846299,
+    "all_finite": true
+  },
+  "c4_validation": {
+    "N_scored_tokens": 50000,
+    "mean_nll": 2.8171332203674315,
+    "ppl": 16.728824012151634,
+    "all_finite": true
+  },
+  "hellaswag": {
+    "n_examples": 2000,
+    "acc": 0.489,
+    "acc_norm": 0.669,
+    "task_version": "lm-eval-harness `hellaswag` v1.0 formatting (activity_label: ctx_a ctx_b.capitalize()), zero-shot",
+    "diag512_acc": 0.44921875,
+    "diag512_acc_norm": 0.576171875
+  },
+  "calibration_c4_nll": 2.7098929289502407,
+  "development_c4_nll": 2.6095499311174666,
+  "storage": {
+    "kind": "groupwise_int_packed",
+    "group_size": 128,
+    "eligible_bytes": 680687616,
+    "eligible_bytes_measured_by_packing": 680687616,
+    "non_eligible_fp16_bytes": 467037184,
+    "total_bytes": 1147724800,
+    "nominal_bits_per_eligible_weight": 4.0,
+    "effective_bits_per_eligible_weight": 4.15625,
+    "bits_histogram": {
+      "2": 0,
+      "3": 0,
+      "4": 196,
+      "8": 0
+    },
+    "note": "packed integer codes + FP16 scales + b-bit zero-points; executed as de-quantized FP16"
+  },
+  "compression": {
+    "total_time_s": 98.2149866790005,
+    "stats_time_s": 19.990368015997774,
+    "compress_time_s": 68.03335058500033,
+    "peak_allocated_MiB": 4467.6611328125,
+    "method": "q1_rtn",
+    "bits": 4,
+    "alpha_grid": [
+      0.0
+    ]
+  },
+  "eval_peak_allocated_MiB": 4190.12060546875,
+  "weight_memory_MiB": 2944.4013671875,
+  "eligible_nonzeros": 1114306681,
+  "eligible_nonzero_fraction": 0.8504887253057961,
+  "eval_time_s": 192.6153564139995,
+  "latency": {
+    "unit": "milliseconds",
+    "batch_size": 1,
+    "warmup": 2,
+    "reps": 5,
+    "prefill_512": {
+      "mean_ms": 116.10595300007844,
+      "std_ms": 1.1984689809480946,
+      "median_ms": 116.05784499988658,
+      "min_ms": 114.77272899992386,
+      "reps": 5,
+      "all_ms": [
+        117.03961700004584,
+        114.77272899992386,
+        114.84151500008011,
+        117.81805900045583,
+        116.05784499988658
+      ],
+      "peak_allocated_MiB": 3118.53076171875,
+      "peak_reserved_MiB": 9866.0
+    },
+    "prefill_2048": {
+      "mean_ms": 740.3873577997729,
+      "std_ms": 1.9844219076904133,
+      "median_ms": 739.8383579993606,
+      "min_ms": 737.8741980000996,
+      "reps": 5,
+      "all_ms": [
+        739.0143459997489,
+        743.4270579997246,
+        737.8741980000996,
+        739.8383579993606,
+        741.7828289999306
+      ],
+      "peak_allocated_MiB": 3610.41748046875,
+      "peak_reserved_MiB": 9866.0
+    },
+    "decode_64": {
+      "mean_ms": 2408.6961014001645,
+      "std_ms": 22.120835723104147,
+      "median_ms": 2397.0667230005347,
+      "min_ms": 2391.0188490008295,
+      "reps": 5,
+      "all_ms": [
+        2449.8314820002633,
+        2397.0667230005347,
+        2391.8994019995807,
+        2391.0188490008295,
+        2413.664050999614
+      ],
+      "ms_per_token": 37.63587658437757,
+      "peak_allocated_MiB": 3134.5712890625
+    }
+  },
+  "continuations": [
+    {
+      "prompt": "The capital of France is",
+      "continuation": " Paris, which is located in the north of the country. The capital of France is Paris, which is located in the north of the country. The capital of",
+      "token_ids": [
+        12095,
+        11,
+        892,
+        374,
+        7407,
+        304,
+        279,
+        10200,
+        315,
+        279,
+        3146,
+        13,
+        576,
+        6722,
+        315,
+        9625,
+        374,
+        12095,
+        11,
+        892,
+        374,
+        7407,
+        304,
+        279,
+        10200,
+        315,
+        279,
+        3146,
+        13,
+        576,
+        6722,
+        315
+      ]
+    },
+    {
+      "prompt": "In machine learning, overfitting happens when",
+      "continuation": " a model is too complex and learns the training data too well, including its noise and outliers. This can lead to poor generalization on unseen data. To prevent",
+      "token_ids": [
+        264,
+        1614,
+        374,
+        2238,
+        6351,
+        323,
+        46210,
+        279,
+        4862,
+        821,
+        2238,
+        1632,
+        11,
+        2670,
+        1181,
+        11980,
+        323,
+        86663,
+        13,
+        1096,
+        646,
+        2990,
+        311,
+        7852,
+        4586,
+        2022,
+        389,
+        63133,
+        821,
+        13,
+        2014,
+        5358
+      ]
+    },
+    {
+      "prompt": "def fibonacci(n):",
+      "continuation": " # n = 0, 1, 2, 3, 4, 5, 6, 7, 8, 9",
+      "token_ids": [
+        671,
+        308,
+        284,
+        220,
+        15,
+        11,
+        220,
+        16,
+        11,
+        220,
+        17,
+        11,
+        220,
+        18,
+        11,
+        220,
+        19,
+        11,
+        220,
+        20,
+        11,
+        220,
+        21,
+        11,
+        220,
+        22,
+        11,
+        220,
+        23,
+        11,
+        220,
+        24
+      ]
+    }
+  ]
+}

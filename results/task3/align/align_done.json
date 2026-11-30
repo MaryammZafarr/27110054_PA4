@@ -1,0 +1,18 @@
+{
+ "banks": [
+  "teacher",
+  "original_draft",
+  "exact_spec_original_gamma4",
+  "student_offpolicy_s6304",
+  "student_offpolicy_s6305",
+  "student_onpolicy_s6304",
+  "student_onpolicy_s6305"
+ ],
+ "drafts": [
+  "original",
+  "offpolicy_s6304",
+  "offpolicy_s6305",
+  "onpolicy_s6304",
+  "onpolicy_s6305"
+ ]
+}

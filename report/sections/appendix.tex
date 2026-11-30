@@ -1,0 +1,215 @@
+\section{Task 1 supplementary material}
+\label{app:t1}
+
+\textbf{Settings.}
+\begin{itemize}[leftmargin=1.2em,itemsep=0pt,topsep=1pt]
+\item \textbf{Calibration runner.} 128 C4 sequences of 512 tokens pass through the model block by block. Hooks accumulate $G{=}X^\top X$ (FP32) per input site, so a weight change $\Delta W$ has exact calibration output error $\mathrm{tr}(\Delta W G \Delta W^\top)$. Pruning propagates the \emph{compressed} block outputs; quantization propagates the full-precision outputs.
+\item \textbf{Pruning masks.} Per output row: the $k$ lowest scores are removed (stable sort).
+\item \textbf{P3 sensitivity measures} (all from calibration data):
+\begin{itemize}[leftmargin=1.2em,itemsep=0pt,topsep=1pt]
+\item the OWL outlier ratio ($M{=}5$);
+\item the Fisher-weighted Wanda error $\sum_i F_i[\Delta W G \Delta W^\top]_{ii}$, with $F$ the per-output squared gradients of the calibration loss;
+\item the isolated block $\Delta$NLL.
+\end{itemize}
+$z_\ell$ is the min--max-normalised (log) sensitivity. Allocations are shifted by a common $\delta$ to meet the mean exactly, then rounded per projection with largest remainders.
+\item \textbf{Quantizer.} Asymmetric, group 128 along input columns, scale $(w_{\max}-w_{\min})/(2^b{-}1)$ in FP16, integer zero-point in $b$ bits, round-half-to-even, codes bit-packed, with the packed size asserted equal to the byte formula. Evaluation uses dequantized FP16 weights.
+\item \textbf{AWQ scale search.} $s{=}\overline{|x|}^{\alpha}$ (normalised), $\alpha\in\{0,0.1,\dots,1\}$, where $\alpha{=}0$ is exactly RTN. The inverse scales are folded into \texttt{input\_layernorm} (qkv), \texttt{v\_proj} rows (o), \texttt{post\_attention\_layernorm} (gate/up) and \texttt{up\_proj} rows (down), so no extra scales are stored.
+\item \textbf{Q3 allocation.} Projection-level bits $\{2,3,4,8\}$, chosen by a multiple-choice knapsack (Lagrangian bisection plus greedy fill).
+\item \textbf{Storage model.} 1 mask bit per eligible weight plus 16 bits per non-zero, byte-aligned per matrix.
+\item \textbf{Latency.} Batch 1, prompts of 512 and 2,048 tokens, 64-token greedy decode.
+\end{itemize}
+
+\begin{table}[h]
+\centering\small
+\caption{All Task~1 resources: theoretical storage (packed) vs.\ measured dense-FP16 execution. Batch 1, \TaLatWarm warm-ups and \TaLatReps repetitions. Weight memory is \TaWeightMiB\,MiB for every condition. Q2 rows carry the fold-check memory artefact described in Section~\ref{sec:t1}.}
+\label{tab:a_res}
+\adjustbox{max width=\textwidth}{\input{tables/t1_res_full}}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{figures/a_t1extra.pdf}
+\caption{(a)~Jaccard overlap between the weights removed by magnitude and by Wanda (calibration data; mean and range over the 28 blocks). (b)~Q3 bit widths under the Q2 INT4 packed-byte budget.}
+\label{fig:a_t1extra}
+\end{figure}
+
+\begin{table}[h]
+\centering\small
+\caption{\textbf{Left:} P3 development grid, development-set NLL for each sensitivity measure and $\lambda$ (fixed before any test evaluation). The uniform row is $\lambda{=}0$. The minimum per target was chosen; at 75\% it lies at the grid edge.
+\textbf{Right:} Q3 development choice between Fisher-weighted and plain relative output error, with packed eligible bytes against the Q2 budget.}
+\label{tab:a_p3grid}
+\input{tables/t1_p3grid}\quad
+\input{tables/t1_q3grid}
+\end{table}
+
+\begin{table}[h]
+\centering\small
+\caption{Qualitative HellaSwag cases. The selection rule was fixed in the analysis code: the first example (by manifest order) where FP16 is correct (acc\_norm) and P2-50\%, Q2-INT3 and P3-75\%, respectively, is wrong.
+Values are per-character log-likelihoods of the four endings; the prediction is their argmax.}
+\label{tab:a_t1qual}
+\input{tables/a_t1qual}
+\end{table}
+
+\begin{table}[h]
+\centering\small
+\caption{Fixed greedy continuations (prompt fixed before running). Magnitude pruning at 50\% loses the fact; Wanda keeps it; 2:4 and 75\% pruning degenerate into repetition; INT3 RTN loses the fact while AWQ INT3 keeps it.}
+\label{tab:a_t1cont}
+\input{tables/a_t1cont}
+\end{table}
+
+\section{Task 2 supplementary material}
+\label{app:t2}
+
+\textbf{Part A.}
+\begin{itemize}[leftmargin=1.2em,itemsep=0pt,topsep=1pt]
+\item The explicit dense implementation materialises $L{\times}L$ scores in the input dtype.
+\item The tiled implementation uses 128-wide tiles, skips tiles above the diagonal, keeps FP32 running max/normaliser/accumulator, and back-propagates with plain autograd.
+\item The reference is dense FP32 evaluated in blocks of 1,024 query rows.
+\item SDPA backends are forced one at a time, and the default dispatch is read from profiler kernel names.
+\end{itemize}
+\textbf{Part B.}
+\begin{itemize}[leftmargin=1.2em,itemsep=0pt,topsep=1pt]
+\item Model: 2 pre-norm blocks, $d{=}128$, 4$\times$32 heads, GELU MLP$\times$4, learned embeddings plus sinusoidal positions, and a 256-way head scored only on the 64 value logits at query positions.
+\item Training: AdamW at $8{\times}10^{-4}$, weight decay 0.01, 200 warm-up updates, then linear decay to 15\%, clipping at 1.0, batch 32, 4,500 updates.
+\item The final checkpoint is tested; there is no checkpoint selection.
+\item Local+dilated: heads 0--1 see the previous 64 positions; heads 2--3 see offsets $\{0,4,\dots,252\}$.
+\end{itemize}
+\textbf{Part C.}
+\begin{itemize}[leftmargin=1.2em,itemsep=0pt,topsep=1pt]
+\item Quantization groups have 64 elements with an FP16 scale and offset. The trailing $L \bmod 64$ tokens stay FP16, and new tokens join the residual until a group completes.
+\item Question scoring uses FP32 softmax from the question-suffix queries (captured by hooks from the SDPA model and RoPE-rotated at their true positions), averaged over queries, heads and layers, then pooled with width 7.
+\item Eviction keeps the largest number of FP16 positions that fits the budget. The hybrid keeps the remaining positions in complete 64-token INT2 groups.
+\end{itemize}
+
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{figures/t2_attn.pdf}
+\caption{Part~A in FP16 ($B{=}2$, $H{=}4$, $d{=}64$; \TbAReps timed repetitions, $\pm$1 sd in (b)). (a)~Output error vs.\ the row-blocked FP32 reference (dotted: FP32-vs-FP64 floor). (b)~Forward+backward latency. (c)~Peak allocated memory. The explicit and math paths materialise $L^2$ scores, and the Python tiled kernel stores every tile through autograd. Memory-efficient SDPA, the default on sm75, is fastest and smallest at every length.}
+\label{fig:a_t2attn}
+\end{figure}
+\begin{table}[h]
+\centering\small
+\caption{SDPA backend probe on the T4 (sm75): each backend was forced on the Part~A tensors. Flash and cuDNN report no available kernel; the default dispatch is the memory-efficient kernel.}
+\label{tab:a_backends}
+\adjustbox{max width=\textwidth}{\input{tables/a_backends}}
+\end{table}
+
+\begin{table}[h]
+\centering\small
+\caption{MQAR controls (1,024 test sequences per cell, mean$\pm$sd over 3 seeds).
+\textbf{Top:} train-vs-test mask isolation. Imposing $W{=}64$ at test time on a dense model reproduces the separately trained window model. Post-hoc top-8 selection on the dense models is a test-time diagnostic only, not a required condition.
+\textbf{Bottom:} accuracy by alignment of the value distance with the dilation stride; no stride effect.}
+\label{tab:a_mqar_extra}
+\input{tables/a_mqar_mask}\\[3pt]
+\input{tables/a_mqar_offset}
+\end{table}
+
+\subsection{B3 pre-registration}
+\label{app:b3}
+\begin{table}[h]
+\centering\scriptsize
+\caption{The B3 prediction as written to file before any B3 training, development selection or test evaluation. The development selection ran afterwards and saw only development accuracy. None of P1--P5 held, and the falsification criterion was met (Section~\ref{sec:t2}).}
+\label{tab:a_b3}
+\input{tables/a_b3pred}
+\end{table}
+
+\begin{table}[h]
+\centering\small
+\caption{C1 full-precision cache validation on one prompt per (length, position) cell. Logit differences are FP16-level, and every check passes.}
+\label{tab:a_c1}
+\adjustbox{max width=\textwidth}{\input{tables/a_c1}}
+\end{table}
+
+\begin{table}[h]
+\centering\small
+\caption{Aligned generations at the matched INT4 budget. Rule: case 00 of the 2,048-token start cell and the 4,096-token middle cell with 8 distractors, fixed before inspection. Token-wise INT4 degenerates into repeated filler words; sink+recent outputs a wrong five-digit code.}
+\label{tab:a_kvqual}
+\adjustbox{max width=\textwidth}{\input{tables/a_kvqual}}
+\end{table}
+
+\begin{table}[h]
+\centering\small
+\caption{Full packed-cache codec benchmark (10 warmed repetitions). Serialized bytes equal the brief's byte formula in every row. The direct batch-8 prefill at 4,096 tokens ran out of memory and is replaced by a replicated batch-1 prefill.}
+\label{tab:a_codec}
+\adjustbox{max width=\textwidth}{\input{tables/t2_codec_full}}
+\end{table}
+
+\section{Task 3 supplementary material}
+\label{app:t3}
+\textbf{Settings.}
+\begin{itemize}[leftmargin=1.2em,itemsep=0pt,topsep=1pt]
+\item \textbf{Prompt pool.} 800 prompts (500 GSM8K, 300 short-form) under a seeded round-robin schedule. The next category is the one with the smaller completed share of its quota.
+\item \textbf{Teacher pool.} One teacher response per GSM8K prompt and 12 distinct samples per short-form prompt (\TcPoolResp responses), with caps 192/32 and $T{=}1$.
+\item \textbf{Optimisation.} Exactly 256 teacher-scored tokens per update; a response that crosses an update boundary is split. AdamW at $3{\times}10^{-4}$ (constant), weight decay 0.01, clipping at 1.0. FP32 adapters and optimiser state, FP16 autocast with dynamic loss scaling, gradients unscaled before clipping.
+\item \textbf{LoRA.} $A$ is Kaiming-uniform with $B{=}0$. Merging computes $W{+}2BA$ in FP32 and casts to FP16.
+\item \textbf{Prefix banks.} 120 prompts, cap 192, positions drawn with the supplied rule (8/8/16 in the bins up to 64, plus a 65--192 long bank).
+\item \textbf{Sampler.} It keeps a KV cache plus pending tokens for each model. It rolls back with \texttt{DynamicCache.crop} and asserts cache${+}$pending ${=}$ prompt${+}$output after every round.
+\item \textbf{Timing.} Batch 1, static shapes, ABBA counterbalancing, seeds $6304{+}1000\cdot$rep${+}$prompt index.
+\end{itemize}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{figures/a_markov.pdf}
+\caption{Markov-toy joint probabilities of all 27 length-3 sequences: exact target, the correct sampler ($\gamma{=}2$, \TcChiN draws) and the residual${:=}p$ negative control.}
+\label{fig:a_markov}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.62\textwidth]{figures/a_distill.pdf}
+\caption{Distillation loss (forward KL per supervised token, 8-update moving mean) against teacher-scored tokens, all four runs. The token axes are matched by construction.}
+\label{fig:a_distill}
+\end{figure}
+
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\textwidth]{figures/t3_align.pdf}
+\caption{TV(target, draft) on the teacher bank by workload and response-position bin (off- and on-policy averaged over 2 seeds; $n$ = scored positions). Distillation helps only early in familiar-template responses.}
+\label{fig:a_t3align}
+\end{figure}
+\begin{table}[h]
+\centering\small
+\caption{Expected acceptance on the teacher bank vs.\ measured acceptance along speculative trajectories, by workload (EOS-aware benchmark). On short extraction prompts the total and decode-only speedups bracket a length-matched speedup.}
+\label{tab:a_workload}
+\adjustbox{max width=\textwidth}{\input{tables/t3_workload}}
+\end{table}
+
+
+\begin{table}[h]
+\centering\small
+\caption{Standalone answer quality with the fixed extractor ($T{=}1$; caps 512 maths / 32 extraction; 2 repetitions). $^\ast$Post-hoc lenient diagnostic: the gold answer appears anywhere in the output. Speculative outputs are never used here.}
+\label{tab:a_quality}
+\input{tables/t3_quality}
+\end{table}
+\begin{table}[h]
+\centering\small
+\caption{Deployment break-even, including teacher-pool, rollout, training and merge cost. Point estimates only; Table~\ref{tab:t3spec} and the bootstrap file give the uncertainty, which includes zero for every draft difference. ``never'' = no saving.}
+\label{tab:a_amort}
+\adjustbox{max width=\textwidth}{\input{tables/a_amort}}
+\end{table}
+
+\begin{table}[h]
+\centering\small
+\caption{Training-seed dispersion of TV and forward KL on the shared banks and on the off-policy students' own rollouts. The seed range is several times smaller than the off-/on-policy gap.}
+\label{tab:a_align_seeds}
+\input{tables/a_align_seeds}
+\end{table}
+
+\begin{table}[h]
+\centering\small
+\caption{Matched-prompt continuations. Rule: the first maths, familiar and held-out-template test prompt, at $\gamma{=}4$ and repetition 0. Because of the 64-token cap, maths outputs are not complete solutions. Speculative outputs are samples from the target distribution, so they differ from the target-only sample only through randomness.}
+\label{tab:a_t3qual}
+\adjustbox{max width=\textwidth}{\input{tables/a_t3qual}}
+\end{table}
+
+\section{Deviations and constraints}
+\label{app:dev}
+\textbf{Hardware.} Everything runs as dense FP16 on a T4 (sm75), which has no sparse tensor cores (the cuSPARSELt probe fails), no FlashAttention or cuDNN SDPA and no fused low-bit kernels. Storage savings are therefore packed estimates only, and no speedup is claimed.
+
+\textbf{Task 1.} WikiText-2 windows average \TaWikiTokPerWin scored tokens because each document is tokenized separately, so our perplexities are not comparable to long-context results. HellaSwag conditions with $n{=}2000$ and with the first 512 examples are compared only on the shared 512 examples. For quantized conditions, ``sparsity'' counts weights that round to zero; it is not pruning. At 75\%, the chosen P3 $\lambda$ lies at the edge of the grid, and the grid was not extended. Our AWQ has no clipping search, uses the output of each group's own linear layers as its objective, shares \texttt{o\_proj} scales within key--value head groups and has no W4A16 kernel. Q2's evaluation and compression peaks are about \TaQtwoPeakExcess\,MiB too high because two FP32 fold-check logit tensors were kept in memory; weight memory is the same for every condition.
+
+\textbf{Task 2.} The Python tiled kernel in Part~A uses an autograd backward, so it is a numerical reference rather than an IO-aware kernel. In Part~B, window and dilated attention use dense boolean masks with SDPA, and linear attention trains in the materialised cumulative-sum form, so the measured costs are not those of efficient kernels. The B3 seed-6304 run is both the development-selection run and one of the reported seeds; the selection saw only development accuracy. In Part~C, prompts are longer than nominal (\TcCtxMeanTwo and \TcCtxMeanFour tokens). Question-aware scoring uses one ranking shared across heads and layers, a simplification of SnapKV, and it sees the actual question, which makes it optimistic. Quantized caches are dequantized before SDPA, so allocated memory does not shrink. The direct batch-8 prefill at 4,096 tokens ran out of memory, so that codec row uses a replicated batch-1 prefill.
+
+\textbf{Task 3.} The supplied \texttt{setup\_data.py --prefix-banks} fails under Transformers 4.57.1, so \texttt{banks.py} re-implements its prompts, seeds, cap and position rule. The pre-specified fixed-seed $\chi^2$ test rejected the correct sampler at $\gamma{=}4$ ($p{=}$\TcChiPCorFour), and this is reported as it came out; exact enumeration and the extra seeds were added afterwards as checks. Each on-policy run skipped one update because of FP16 overflow. The speedup definition was changed after the second Kaggle run to the same-session per-token ratio, because the original and distilled drafts had been timed in different sessions. The lenient ``gold present'' accuracy was added afterwards and does not replace the fixed extractor.

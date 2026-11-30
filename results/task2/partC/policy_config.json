@@ -1,0 +1,19 @@
+{
+ "budget": "per case: measured serialized bytes of the uniform INT4 channel-wise-K/token-wise-V cache of the pre-question context = M_4(L)",
+ "group": 64,
+ "metadata_bytes_per_group": 4,
+ "sink": 8,
+ "recent": 64,
+ "question_scoring": {
+  "shared_across_layers_and_heads": true,
+  "aggregation": "mean of FP32 softmax probabilities over suffix queries, 12 query heads, 28 layers; then width-7 average pooling",
+  "deliberate_simplification": "SnapKV selects per layer and per head; here one global ranking is used, so its index list is stored once",
+  "index_bytes_per_position": 2,
+  "index_lists_stored": 1
+ },
+ "sink_recent_index_bytes": 8,
+ "hybrid": "8 sink + 64 recent + question-ranked FP16 positions; rest INT2 channel-K/token-V in complete 64-token groups; incomplete residual FP16; one shared int16 index list of FP16 positions",
+ "generated_tokens": "INT4 layouts: appended tokens join the FP16 residual and are quantised when a 64-token group completes; eviction / hybrid: appended tokens stay FP16",
+ "development_selection": "none - every parameter is fixed by the brief or in advance; no prompt is used to choose any parameter",
+ "evidence_spans": "used only for evaluation (retention fractions), never by a policy"
+}

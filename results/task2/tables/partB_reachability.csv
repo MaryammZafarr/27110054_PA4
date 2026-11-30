@@ -1,0 +1,7 @@
+arch,max_two_layer_span,K16/far reachable,K16/mixed reachable,K16/near reachable
+dense,255,1.0,1.0,1.0
+window,126,0.0,0.4974365234375,1.0
+dilated,255,1.0,1.0,1.0
+linear,255,1.0,1.0,1.0
+hybrid_l1w16,255,1.0,1.0,1.0
+hybrid_l2w16,255,1.0,1.0,1.0

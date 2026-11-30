@@ -1,0 +1,1202 @@
+[
+ {
+  "row": 0,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "training_cost_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "641"
+ },
+ {
+  "row": 0,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.969"
+ },
+ {
+  "row": 0,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "original_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.964"
+ },
+ {
+  "row": 0,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "spec_ms/request (normalised)"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "1662"
+ },
+ {
+  "row": 0,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "original_spec_ms/request (normalised)"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "1671"
+ },
+ {
+  "row": 0,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "saving_vs_original_s/request"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "+0.009"
+ },
+ {
+  "row": 0,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "break_even_requests_vs_original"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "68,398"
+ },
+ {
+  "row": 0,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "saving_vs_target_only_s/request"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.051"
+ },
+ {
+  "row": 1,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "training_cost_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "641"
+ },
+ {
+  "row": 1,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.863"
+ },
+ {
+  "row": 1,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "original_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.863"
+ },
+ {
+  "row": 1,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "spec_ms/request (normalised)"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "1864"
+ },
+ {
+  "row": 1,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "original_spec_ms/request (normalised)"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "1863"
+ },
+ {
+  "row": 1,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "saving_vs_original_s/request"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.001"
+ },
+ {
+  "row": 1,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "saving_vs_target_only_s/request"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.256"
+ },
+ {
+  "row": 2,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "training_cost_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "640"
+ },
+ {
+  "row": 2,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.958"
+ },
+ {
+  "row": 2,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "original_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.964"
+ },
+ {
+  "row": 2,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "spec_ms/request (normalised)"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "1667"
+ },
+ {
+  "row": 2,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "original_spec_ms/request (normalised)"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "1656"
+ },
+ {
+  "row": 2,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "saving_vs_original_s/request"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.010"
+ },
+ {
+  "row": 2,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "saving_vs_target_only_s/request"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.070"
+ },
+ {
+  "row": 3,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "training_cost_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "640"
+ },
+ {
+  "row": 3,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.878"
+ },
+ {
+  "row": 3,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "original_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.863"
+ },
+ {
+  "row": 3,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "spec_ms/request (normalised)"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "1830"
+ },
+ {
+  "row": 3,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "original_spec_ms/request (normalised)"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "1860"
+ },
+ {
+  "row": 3,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "saving_vs_original_s/request"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "+0.031"
+ },
+ {
+  "row": 3,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "break_even_requests_vs_original"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "20,914"
+ },
+ {
+  "row": 3,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "offpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "saving_vs_target_only_s/request"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.224"
+ },
+ {
+  "row": 4,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "training_cost_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "2189"
+ },
+ {
+  "row": 4,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.969"
+ },
+ {
+  "row": 4,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "original_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.964"
+ },
+ {
+  "row": 4,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "spec_ms/request (normalised)"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "1643"
+ },
+ {
+  "row": 4,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "original_spec_ms/request (normalised)"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "1652"
+ },
+ {
+  "row": 4,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "saving_vs_original_s/request"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "+0.008"
+ },
+ {
+  "row": 4,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "break_even_requests_vs_original"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "261,994"
+ },
+ {
+  "row": 4,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "saving_vs_target_only_s/request"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.051"
+ },
+ {
+  "row": 5,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "training_cost_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "2189"
+ },
+ {
+  "row": 5,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.870"
+ },
+ {
+  "row": 5,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "original_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.863"
+ },
+ {
+  "row": 5,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "spec_ms/request (normalised)"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "1834"
+ },
+ {
+  "row": 5,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "original_spec_ms/request (normalised)"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "1848"
+ },
+ {
+  "row": 5,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "saving_vs_original_s/request"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "+0.014"
+ },
+ {
+  "row": 5,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "break_even_requests_vs_original"
+    },
+    "fmt": "int"
+   }
+  ],
+  "text": "153,023"
+ },
+ {
+  "row": 5,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "saving_vs_target_only_s/request"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.238"
+ },
+ {
+  "row": 6,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "training_cost_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "2224"
+ },
+ {
+  "row": 6,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.951"
+ },
+ {
+  "row": 6,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "original_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.964"
+ },
+ {
+  "row": 6,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "spec_ms/request (normalised)"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "1678"
+ },
+ {
+  "row": 6,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "original_spec_ms/request (normalised)"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "1657"
+ },
+ {
+  "row": 6,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "saving_vs_original_s/request"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.022"
+ },
+ {
+  "row": 6,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "saving_vs_target_only_s/request"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.082"
+ },
+ {
+  "row": 7,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "training_cost_s"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "2224"
+ },
+ {
+  "row": 7,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.860"
+ },
+ {
+  "row": 7,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "original_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.863"
+ },
+ {
+  "row": 7,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "spec_ms/request (normalised)"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "1857"
+ },
+ {
+  "row": 7,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "original_spec_ms/request (normalised)"
+    },
+    "fmt": "f0"
+   }
+  ],
+  "text": "1850"
+ },
+ {
+  "row": 7,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "saving_vs_original_s/request"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.007"
+ },
+ {
+  "row": 7,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/amortized_cost.csv",
+     "m": {
+      "run": "onpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "saving_vs_target_only_s/request"
+    },
+    "fmt": "s3"
+   }
+  ],
+  "text": "\\ensuremath{-}0.260"
+ }
+]

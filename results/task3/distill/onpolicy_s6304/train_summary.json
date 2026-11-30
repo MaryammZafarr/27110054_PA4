@@ -1,0 +1,39 @@
+{
+ "method": "onpolicy",
+ "seed": 6304,
+ "updates": 157,
+ "planned_updates": 157,
+ "skipped_updates": 1,
+ "nonfinite_grad_updates": 1,
+ "scored_tokens_math": 30000,
+ "scored_tokens_short": 10000,
+ "presentations": 808,
+ "quota_truncated": 2,
+ "eos_terminated": 495,
+ "mean_generated_len": {
+  "math": 181.65060240963857,
+  "short": 15.582554517133957
+ },
+ "cost_s": {
+  "student_rollout": 2018.4199454110103,
+  "teacher_score": 42.204627037001046,
+  "optimizer_step": 0.9386354969938111,
+  "student_fwd_bwd": 123.68942599000275
+ },
+ "wall_s": 2189.140462999002,
+ "resumes": 0,
+ "peak_allocated_MiB": 4994.61376953125,
+ "precision": {
+  "backbone": "torch.float16",
+  "adapters": "torch.float32",
+  "optimizer_state": "torch.float32",
+  "autocast": "float16",
+  "grad_scaler": "dynamic"
+ },
+ "candidate_updates": [
+  40,
+  79,
+  118,
+  157
+ ]
+}

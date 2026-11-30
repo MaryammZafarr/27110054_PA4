@@ -1,0 +1,69 @@
+### Alignment differences on the common prefix banks: paired bootstrap 95% intervals over prompts (10000 resamples)
+
+token-weighted means; all positions of a prompt are resampled together; estimate = first draft minus second; offpolicy / onpolicy = seed-averaged; per-seed rows give the direction for each training seed. For tv, fkl, rkl lower is better; for exp_accept (= 1 - tv) and greedy_agree higher is better
+
+| bank | positions | workload | comparison | metric | estimate | ci95_lo | ci95_hi | prompts | scored_positions |
+|---|---|---|---|---|---|---|---|---|---|
+| teacher | 1-64 | all | offpolicy - onpolicy | fkl | -0.004125 | -0.007704 | -0.0005132 | 120 | 2492 |
+| teacher | 1-64 | all | offpolicy - onpolicy | rkl | -0.02364 | -0.03092 | -0.01665 | 120 | 2492 |
+| teacher | 1-64 | all | offpolicy - onpolicy | tv | -0.005212 | -0.006767 | -0.003648 | 120 | 2492 |
+| teacher | 1-64 | all | offpolicy - onpolicy | exp_accept | 0.005212 | 0.003648 | 0.006767 | 120 | 2492 |
+| teacher | 1-64 | all | offpolicy - onpolicy | greedy_agree | 0.003612 | -0.002051 | 0.009121 | 120 | 2492 |
+| teacher | 1-64 | all | offpolicy_s6304 - onpolicy_s6304 | tv | -0.003353 | -0.005296 | -0.001383 | 120 | 2492 |
+| teacher | 1-64 | all | offpolicy_s6305 - onpolicy_s6305 | tv | -0.007071 | -0.009398 | -0.00478 | 120 | 2492 |
+| teacher | 1-64 | all | offpolicy - original | tv | -0.01034 | -0.01623 | -0.005175 | 120 | 2492 |
+| teacher | 1-64 | all | onpolicy - original | tv | -0.005133 | -0.01116 | 0.000109 | 120 | 2492 |
+| teacher | 65-192 | all | offpolicy - onpolicy | fkl | -0.002697 | -0.006101 | 0.000852 | 65 | 1026 |
+| teacher | 65-192 | all | offpolicy - onpolicy | rkl | -0.02658 | -0.0335 | -0.02018 | 65 | 1026 |
+| teacher | 65-192 | all | offpolicy - onpolicy | tv | -0.006568 | -0.008602 | -0.004633 | 65 | 1026 |
+| teacher | 65-192 | all | offpolicy - onpolicy | exp_accept | 0.006568 | 0.004633 | 0.008602 | 65 | 1026 |
+| teacher | 65-192 | all | offpolicy - onpolicy | greedy_agree | 0.004873 | -0.001442 | 0.01121 | 65 | 1026 |
+| teacher | 65-192 | all | offpolicy_s6304 - onpolicy_s6304 | tv | -0.006638 | -0.009219 | -0.004161 | 65 | 1026 |
+| teacher | 65-192 | all | offpolicy_s6305 - onpolicy_s6305 | tv | -0.006498 | -0.008757 | -0.004248 | 65 | 1026 |
+| teacher | 65-192 | all | offpolicy - original | tv | 0.0024 | -0.0002237 | 0.005112 | 65 | 1026 |
+| teacher | 65-192 | all | onpolicy - original | tv | 0.008968 | 0.005669 | 0.01228 | 65 | 1026 |
+| original_draft | 1-64 | all | offpolicy - onpolicy | fkl | 0.001463 | -0.002042 | 0.004994 | 120 | 2533 |
+| original_draft | 1-64 | all | offpolicy - onpolicy | rkl | -0.01938 | -0.02471 | -0.01406 | 120 | 2533 |
+| original_draft | 1-64 | all | offpolicy - onpolicy | tv | -0.004386 | -0.005862 | -0.002886 | 120 | 2533 |
+| original_draft | 1-64 | all | offpolicy - onpolicy | exp_accept | 0.004386 | 0.002886 | 0.005862 | 120 | 2533 |
+| original_draft | 1-64 | all | offpolicy - onpolicy | greedy_agree | 0.002566 | -0.002972 | 0.008118 | 120 | 2533 |
+| original_draft | 1-64 | all | offpolicy_s6304 - onpolicy_s6304 | tv | -0.004511 | -0.006476 | -0.002518 | 120 | 2533 |
+| original_draft | 1-64 | all | offpolicy_s6305 - onpolicy_s6305 | tv | -0.004261 | -0.006069 | -0.00241 | 120 | 2533 |
+| original_draft | 1-64 | all | offpolicy - original | tv | -0.01131 | -0.01589 | -0.007124 | 120 | 2533 |
+| original_draft | 1-64 | all | onpolicy - original | tv | -0.006924 | -0.01171 | -0.002503 | 120 | 2533 |
+| original_draft | 65-192 | all | offpolicy - onpolicy | fkl | 0.006278 | 0.001543 | 0.01156 | 71 | 1121 |
+| original_draft | 65-192 | all | offpolicy - onpolicy | rkl | -0.01466 | -0.02048 | -0.008987 | 71 | 1121 |
+| original_draft | 65-192 | all | offpolicy - onpolicy | tv | -0.004208 | -0.006213 | -0.002261 | 71 | 1121 |
+| original_draft | 65-192 | all | offpolicy - onpolicy | exp_accept | 0.004208 | 0.002261 | 0.006213 | 71 | 1121 |
+| original_draft | 65-192 | all | offpolicy - onpolicy | greedy_agree | 0.002676 | -0.00275 | 0.008137 | 71 | 1121 |
+| original_draft | 65-192 | all | offpolicy_s6304 - onpolicy_s6304 | tv | -0.003481 | -0.006078 | -0.0009459 | 71 | 1121 |
+| original_draft | 65-192 | all | offpolicy_s6305 - onpolicy_s6305 | tv | -0.004935 | -0.007399 | -0.002529 | 71 | 1121 |
+| original_draft | 65-192 | all | offpolicy - original | tv | -0.001243 | -0.004251 | 0.001572 | 71 | 1121 |
+| original_draft | 65-192 | all | onpolicy - original | tv | 0.002965 | -0.0003066 | 0.006196 | 71 | 1121 |
+| exact_spec_original_gamma4 | 1-64 | all | offpolicy - onpolicy | fkl | 4.883e-05 | -0.002625 | 0.002914 | 120 | 2454 |
+| exact_spec_original_gamma4 | 1-64 | all | offpolicy - onpolicy | rkl | -0.01747 | -0.02145 | -0.01346 | 120 | 2454 |
+| exact_spec_original_gamma4 | 1-64 | all | offpolicy - onpolicy | tv | -0.003968 | -0.005216 | -0.002706 | 120 | 2454 |
+| exact_spec_original_gamma4 | 1-64 | all | offpolicy - onpolicy | exp_accept | 0.003968 | 0.002706 | 0.005216 | 120 | 2454 |
+| exact_spec_original_gamma4 | 1-64 | all | offpolicy - onpolicy | greedy_agree | 0.002241 | -0.001618 | 0.006229 | 120 | 2454 |
+| exact_spec_original_gamma4 | 1-64 | all | offpolicy_s6304 - onpolicy_s6304 | tv | -0.003176 | -0.005215 | -0.001099 | 120 | 2454 |
+| exact_spec_original_gamma4 | 1-64 | all | offpolicy_s6305 - onpolicy_s6305 | tv | -0.00476 | -0.006321 | -0.003135 | 120 | 2454 |
+| exact_spec_original_gamma4 | 1-64 | all | offpolicy - original | tv | -0.01086 | -0.01647 | -0.005896 | 120 | 2454 |
+| exact_spec_original_gamma4 | 1-64 | all | onpolicy - original | tv | -0.006897 | -0.01253 | -0.001947 | 120 | 2454 |
+| exact_spec_original_gamma4 | 65-192 | all | offpolicy - onpolicy | fkl | -0.002095 | -0.006944 | 0.003041 | 67 | 1055 |
+| exact_spec_original_gamma4 | 65-192 | all | offpolicy - onpolicy | rkl | -0.02434 | -0.03294 | -0.01618 | 67 | 1055 |
+| exact_spec_original_gamma4 | 65-192 | all | offpolicy - onpolicy | tv | -0.006928 | -0.009395 | -0.004636 | 67 | 1055 |
+| exact_spec_original_gamma4 | 65-192 | all | offpolicy - onpolicy | exp_accept | 0.006928 | 0.004636 | 0.009395 | 67 | 1055 |
+| exact_spec_original_gamma4 | 65-192 | all | offpolicy - onpolicy | greedy_agree | -0.0009479 | -0.009346 | 0.008057 | 67 | 1055 |
+| exact_spec_original_gamma4 | 65-192 | all | offpolicy_s6304 - onpolicy_s6304 | tv | -0.004793 | -0.007889 | -0.001695 | 67 | 1055 |
+| exact_spec_original_gamma4 | 65-192 | all | offpolicy_s6305 - onpolicy_s6305 | tv | -0.009064 | -0.01222 | -0.006067 | 67 | 1055 |
+| exact_spec_original_gamma4 | 65-192 | all | offpolicy - original | tv | 0.002452 | -0.0005985 | 0.005581 | 67 | 1055 |
+| exact_spec_original_gamma4 | 65-192 | all | onpolicy - original | tv | 0.009381 | 0.005966 | 0.01293 | 67 | 1055 |
+| teacher | 1-64 | math | offpolicy - onpolicy | tv | -0.005164 | -0.006946 | -0.003382 | 60 | 1920 |
+| teacher | 1-64 | math | offpolicy - original | tv | 0.0006613 | -0.001873 | 0.003333 | 60 | 1920 |
+| teacher | 1-64 | math | onpolicy - original | tv | 0.005825 | 0.00298 | 0.008728 | 60 | 1920 |
+| teacher | 1-64 | familiar | offpolicy - onpolicy | tv | -0.005055 | -0.008268 | -0.001505 | 30 | 325 |
+| teacher | 1-64 | familiar | offpolicy - original | tv | -0.08261 | -0.1054 | -0.06433 | 30 | 325 |
+| teacher | 1-64 | familiar | onpolicy - original | tv | -0.07755 | -0.1022 | -0.05738 | 30 | 325 |
+| teacher | 1-64 | shifted | offpolicy - onpolicy | tv | -0.005797 | -0.01166 | 0.001422 | 30 | 247 |
+| teacher | 1-64 | shifted | offpolicy - original | tv | -0.0008178 | -0.008949 | 0.00975 | 30 | 247 |
+| teacher | 1-64 | shifted | onpolicy - original | tv | 0.00498 | -0.004478 | 0.01601 | 30 | 247 |

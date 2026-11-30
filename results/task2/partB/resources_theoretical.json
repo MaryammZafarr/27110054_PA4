@@ -1,0 +1,167 @@
+{
+ "rows": [
+  {
+   "kind": "dense",
+   "T": 256,
+   "softmax_pairs_per_layer": 131584,
+   "softmax_pairs_per_head": [
+    32896,
+    32896,
+    32896,
+    32896
+   ],
+   "mean_candidate_positions_per_query_per_head": [
+    128.5,
+    128.5,
+    128.5,
+    128.5
+   ],
+   "max_candidate_positions_per_query_per_head": [
+    256,
+    256,
+    256,
+    256
+   ],
+   "dense_causal_pairs_per_layer": 131584,
+   "state_values_per_layer": 65536,
+   "state_bytes_per_layer_fp32": 262144,
+   "state_bytes_per_layer_fp16": 131072,
+   "state_description": "full KV cache of 256 tokens"
+  },
+  {
+   "kind": "window",
+   "T": 256,
+   "softmax_pairs_per_layer": 57472,
+   "softmax_pairs_per_head": [
+    14368,
+    14368,
+    14368,
+    14368
+   ],
+   "mean_candidate_positions_per_query_per_head": [
+    56.125,
+    56.125,
+    56.125,
+    56.125
+   ],
+   "max_candidate_positions_per_query_per_head": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "dense_causal_pairs_per_layer": 131584,
+   "state_values_per_layer": 16384,
+   "state_bytes_per_layer_fp32": 65536,
+   "state_bytes_per_layer_fp16": 32768,
+   "state_description": "KV ring buffer of 64 tokens"
+  },
+  {
+   "kind": "dilated",
+   "T": 256,
+   "softmax_pairs_per_layer": 45376,
+   "softmax_pairs_per_head": [
+    14368,
+    14368,
+    8320,
+    8320
+   ],
+   "mean_candidate_positions_per_query_per_head": [
+    56.125,
+    56.125,
+    32.5,
+    32.5
+   ],
+   "max_candidate_positions_per_query_per_head": [
+    64,
+    64,
+    64,
+    64
+   ],
+   "dense_causal_pairs_per_layer": 131584,
+   "state_values_per_layer": 40576,
+   "state_bytes_per_layer_fp32": 162304,
+   "state_bytes_per_layer_fp16": 81152,
+   "state_description": "2 local heads x 64 tokens + 2 dilated heads x last 253 tokens (offsets reach 252)"
+  },
+  {
+   "kind": "linear",
+   "T": 256,
+   "softmax_pairs_per_layer": 0,
+   "note": "no softmax pairs: each query reads a d x d_v state (all T earlier tokens summarised)",
+   "max_candidate_positions_per_query_per_head": [
+    256,
+    256,
+    256,
+    256
+   ],
+   "dense_causal_pairs_per_layer": 131584,
+   "state_values_per_layer": 4224,
+   "state_bytes_per_layer_fp32": 16896,
+   "state_bytes_per_layer_fp16": 8448,
+   "state_description": "4 heads x (S: 32x32 + z: 32)"
+  },
+  {
+   "kind": "hybrid",
+   "T": 256,
+   "softmax_pairs_per_layer": 3976,
+   "softmax_pairs_per_head": [
+    3976
+   ],
+   "mean_candidate_positions_per_query_per_head": [
+    15.53125
+   ],
+   "max_candidate_positions_per_query_per_head": [
+    16,
+    256,
+    256,
+    256
+   ],
+   "dense_causal_pairs_per_layer": 131584,
+   "state_values_per_layer": 4192,
+   "state_bytes_per_layer_fp32": 16768,
+   "state_bytes_per_layer_fp16": 8384,
+   "state_description": "1 local heads x 16-token KV buffer + 3 linear states"
+  },
+  {
+   "kind": "hybrid",
+   "T": 256,
+   "softmax_pairs_per_layer": 7952,
+   "softmax_pairs_per_head": [
+    3976,
+    3976
+   ],
+   "mean_candidate_positions_per_query_per_head": [
+    15.53125,
+    15.53125
+   ],
+   "max_candidate_positions_per_query_per_head": [
+    16,
+    16,
+    256,
+    256
+   ],
+   "dense_causal_pairs_per_layer": 131584,
+   "state_values_per_layer": 4160,
+   "state_bytes_per_layer_fp32": 16640,
+   "state_bytes_per_layer_fp16": 8320,
+   "state_description": "2 local heads x 16-token KV buffer + 2 linear states"
+  }
+ ],
+ "param_counts": {
+  "dense": 462592,
+  "window": 462592,
+  "dilated": 462592,
+  "linear": 462592,
+  "hybrid_l1w16": 462592,
+  "hybrid_l2w16": 462592
+ },
+ "b3_state_matching": {
+  "l1": {
+   "local_w": 16
+  },
+  "l2": {
+   "local_w": 16
+  }
+ }
+}

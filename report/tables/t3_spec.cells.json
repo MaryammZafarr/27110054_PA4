@@ -1,0 +1,2042 @@
+[
+ {
+  "row": 0,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "2"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.869"
+ },
+ {
+  "row": 0,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "2"
+     },
+     "c": "accepted/proposed"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.812"
+ },
+ {
+  "row": 0,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "2"
+     },
+     "c": "mean_accepted_prefix"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "1.59"
+ },
+ {
+  "row": 0,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "2"
+     },
+     "c": "target_passes/token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.390"
+ },
+ {
+  "row": 0,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "2"
+     },
+     "c": "draft_passes/token"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "0.76"
+ },
+ {
+  "row": 0,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "2"
+     },
+     "c": "predicted_S"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.990"
+ },
+ {
+  "row": 0,
+  "col": 8,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "2"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_bootstrap.csv",
+     "m": {
+      "comparison": "original: per-token speedup vs same-session target-only",
+      "gamma": "2"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_bootstrap.csv",
+     "m": {
+      "comparison": "original: per-token speedup vs same-session target-only",
+      "gamma": "2"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.964 [0.948, 0.979]"
+ },
+ {
+  "row": 0,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "2"
+     },
+     "c": "measured_decode_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.987"
+ },
+ {
+  "row": 0,
+  "col": 10,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "2"
+     },
+     "c": "break_even_alpha"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.879"
+ },
+ {
+  "row": 1,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.869"
+ },
+ {
+  "row": 1,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4"
+     },
+     "c": "accepted/proposed"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.708"
+ },
+ {
+  "row": 1,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4"
+     },
+     "c": "mean_accepted_prefix"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "2.69"
+ },
+ {
+  "row": 1,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4"
+     },
+     "c": "target_passes/token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.273"
+ },
+ {
+  "row": 1,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4"
+     },
+     "c": "draft_passes/token"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "1.04"
+ },
+ {
+  "row": 1,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4"
+     },
+     "c": "predicted_S"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.898"
+ },
+ {
+  "row": 1,
+  "col": 8,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_bootstrap.csv",
+     "m": {
+      "comparison": "original: per-token speedup vs same-session target-only",
+      "gamma": "4"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_bootstrap.csv",
+     "m": {
+      "comparison": "original: per-token speedup vs same-session target-only",
+      "gamma": "4"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.863 [0.837, 0.887]"
+ },
+ {
+  "row": 1,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4"
+     },
+     "c": "measured_decode_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.880"
+ },
+ {
+  "row": 1,
+  "col": 10,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4"
+     },
+     "c": "break_even_alpha"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.923"
+ },
+ {
+  "row": 2,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.871"
+ },
+ {
+  "row": 2,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "accepted/proposed"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.816"
+ },
+ {
+  "row": 2,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "mean_accepted_prefix"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "1.59"
+ },
+ {
+  "row": 2,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "target_passes/token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.389"
+ },
+ {
+  "row": 2,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "draft_passes/token"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "0.76"
+ },
+ {
+  "row": 2,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "predicted_S"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.991"
+ },
+ {
+  "row": 2,
+  "col": 8,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_bootstrap.csv",
+     "m": {
+      "comparison": "offpolicy_s6304: per-token speedup vs same-session target-only",
+      "gamma": "2"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_bootstrap.csv",
+     "m": {
+      "comparison": "offpolicy_s6304: per-token speedup vs same-session target-only",
+      "gamma": "2"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.969 [0.956, 0.981]"
+ },
+ {
+  "row": 2,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "measured_decode_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.993"
+ },
+ {
+  "row": 2,
+  "col": 10,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "break_even_alpha"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.879"
+ },
+ {
+  "row": 3,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.870"
+ },
+ {
+  "row": 3,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "accepted/proposed"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.708"
+ },
+ {
+  "row": 3,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "mean_accepted_prefix"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "2.70"
+ },
+ {
+  "row": 3,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "target_passes/token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.273"
+ },
+ {
+  "row": 3,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "draft_passes/token"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "1.04"
+ },
+ {
+  "row": 3,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "predicted_S"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.899"
+ },
+ {
+  "row": 3,
+  "col": 8,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_bootstrap.csv",
+     "m": {
+      "comparison": "offpolicy_s6304: per-token speedup vs same-session target-only",
+      "gamma": "4"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_bootstrap.csv",
+     "m": {
+      "comparison": "offpolicy_s6304: per-token speedup vs same-session target-only",
+      "gamma": "4"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.863 [0.843, 0.882]"
+ },
+ {
+  "row": 3,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "measured_decode_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.879"
+ },
+ {
+  "row": 3,
+  "col": 10,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "break_even_alpha"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.923"
+ },
+ {
+  "row": 4,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.862"
+ },
+ {
+  "row": 4,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "accepted/proposed"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.802"
+ },
+ {
+  "row": 4,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "mean_accepted_prefix"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "1.57"
+ },
+ {
+  "row": 4,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "target_passes/token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.392"
+ },
+ {
+  "row": 4,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "draft_passes/token"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "0.77"
+ },
+ {
+  "row": 4,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "predicted_S"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.982"
+ },
+ {
+  "row": 4,
+  "col": 8,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_bootstrap.csv",
+     "m": {
+      "comparison": "offpolicy_s6305: per-token speedup vs same-session target-only",
+      "gamma": "2"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_bootstrap.csv",
+     "m": {
+      "comparison": "offpolicy_s6305: per-token speedup vs same-session target-only",
+      "gamma": "2"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.958 [0.945, 0.970]"
+ },
+ {
+  "row": 4,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "measured_decode_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.979"
+ },
+ {
+  "row": 4,
+  "col": 10,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "break_even_alpha"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.879"
+ },
+ {
+  "row": 5,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.878"
+ },
+ {
+  "row": 5,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "accepted/proposed"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.724"
+ },
+ {
+  "row": 5,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "mean_accepted_prefix"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "2.76"
+ },
+ {
+  "row": 5,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "target_passes/token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.268"
+ },
+ {
+  "row": 5,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "draft_passes/token"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "1.02"
+ },
+ {
+  "row": 5,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "predicted_S"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.914"
+ },
+ {
+  "row": 5,
+  "col": 8,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_bootstrap.csv",
+     "m": {
+      "comparison": "offpolicy_s6305: per-token speedup vs same-session target-only",
+      "gamma": "4"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_bootstrap.csv",
+     "m": {
+      "comparison": "offpolicy_s6305: per-token speedup vs same-session target-only",
+      "gamma": "4"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.878 [0.857, 0.898]"
+ },
+ {
+  "row": 5,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "measured_decode_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.894"
+ },
+ {
+  "row": 5,
+  "col": 10,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "break_even_alpha"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.923"
+ },
+ {
+  "row": 6,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.870"
+ },
+ {
+  "row": 6,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "accepted/proposed"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.813"
+ },
+ {
+  "row": 6,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "mean_accepted_prefix"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "1.59"
+ },
+ {
+  "row": 6,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "target_passes/token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.390"
+ },
+ {
+  "row": 6,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "draft_passes/token"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "0.76"
+ },
+ {
+  "row": 6,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "predicted_S"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.990"
+ },
+ {
+  "row": 6,
+  "col": 8,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_bootstrap.csv",
+     "m": {
+      "comparison": "onpolicy_s6304: per-token speedup vs same-session target-only",
+      "gamma": "2"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_bootstrap.csv",
+     "m": {
+      "comparison": "onpolicy_s6304: per-token speedup vs same-session target-only",
+      "gamma": "2"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.969 [0.953, 0.983]"
+ },
+ {
+  "row": 6,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "measured_decode_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.992"
+ },
+ {
+  "row": 6,
+  "col": 10,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "2"
+     },
+     "c": "break_even_alpha"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.879"
+ },
+ {
+  "row": 7,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.872"
+ },
+ {
+  "row": 7,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "accepted/proposed"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.716"
+ },
+ {
+  "row": 7,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "mean_accepted_prefix"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "2.74"
+ },
+ {
+  "row": 7,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "target_passes/token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.270"
+ },
+ {
+  "row": 7,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "draft_passes/token"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "1.03"
+ },
+ {
+  "row": 7,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "predicted_S"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.904"
+ },
+ {
+  "row": 7,
+  "col": 8,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_bootstrap.csv",
+     "m": {
+      "comparison": "onpolicy_s6304: per-token speedup vs same-session target-only",
+      "gamma": "4"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_bootstrap.csv",
+     "m": {
+      "comparison": "onpolicy_s6304: per-token speedup vs same-session target-only",
+      "gamma": "4"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.870 [0.849, 0.890]"
+ },
+ {
+  "row": 7,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "measured_decode_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.886"
+ },
+ {
+  "row": 7,
+  "col": 10,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4"
+     },
+     "c": "break_even_alpha"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.923"
+ },
+ {
+  "row": 8,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.856"
+ },
+ {
+  "row": 8,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "accepted/proposed"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.791"
+ },
+ {
+  "row": 8,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "mean_accepted_prefix"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "1.55"
+ },
+ {
+  "row": 8,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "target_passes/token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.396"
+ },
+ {
+  "row": 8,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "draft_passes/token"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "0.78"
+ },
+ {
+  "row": 8,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "predicted_S"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.976"
+ },
+ {
+  "row": 8,
+  "col": 8,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_bootstrap.csv",
+     "m": {
+      "comparison": "onpolicy_s6305: per-token speedup vs same-session target-only",
+      "gamma": "2"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_bootstrap.csv",
+     "m": {
+      "comparison": "onpolicy_s6305: per-token speedup vs same-session target-only",
+      "gamma": "2"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.951 [0.936, 0.966]"
+ },
+ {
+  "row": 8,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "measured_decode_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.973"
+ },
+ {
+  "row": 8,
+  "col": 10,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "2"
+     },
+     "c": "break_even_alpha"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.879"
+ },
+ {
+  "row": 9,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.866"
+ },
+ {
+  "row": 9,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "accepted/proposed"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.703"
+ },
+ {
+  "row": 9,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "mean_accepted_prefix"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "2.67"
+ },
+ {
+  "row": 9,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "target_passes/token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.275"
+ },
+ {
+  "row": 9,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "draft_passes/token"
+    },
+    "fmt": "f2"
+   }
+  ],
+  "text": "1.05"
+ },
+ {
+  "row": 9,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "predicted_S"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.893"
+ },
+ {
+  "row": 9,
+  "col": 8,
+  "tmpl": "{0} [{1}, {2}]",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_main.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_bootstrap.csv",
+     "m": {
+      "comparison": "onpolicy_s6305: per-token speedup vs same-session target-only",
+      "gamma": "4"
+     },
+     "c": "ci95_lo"
+    },
+    "fmt": "f3"
+   },
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_bootstrap.csv",
+     "m": {
+      "comparison": "onpolicy_s6305: per-token speedup vs same-session target-only",
+      "gamma": "4"
+     },
+     "c": "ci95_hi"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.860 [0.839, 0.881]"
+ },
+ {
+  "row": 9,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "measured_decode_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.876"
+ },
+ {
+  "row": 9,
+  "col": 10,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_speedup_model.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4"
+     },
+     "c": "break_even_alpha"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.923"
+ }
+]

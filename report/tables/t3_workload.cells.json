@@ -1,0 +1,2522 @@
+[
+ {
+  "row": 0,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "expected_accept_teacher_bank"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.876"
+ },
+ {
+  "row": 0,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "2",
+      "workload": "math"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.886"
+ },
+ {
+  "row": 0,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.887"
+ },
+ {
+  "row": 0,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "mean_output_tokens"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "64.0"
+ },
+ {
+  "row": 0,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "eos_rate"
+    },
+    "fmt": "pp0"
+   }
+  ],
+  "text": "0"
+ },
+ {
+  "row": 0,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "2",
+      "workload": "math"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "1.000"
+ },
+ {
+  "row": 0,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.910"
+ },
+ {
+  "row": 0,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "measured_decode_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.921"
+ },
+ {
+  "row": 1,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "expected_accept_teacher_bank"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.816"
+ },
+ {
+  "row": 1,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "2",
+      "workload": "familiar"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.782"
+ },
+ {
+  "row": 1,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.776"
+ },
+ {
+  "row": 1,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "mean_output_tokens"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "18.6"
+ },
+ {
+  "row": 1,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "eos_rate"
+    },
+    "fmt": "pp0"
+   }
+  ],
+  "text": "90"
+ },
+ {
+  "row": 1,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "2",
+      "workload": "familiar"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.835"
+ },
+ {
+  "row": 1,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.687"
+ },
+ {
+  "row": 1,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "measured_decode_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.704"
+ },
+ {
+  "row": 2,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "expected_accept_teacher_bank"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.855"
+ },
+ {
+  "row": 2,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "2",
+      "workload": "shifted"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.834"
+ },
+ {
+  "row": 2,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.828"
+ },
+ {
+  "row": 2,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "mean_output_tokens"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "9.8"
+ },
+ {
+  "row": 2,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "eos_rate"
+    },
+    "fmt": "pp0"
+   }
+  ],
+  "text": "95"
+ },
+ {
+  "row": 2,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "2",
+      "workload": "shifted"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.827"
+ },
+ {
+  "row": 2,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.728"
+ },
+ {
+  "row": 2,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "original",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "measured_decode_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.788"
+ },
+ {
+  "row": 3,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "expected_accept_teacher_bank"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.875"
+ },
+ {
+  "row": 3,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "2",
+      "workload": "math"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.876"
+ },
+ {
+  "row": 3,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.878"
+ },
+ {
+  "row": 3,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "mean_output_tokens"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "63.9"
+ },
+ {
+  "row": 3,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "eos_rate"
+    },
+    "fmt": "pp0"
+   }
+  ],
+  "text": "2"
+ },
+ {
+  "row": 3,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "2",
+      "workload": "math"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.993"
+ },
+ {
+  "row": 3,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.891"
+ },
+ {
+  "row": 3,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "measured_decode_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.901"
+ },
+ {
+  "row": 4,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "expected_accept_teacher_bank"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.894"
+ },
+ {
+  "row": 4,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "2",
+      "workload": "familiar"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.883"
+ },
+ {
+  "row": 4,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.843"
+ },
+ {
+  "row": 4,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "mean_output_tokens"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "19.2"
+ },
+ {
+  "row": 4,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "eos_rate"
+    },
+    "fmt": "pp0"
+   }
+  ],
+  "text": "95"
+ },
+ {
+  "row": 4,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "2",
+      "workload": "familiar"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.935"
+ },
+ {
+  "row": 4,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.780"
+ },
+ {
+  "row": 4,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "measured_decode_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.805"
+ },
+ {
+  "row": 5,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "expected_accept_teacher_bank"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.856"
+ },
+ {
+  "row": 5,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "2",
+      "workload": "shifted"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.797"
+ },
+ {
+  "row": 5,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.820"
+ },
+ {
+  "row": 5,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "mean_output_tokens"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "8.4"
+ },
+ {
+  "row": 5,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "eos_rate"
+    },
+    "fmt": "pp0"
+   }
+  ],
+  "text": "100"
+ },
+ {
+  "row": 5,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "2",
+      "workload": "shifted"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.791"
+ },
+ {
+  "row": 5,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.689"
+ },
+ {
+  "row": 5,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6304",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "measured_decode_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.758"
+ },
+ {
+  "row": 6,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "expected_accept_teacher_bank"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.875"
+ },
+ {
+  "row": 6,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "2",
+      "workload": "math"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.874"
+ },
+ {
+  "row": 6,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.884"
+ },
+ {
+  "row": 6,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "mean_output_tokens"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "64.0"
+ },
+ {
+  "row": 6,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "eos_rate"
+    },
+    "fmt": "pp0"
+   }
+  ],
+  "text": "2"
+ },
+ {
+  "row": 6,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "2",
+      "workload": "math"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.985"
+ },
+ {
+  "row": 6,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.899"
+ },
+ {
+  "row": 6,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "measured_decode_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.909"
+ },
+ {
+  "row": 7,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "expected_accept_teacher_bank"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.904"
+ },
+ {
+  "row": 7,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "2",
+      "workload": "familiar"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.839"
+ },
+ {
+  "row": 7,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.883"
+ },
+ {
+  "row": 7,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "mean_output_tokens"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "18.4"
+ },
+ {
+  "row": 7,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "eos_rate"
+    },
+    "fmt": "pp0"
+   }
+  ],
+  "text": "92"
+ },
+ {
+  "row": 7,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "2",
+      "workload": "familiar"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.913"
+ },
+ {
+  "row": 7,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.850"
+ },
+ {
+  "row": 7,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "measured_decode_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.889"
+ },
+ {
+  "row": 8,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "expected_accept_teacher_bank"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.855"
+ },
+ {
+  "row": 8,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "2",
+      "workload": "shifted"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.782"
+ },
+ {
+  "row": 8,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.807"
+ },
+ {
+  "row": 8,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "mean_output_tokens"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "11.7"
+ },
+ {
+  "row": 8,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "eos_rate"
+    },
+    "fmt": "pp0"
+   }
+  ],
+  "text": "92"
+ },
+ {
+  "row": 8,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "2",
+      "workload": "shifted"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.813"
+ },
+ {
+  "row": 8,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.725"
+ },
+ {
+  "row": 8,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "offpolicy_s6305",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "measured_decode_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.763"
+ },
+ {
+  "row": 9,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "expected_accept_teacher_bank"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.870"
+ },
+ {
+  "row": 9,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "2",
+      "workload": "math"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.878"
+ },
+ {
+  "row": 9,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.882"
+ },
+ {
+  "row": 9,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "mean_output_tokens"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "64.0"
+ },
+ {
+  "row": 9,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "eos_rate"
+    },
+    "fmt": "pp0"
+   }
+  ],
+  "text": "1"
+ },
+ {
+  "row": 9,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "2",
+      "workload": "math"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.997"
+ },
+ {
+  "row": 9,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.900"
+ },
+ {
+  "row": 9,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "measured_decode_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.911"
+ },
+ {
+  "row": 10,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "expected_accept_teacher_bank"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.897"
+ },
+ {
+  "row": 10,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "2",
+      "workload": "familiar"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.855"
+ },
+ {
+  "row": 10,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.857"
+ },
+ {
+  "row": 10,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "mean_output_tokens"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "21.1"
+ },
+ {
+  "row": 10,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "eos_rate"
+    },
+    "fmt": "pp0"
+   }
+  ],
+  "text": "92"
+ },
+ {
+  "row": 10,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "2",
+      "workload": "familiar"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.913"
+ },
+ {
+  "row": 10,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.813"
+ },
+ {
+  "row": 10,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "measured_decode_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.835"
+ },
+ {
+  "row": 11,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "expected_accept_teacher_bank"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.851"
+ },
+ {
+  "row": 11,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "2",
+      "workload": "shifted"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.805"
+ },
+ {
+  "row": 11,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.799"
+ },
+ {
+  "row": 11,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "mean_output_tokens"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "11.8"
+ },
+ {
+  "row": 11,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "eos_rate"
+    },
+    "fmt": "pp0"
+   }
+  ],
+  "text": "93"
+ },
+ {
+  "row": 11,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "2",
+      "workload": "shifted"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.781"
+ },
+ {
+  "row": 11,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.709"
+ },
+ {
+  "row": 11,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6304",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "measured_decode_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.743"
+ },
+ {
+  "row": 12,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "expected_accept_teacher_bank"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.869"
+ },
+ {
+  "row": 12,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "2",
+      "workload": "math"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.861"
+ },
+ {
+  "row": 12,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.872"
+ },
+ {
+  "row": 12,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "mean_output_tokens"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "64.0"
+ },
+ {
+  "row": 12,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "eos_rate"
+    },
+    "fmt": "pp0"
+   }
+  ],
+  "text": "2"
+ },
+ {
+  "row": 12,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "2",
+      "workload": "math"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.974"
+ },
+ {
+  "row": 12,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.883"
+ },
+ {
+  "row": 12,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4",
+      "workload": "math"
+     },
+     "c": "measured_decode_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.893"
+ },
+ {
+  "row": 13,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "expected_accept_teacher_bank"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.890"
+ },
+ {
+  "row": 13,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "2",
+      "workload": "familiar"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.878"
+ },
+ {
+  "row": 13,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.872"
+ },
+ {
+  "row": 13,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "mean_output_tokens"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "18.6"
+ },
+ {
+  "row": 13,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "eos_rate"
+    },
+    "fmt": "pp0"
+   }
+  ],
+  "text": "95"
+ },
+ {
+  "row": 13,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "2",
+      "workload": "familiar"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.921"
+ },
+ {
+  "row": 13,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.822"
+ },
+ {
+  "row": 13,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4",
+      "workload": "familiar"
+     },
+     "c": "measured_decode_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.856"
+ },
+ {
+  "row": 14,
+  "col": 2,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "expected_accept_teacher_bank"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.848"
+ },
+ {
+  "row": 14,
+  "col": 3,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "2",
+      "workload": "shifted"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.776"
+ },
+ {
+  "row": 14,
+  "col": 4,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/expected_vs_measured.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "accepted/examined"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.795"
+ },
+ {
+  "row": 14,
+  "col": 5,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "mean_output_tokens"
+    },
+    "fmt": "f1"
+   }
+  ],
+  "text": "11.6"
+ },
+ {
+  "row": 14,
+  "col": 6,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "eos_rate"
+    },
+    "fmt": "pp0"
+   }
+  ],
+  "text": "93"
+ },
+ {
+  "row": 14,
+  "col": 7,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "2",
+      "workload": "shifted"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.785"
+ },
+ {
+  "row": 14,
+  "col": 8,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "measured_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.706"
+ },
+ {
+  "row": 14,
+  "col": 9,
+  "tmpl": "{0}",
+  "parts": [
+   {
+    "spec": {
+     "t": "csv",
+     "f": "results/task3/tables/spec_by_workload.csv",
+     "m": {
+      "draft": "onpolicy_s6305",
+      "gamma": "4",
+      "workload": "shifted"
+     },
+     "c": "measured_decode_S_per_token"
+    },
+    "fmt": "f3"
+   }
+  ],
+  "text": "0.741"
+ }
+]
