@@ -57,6 +57,7 @@ Values are per-character log-likelihoods of the four endings; the prediction is 
 \input{tables/a_t1cont}
 \end{table}
 
+\FloatBarrier
 \section{Task 2 supplementary material}
 \label{app:t2}
 
@@ -100,9 +101,10 @@ Values are per-character log-likelihoods of the four endings; the prediction is 
 \input{tables/a_mqar_offset}
 \end{table}
 
+\FloatBarrier
 \subsection{B3 pre-registration}
 \label{app:b3}
-\begin{table}[h]
+\begin{table}[H]
 \centering\scriptsize
 \caption{The B3 prediction as written to file before any B3 training, development selection or test evaluation. The development selection ran afterwards and saw only development accuracy. None of P1--P5 held, and the falsification criterion was met (Section~\ref{sec:t2}).}
 \label{tab:a_b3}
@@ -130,6 +132,7 @@ Values are per-character log-likelihoods of the four endings; the prediction is 
 \adjustbox{max width=\textwidth}{\input{tables/t2_codec_full}}
 \end{table}
 
+\FloatBarrier
 \section{Task 3 supplementary material}
 \label{app:t3}
 \textbf{Settings.}
@@ -194,6 +197,7 @@ Values are per-character log-likelihoods of the four endings; the prediction is 
 \adjustbox{max width=\textwidth}{\input{tables/a_t3qual}}
 \end{table}
 
+\FloatBarrier
 \section{Deviations and constraints}
 \label{app:dev}
 \textbf{Hardware.} Everything runs as dense FP16 on a T4 (sm75), which has no sparse tensor cores (the cuSPARSELt probe fails), no FlashAttention or cuDNN SDPA and no fused low-bit kernels. Storage savings are therefore packed estimates only, and no speedup is claimed.
